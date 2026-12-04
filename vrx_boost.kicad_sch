@@ -1612,7 +1612,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "BR_Resistors_0402:R_0402_105k"
+		(symbol "BR_Resistors_0402:R_0402_115k"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1636,7 +1636,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "105k"
+			(property "Value" "115k"
 				(at 1.524 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1659,7 +1659,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241947_FOJAN-FRC0402F1053TS_C2933067.pdf"
+			(property "Datasheet" "https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
 				(at 0 73.66 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1671,19 +1671,7 @@
 					(justify left)
 				)
 			)
-			(property "Description" "105k 1% 100ppm 62.5mW Thick Film Resistor 0402"
-				(at 0 63.5 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Manufacturer" "FOJAN"
+			(property "Description" "115k 1% 100ppm 62.5mW Thick Film Resistor 0402"
 				(at 0 71.12 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1695,7 +1683,7 @@
 					(justify left)
 				)
 			)
-			(property "Manufacturer Part Num" "FRC0402F1053TS"
+			(property "Manufacturer" "YAGEO"
 				(at 0 68.58 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1707,7 +1695,7 @@
 					(justify left)
 				)
 			)
-			(property "BRE Number" "BRE-001545"
+			(property "Manufacturer Part Num" "RC0402FR-07115KL"
 				(at 0 66.04 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1719,8 +1707,92 @@
 					(justify left)
 				)
 			)
-			(property "JLCPCB Part Num" "C2933067"
+			(property "BRE Number" "BRE-001267"
+				(at 0 63.5 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Supplier 1" "DigiKey"
 				(at 0 60.96 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Supplier Part Num 1" "YAG2956CT-ND"
+				(at 0 58.42 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Supplier 2" "DigiKey"
+				(at 0 55.88 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Supplier Part Num 2" "YAG2956CT-ND"
+				(at 0 53.34 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Supplier 3" "JLCPCB"
+				(at 0 50.8 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Supplier Part Num 3" "C273341"
+				(at 0 48.26 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "JLCPCB Part Num" "C273341"
+				(at 0 45.72 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1753,7 +1825,7 @@
 					)
 				)
 			)
-			(symbol "R_0402_105k_0_1"
+			(symbol "R_0402_115k_0_1"
 				(polyline
 					(pts
 						(xy 0 2.286) (xy 0 2.54)
@@ -1815,7 +1887,7 @@
 					)
 				)
 			)
-			(symbol "R_0402_105k_1_1"
+			(symbol "R_0402_115k_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -3238,7 +3310,7 @@
 		)
 		(uuid "93c04cf2-c673-4915-af93-a5ebb814bee9")
 	)
-	(text "* Vref = 1.23V\n* FB resistor to GND recommended as 13k3\n* 11V means FB resistor to output should be 105k6\n* 105k and 13k3 yields 10.9V\n* F3db of C1302 and R1303 should be ~ 8 kHz\n"
+	(text "* Vref = 1.23V\n* FB resistor to GND recommended as 13k3\n* 115k and 13k3 yields 11.9V\n* F3db of C1302 and R1303 should be ~ 8 kHz\n"
 		(exclude_from_sim no)
 		(at 327.406 197.612 0)
 		(effects
@@ -3249,7 +3321,7 @@
 		)
 		(uuid "c3d7717b-d3cc-4478-a80b-6540078eb34a")
 	)
-	(text "Vin = 5V\nVout = 11V\nVout = Vin/(1-D)\n-> D = 56.5% (including diode drop 0.5V)\n-> F = 1.6 MHz\n-> tON = 353ns"
+	(text "Vin = 5V\nVout = 12V\nVout = Vin/(1-D)\n-> D = 56.5% (including diode drop 0.5V)\n-> F = 1.6 MHz\n-> tON = 353ns"
 		(exclude_from_sim no)
 		(at 205.994 151.892 0)
 		(effects
@@ -3688,7 +3760,7 @@
 		)
 		(uuid "3871e85e-c990-4916-b6ca-40b7b8eab762")
 	)
-	(hierarchical_label "11V"
+	(hierarchical_label "12V"
 		(shape output)
 		(at 203.2 190.5 180)
 		(effects
@@ -5398,7 +5470,7 @@
 				)
 			)
 		)
-		(property "Value" "11V"
+		(property "Value" "12V"
 			(at 215.9 186.944 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5630,7 +5702,7 @@
 		)
 	)
 	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_105k")
+		(lib_id "BR_Resistors_0402:R_0402_115k")
 		(at 295.91 198.12 90)
 		(unit 1)
 		(body_style 1)
@@ -5650,8 +5722,8 @@
 				)
 			)
 		)
-		(property "Value" "105k"
-			(at 297.434 195.326 90)
+		(property "Value" "115k"
+			(at 297.942 195.072 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5673,7 +5745,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241947_FOJAN-FRC0402F1053TS_C2933067.pdf"
+		(property "Datasheet" "https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
 			(at 222.25 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -5685,19 +5757,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "105k 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 232.41 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" "FOJAN"
+		(property "Description" "115k 1% 100ppm 62.5mW Thick Film Resistor 0402"
 			(at 224.79 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -5709,7 +5769,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer Part Num" "FRC0402F1053TS"
+		(property "Manufacturer" "YAGEO"
 			(at 227.33 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -5721,7 +5781,7 @@
 				(justify left)
 			)
 		)
-		(property "BRE Number" "BRE-001545"
+		(property "Manufacturer Part Num" "RC0402FR-07115KL"
 			(at 229.87 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -5733,8 +5793,92 @@
 				(justify left)
 			)
 		)
-		(property "JLCPCB Part Num" "C2933067"
+		(property "BRE Number" "BRE-001267"
+			(at 232.41 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "JLCPCB Part Num" "C273341"
+			(at 250.19 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 1" "DigiKey"
 			(at 234.95 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 1" "YAG2956CT-ND"
+			(at 237.49 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 2" "DigiKey"
+			(at 240.03 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 2" "YAG2956CT-ND"
+			(at 242.57 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 3" "JLCPCB"
+			(at 245.11 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 3" "C273341"
+			(at 247.65 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5783,7 +5927,7 @@
 				)
 			)
 		)
-		(property "Value" "11V"
+		(property "Value" "12V"
 			(at 320.04 174.244 0)
 			(show_name no)
 			(do_not_autoplace no)
