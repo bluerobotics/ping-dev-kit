@@ -1,9 +1,9 @@
 (version 1)
 (rule BGA_thin_traces
-	(constraint clearance (min 0.1mm))
-	(constraint track_width (min 0.1mm))
+	(constraint clearance (min 0.09mm))
+	(constraint track_width (min 0.09mm))
 	(constraint hole_clearance (min 0.15mm))
-	(condition "A.Width == 0.1mm && B.type != 'Zone'"))
+	(condition "A.Width <= 0.1mm && B.type != 'Zone'"))
 (rule BGA_default
 	(constraint clearance (min 0.1mm))
 	(constraint track_width (min 0.1mm))
