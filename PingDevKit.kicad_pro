@@ -552,12 +552,19 @@
         "wire_width": 6
       },
       {
+        "name": "CAN",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(175, 82, 255)",
+        "tuning_profile": ""
+      },
+      {
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.3,
         "name": "MDI",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
@@ -567,7 +574,7 @@
         "diff_pair_width": 0.2,
         "name": "MDI_PHY",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
@@ -577,7 +584,7 @@
         "diff_pair_width": 0.2,
         "name": "OCTOSPI",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       }
@@ -610,6 +617,12 @@
       ],
       "/Ethernet/MDI.TX-": [
         "MDI_PHY"
+      ],
+      "/FD_CAN/CANH": [
+        "CAN"
+      ],
+      "/FD_CAN/CANL": [
+        "CAN"
       ],
       "/G_EHT_PHY/1000BASE-T.E0_N": [
         "MDI"
