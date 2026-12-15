@@ -4905,8 +4905,8 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "BR_Virtual_Parts:GND"
-			(power global)
+		(symbol "BR_Virtual_Parts:GND_LOCAL"
+			(power local)
 			(pin_numbers
 				(hide yes)
 			)
@@ -4914,10 +4914,10 @@
 				(offset 0)
 				(hide yes)
 			)
-			(exclude_from_sim no)
+			(exclude_from_sim yes)
 			(in_bom no)
 			(on_board no)
-			(in_pos_files yes)
+			(in_pos_files no)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR013"
 				(at 0 -6.35 0)
@@ -4962,7 +4962,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4984,7 +4984,7 @@
 					)
 				)
 			)
-			(symbol "GND_0_1"
+			(symbol "GND_LOCAL_0_1"
 				(polyline
 					(pts
 						(xy -0.635 -1.905) (xy 0.635 -1.905)
@@ -5034,7 +5034,7 @@
 					)
 				)
 			)
-			(symbol "GND_1_1"
+			(symbol "GND_LOCAL_1_1"
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
@@ -5244,26 +5244,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "100 LINK LED"
-		(exclude_from_sim no)
-		(at 607.06 105.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "54b0a5c3-2b64-4e12-ba1b-f9dd75563f3a")
-	)
-	(text "1000 LINK LED"
-		(exclude_from_sim no)
-		(at 607.06 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "879c9ec3-c45d-4706-8ff0-ebeb3f119a8d")
-	)
 	(text "1000 LINK LED"
 		(exclude_from_sim no)
 		(at 125.73 161.29 0)
@@ -5285,22 +5265,10 @@
 		(uuid "d0f78202-0caa-46b3-878f-6570f98b226d")
 	)
 	(junction
-		(at 651.51 110.49)
-		(diameter 0)
-		(color 255 170 53 1)
-		(uuid "05039237-9cfe-4d36-aef1-79c1f401a244")
-	)
-	(junction
 		(at 242.57 186.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "13bfa1b9-b134-4d30-b987-7eeedbedf602")
-	)
-	(junction
-		(at 722.63 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "13d0c9a1-5312-47ce-afce-5c2ca14b6481")
 	)
 	(junction
 		(at 242.57 195.58)
@@ -5309,28 +5277,10 @@
 		(uuid "155b7fe8-1211-4288-a81e-263087f3ec6b")
 	)
 	(junction
-		(at 770.89 130.81)
+		(at 242.57 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "39c8c936-34ee-439b-8d27-a633e54d0893")
-	)
-	(junction
-		(at 722.63 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "441e561a-aa4a-4f96-a61a-f1d4026edca4")
-	)
-	(junction
-		(at 770.89 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "49b8133f-fa7b-4ade-86e1-431fdd57c113")
-	)
-	(junction
-		(at 770.89 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "54a9cfea-7b62-4f91-acee-f88af913abc0")
+		(uuid "30adad85-52b5-4bf6-a423-ccd44cf3d098")
 	)
 	(junction
 		(at 283.21 195.58)
@@ -5339,34 +5289,16 @@
 		(uuid "6dcc5998-f926-446e-9efa-b3ac5ef47581")
 	)
 	(junction
-		(at 770.89 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "74f288d1-b5e4-4fdf-9df0-f050d05fdec7")
-	)
-	(junction
 		(at 283.21 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "775c218c-8254-443e-b27e-f6192502147b")
 	)
 	(junction
-		(at 618.49 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b37d67f-a644-4123-b69d-9e1d34761dae")
-	)
-	(junction
-		(at 770.89 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b746f27-50b4-48de-ad63-f9b7d4f29b9c")
-	)
-	(junction
 		(at 242.57 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "96aa8751-5c4b-4b43-a516-ce92d73a5cbe")
+		(uuid "7b36f902-c210-4d81-a008-a78d870d8ec8")
 	)
 	(junction
 		(at 283.21 138.43)
@@ -5375,34 +5307,10 @@
 		(uuid "9bded70e-8bf4-4238-9389-33feadb590a3")
 	)
 	(junction
-		(at 722.63 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aa022bf7-8682-424a-b8c3-58792c2bb440")
-	)
-	(junction
-		(at 722.63 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad8d42d8-cbfe-4a6e-8768-bdc7b568463f")
-	)
-	(junction
-		(at 722.63 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "be057070-eda3-4c22-aa05-4624fa0984ef")
-	)
-	(junction
 		(at 242.57 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c573ab16-529a-4aee-be04-59bd2cb4141c")
-	)
-	(junction
-		(at 242.57 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d265adfc-97ee-4af8-8cdc-7ad334aaa7c3")
+		(uuid "ae9fda76-1edb-4c65-9f94-ceb891af375d")
 	)
 	(junction
 		(at 283.21 186.69)
@@ -5423,15 +5331,6 @@
 		(uuid "ee402270-38c6-4b64-9210-5ebe09895f45")
 	)
 	(bus_entry
-		(at 646.43 128.27)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "089fd242-3417-473e-9189-9752f9703118")
-	)
-	(bus_entry
 		(at 321.31 156.21)
 		(size -2.54 2.54)
 		(stroke
@@ -5448,105 +5347,6 @@
 			(type default)
 		)
 		(uuid "0b1073e2-b159-4bf6-8c06-d3b9bb7b0a81")
-	)
-	(bus_entry
-		(at 646.43 113.03)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "120294fe-31b5-4eee-8abd-4c9fd2a585d4")
-	)
-	(bus_entry
-		(at 725.17 110.49)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ff60449-96c0-4875-a658-1a5342801e80")
-	)
-	(bus_entry
-		(at 646.43 110.49)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24ca3465-2957-4995-80e9-568a4b1cc797")
-	)
-	(bus_entry
-		(at 763.27 107.95)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e716475-bbd5-45fd-ae14-f4c4c432f737")
-	)
-	(bus_entry
-		(at 727.71 120.65)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46f8797e-08b4-4d02-a35c-2049f71ba25e")
-	)
-	(bus_entry
-		(at 763.27 133.35)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5937ded0-269e-4d29-b20a-75ba0263d637")
-	)
-	(bus_entry
-		(at 725.17 135.89)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e829a84-3b5c-4f0b-9bd1-5b36466e38e4")
-	)
-	(bus_entry
-		(at 646.43 125.73)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "638739bb-b96c-4d4d-bfa0-eec08995c9ce")
-	)
-	(bus_entry
-		(at 765.81 97.79)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "667c61eb-bd54-4aaa-9a51-808841682825")
-	)
-	(bus_entry
-		(at 727.71 133.35)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6863a01c-535e-42e5-b07e-e75e32719418")
-	)
-	(bus_entry
-		(at 763.27 95.25)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b3d4a8b-5bf9-4562-9e5a-65100183bc58")
 	)
 	(bus_entry
 		(at 321.31 125.73)
@@ -5567,60 +5367,6 @@
 		(uuid "86ce0cc7-ba00-4c1b-bf66-9aadcfe1018d")
 	)
 	(bus_entry
-		(at 727.71 95.25)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8962edec-87af-4fdc-942d-ac58f808bcea")
-	)
-	(bus_entry
-		(at 725.17 123.19)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a9ac03b-2a0d-4b45-950e-30d4dba99f78")
-	)
-	(bus_entry
-		(at 646.43 105.41)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92cb0842-607d-4066-95bc-6eb8e91fdee7")
-	)
-	(bus_entry
-		(at 643.89 118.11)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "944b93bd-9237-49c7-aab5-7e2abe8f2151")
-	)
-	(bus_entry
-		(at 765.81 123.19)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9602f945-a818-45db-8ba8-c15a792f2409")
-	)
-	(bus_entry
-		(at 727.71 107.95)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ae3a0ad-82e9-4629-abb2-20be0d937599")
-	)
-	(bus_entry
 		(at 321.31 130.81)
 		(size -2.54 2.54)
 		(stroke
@@ -5628,42 +5374,6 @@
 			(type default)
 		)
 		(uuid "a31318fb-da62-41ee-a7e4-bffc736d08ca")
-	)
-	(bus_entry
-		(at 646.43 118.11)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a33c4ad2-decf-475b-9736-abfcce881dbe")
-	)
-	(bus_entry
-		(at 765.81 110.49)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa3257ef-4cd8-4b29-9c97-b3fa08e1896d")
-	)
-	(bus_entry
-		(at 763.27 120.65)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0c09acd-c6af-46fc-8ca8-7080caa8c895")
-	)
-	(bus_entry
-		(at 725.17 97.79)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc065ff1-f4ca-4c87-8554-55f4eee6c640")
 	)
 	(bus_entry
 		(at 321.31 163.83)
@@ -5675,15 +5385,6 @@
 		(uuid "bf5816b2-8915-4017-8054-536eca8fd1e8")
 	)
 	(bus_entry
-		(at 646.43 107.95)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfa0ec54-3333-45c9-a52b-722783f0792e")
-	)
-	(bus_entry
 		(at 321.31 138.43)
 		(size -2.54 2.54)
 		(stroke
@@ -5691,15 +5392,6 @@
 			(type default)
 		)
 		(uuid "e358b546-253a-4f2c-8a11-abe2e9858621")
-	)
-	(bus_entry
-		(at 765.81 135.89)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef92254d-923a-4415-a3d3-bc55055bba03")
 	)
 	(bus_entry
 		(at 321.31 143.51)
@@ -5740,17 +5432,6 @@
 		)
 		(uuid "04144747-c383-42a1-b48e-4c7f82014588")
 	)
-	(bus
-		(pts
-			(xy 651.51 110.49) (xy 651.51 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 170 53 1)
-		)
-		(uuid "0470c552-61a7-4db0-ad1d-975e687c648d")
-	)
 	(wire
 		(pts
 			(xy 187.96 151.13) (xy 185.42 148.59)
@@ -5761,16 +5442,6 @@
 			(color 33 123 255 1)
 		)
 		(uuid "04a234de-73f7-4c98-8e18-05751f727303")
-	)
-	(wire
-		(pts
-			(xy 763.27 113.03) (xy 758.19 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07cd534b-2afa-40b7-bce8-941187a7baa5")
 	)
 	(wire
 		(pts
@@ -5785,6 +5456,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 163.83) (xy 242.57 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08e5bb49-9b5d-49fd-92e4-147fb8efd9dc")
+	)
+	(wire
+		(pts
 			(xy 276.86 166.37) (xy 318.77 166.37)
 		)
 		(stroke
@@ -5792,26 +5473,6 @@
 			(type default)
 		)
 		(uuid "097c8bcd-6936-4794-8226-358776a6642a")
-	)
-	(wire
-		(pts
-			(xy 770.89 118.11) (xy 770.89 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f6313a5-004d-4599-b361-2a50ca1f7eb4")
-	)
-	(wire
-		(pts
-			(xy 763.27 107.95) (xy 758.19 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10d6aebb-67d4-4679-a8a7-53cd23cd41ae")
 	)
 	(wire
 		(pts
@@ -5835,16 +5496,6 @@
 	)
 	(wire
 		(pts
-			(xy 770.89 162.56) (xy 770.89 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "138e0559-796b-47e0-a1b4-56a050ca8344")
-	)
-	(wire
-		(pts
 			(xy 227.33 153.67) (xy 232.41 158.75)
 		)
 		(stroke
@@ -5853,27 +5504,6 @@
 			(color 33 123 255 1)
 		)
 		(uuid "1409ad64-fe7a-43c3-8195-3dc57449c6e7")
-	)
-	(wire
-		(pts
-			(xy 600.71 110.49) (xy 603.25 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15f2f266-de8e-41fe-8473-e607ec5032b9")
-	)
-	(bus
-		(pts
-			(xy 646.43 105.41) (xy 697.23 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 25 155 0 1)
-		)
-		(uuid "16dace70-b0c8-4db5-b079-8c89ad263c83")
 	)
 	(wire
 		(pts
@@ -5898,16 +5528,6 @@
 	)
 	(wire
 		(pts
-			(xy 722.63 162.56) (xy 740.41 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c343265-0820-4180-8a26-2f9f0733745f")
-	)
-	(wire
-		(pts
 			(xy 156.21 143.51) (xy 223.52 143.51)
 		)
 		(stroke
@@ -5918,16 +5538,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 151.13) (xy 242.57 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fba6bba-1dfd-4d32-a18d-2b5d6b80b123")
-	)
-	(wire
-		(pts
 			(xy 283.21 151.13) (xy 283.21 138.43)
 		)
 		(stroke
@@ -5935,58 +5545,6 @@
 			(type default)
 		)
 		(uuid "20a9294e-d5eb-4a1c-8653-05c9c9fab0cc")
-	)
-	(bus
-		(pts
-			(xy 646.43 113.03) (xy 697.23 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 86 81 255 1)
-		)
-		(uuid "214f9ee6-40a2-4aac-aa96-69a621bb38e2")
-	)
-	(wire
-		(pts
-			(xy 600.71 125.73) (xy 612.14 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25fc638b-3450-4696-89c1-87b296ad53bc")
-	)
-	(wire
-		(pts
-			(xy 637.54 123.19) (xy 643.89 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "288e1049-52ab-4b8b-a820-5b6d80432890")
-	)
-	(bus
-		(pts
-			(xy 646.43 128.27) (xy 697.23 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 213 0 22 1)
-		)
-		(uuid "28a7ba4f-6f4d-4e8b-842a-2052fdaa929d")
-	)
-	(wire
-		(pts
-			(xy 770.89 105.41) (xy 770.89 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a67f9d1-6387-4269-b88b-407e65c57cc9")
 	)
 	(wire
 		(pts
@@ -6053,16 +5611,6 @@
 	)
 	(wire
 		(pts
-			(xy 722.63 130.81) (xy 723.9 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37c8002d-07cc-490a-afcc-c85b13991a51")
-	)
-	(wire
-		(pts
 			(xy 283.21 138.43) (xy 276.86 138.43)
 		)
 		(stroke
@@ -6070,27 +5618,6 @@
 			(type default)
 		)
 		(uuid "382ac606-79ba-4bdc-a70d-14522ab2df7b")
-	)
-	(wire
-		(pts
-			(xy 722.63 105.41) (xy 723.9 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "388f013e-d176-4471-8033-29a2de4e6f03")
-	)
-	(bus
-		(pts
-			(xy 697.23 113.03) (xy 697.23 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 86 81 255 1)
-		)
-		(uuid "3b060054-87f0-4386-818c-0ba88172304f")
 	)
 	(wire
 		(pts
@@ -6104,57 +5631,6 @@
 	)
 	(wire
 		(pts
-			(xy 722.63 130.81) (xy 722.63 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c8f7dc8-7eaf-4e5d-855d-68ec0297f56f")
-	)
-	(wire
-		(pts
-			(xy 770.89 105.41) (xy 758.19 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c938a84-a628-4456-9070-61426043c922")
-	)
-	(wire
-		(pts
-			(xy 618.49 96.52) (xy 618.49 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3edcc785-af83-4877-a3e5-4ff651474796")
-	)
-	(bus
-		(pts
-			(xy 646.43 125.73) (xy 646.43 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 213 0 22 1)
-		)
-		(uuid "40b3694f-791a-4b3c-8031-0521999cb1ff")
-	)
-	(wire
-		(pts
-			(xy 731.52 130.81) (xy 732.79 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41c18d2e-5eb3-4205-86fd-1fcfd95a5d6a")
-	)
-	(wire
-		(pts
 			(xy 119.38 158.75) (xy 130.81 158.75)
 		)
 		(stroke
@@ -6165,16 +5641,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 125.73) (xy 242.57 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "447fe254-fe7d-4658-8c5a-2e74be478ff8")
-	)
-	(wire
-		(pts
 			(xy 283.21 163.83) (xy 276.86 163.83)
 		)
 		(stroke
@@ -6182,27 +5648,6 @@
 			(type default)
 		)
 		(uuid "457235ae-36b2-4651-97ff-33465ad57281")
-	)
-	(bus
-		(pts
-			(xy 697.23 128.27) (xy 697.23 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 213 0 22 1)
-		)
-		(uuid "47023d38-7562-44e0-962d-a0f505b91665")
-	)
-	(wire
-		(pts
-			(xy 722.63 165.1) (xy 722.63 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4731982f-f1a7-44c4-a531-f5786fa4ea8c")
 	)
 	(wire
 		(pts
@@ -6237,16 +5682,6 @@
 	)
 	(wire
 		(pts
-			(xy 589.28 123.19) (xy 589.28 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d7394ba-c844-4f21-8c2b-145d88b7a712")
-	)
-	(wire
-		(pts
 			(xy 137.16 129.54) (xy 137.16 134.62)
 		)
 		(stroke
@@ -6254,37 +5689,6 @@
 			(type default)
 		)
 		(uuid "50aaa704-9574-46af-8a25-48b6c00c5f13")
-	)
-	(wire
-		(pts
-			(xy 722.63 153.67) (xy 741.68 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53719812-ec09-4c75-bb6c-71f3072763ee")
-	)
-	(wire
-		(pts
-			(xy 637.54 110.49) (xy 643.89 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55778073-cfd6-4f00-ac3f-40ed94df1d55")
-	)
-	(bus
-		(pts
-			(xy 651.51 110.49) (xy 725.17 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 170 53 1)
-		)
-		(uuid "588cd47f-84bc-4868-84aa-e5ce765d988f")
 	)
 	(wire
 		(pts
@@ -6308,49 +5712,6 @@
 	)
 	(wire
 		(pts
-			(xy 763.27 120.65) (xy 758.19 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "622b2907-ccd6-450b-aac4-b3ee00ec5c7f")
-	)
-	(bus
-		(pts
-			(xy 765.81 110.49) (xy 816.61 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 170 53 1)
-		)
-		(uuid "6365fa88-480b-4fdd-b24a-2ee94cc44526")
-	)
-	(bus
-		(pts
-			(xy 765.81 97.79) (xy 816.61 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 25 155 0 1)
-		)
-		(uuid "6643b77c-49da-445e-a0fa-9e06435c91e2")
-	)
-	(bus
-		(pts
-			(xy 697.23 123.19) (xy 725.17 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 86 81 255 1)
-		)
-		(uuid "66bd46eb-f8b7-4b04-8ae8-3e33dac000f4")
-	)
-	(wire
-		(pts
 			(xy 251.46 171.45) (xy 234.95 171.45)
 		)
 		(stroke
@@ -6362,74 +5723,13 @@
 	)
 	(wire
 		(pts
-			(xy 731.52 92.71) (xy 732.79 92.71)
+			(xy 242.57 151.13) (xy 242.57 163.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6890e960-ed12-4770-917a-54a44cad6a69")
-	)
-	(wire
-		(pts
-			(xy 746.76 153.67) (xy 770.89 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6953d73f-0870-4449-91aa-9deeeaefc805")
-	)
-	(wire
-		(pts
-			(xy 643.89 118.11) (xy 637.54 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ad49ff8-e829-4736-b6e2-80e9e6ced84b")
-	)
-	(wire
-		(pts
-			(xy 727.71 113.03) (xy 732.79 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b47a4ca-3c6b-4a3d-ad3e-0fe3b19f0f7f")
-	)
-	(bus
-		(pts
-			(xy 646.43 107.95) (xy 646.43 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 25 155 0 1)
-		)
-		(uuid "6b48a268-f62f-4739-851c-75bd515da299")
-	)
-	(wire
-		(pts
-			(xy 637.54 125.73) (xy 643.89 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "726dbb68-ebe8-4a8c-aa4e-94c9a44b9f5e")
-	)
-	(wire
-		(pts
-			(xy 722.63 105.41) (xy 722.63 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7292a260-f340-4c85-b3a1-1238e42e8bd4")
+		(uuid "6ec9eb24-e831-44f0-8887-a1eda5fed778")
 	)
 	(wire
 		(pts
@@ -6451,6 +5751,16 @@
 			(type default)
 		)
 		(uuid "7810f802-20ca-42be-8849-e05debe063d8")
+	)
+	(wire
+		(pts
+			(xy 242.57 138.43) (xy 242.57 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78481cb3-8e54-4f4c-9981-ea181a8015dd")
 	)
 	(wire
 		(pts
@@ -6476,16 +5786,6 @@
 	)
 	(wire
 		(pts
-			(xy 770.89 153.67) (xy 770.89 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b0448ec-5cdb-46f1-ae9e-fc3315d823b2")
-	)
-	(wire
-		(pts
 			(xy 229.87 151.13) (xy 187.96 151.13)
 		)
 		(stroke
@@ -6494,16 +5794,6 @@
 			(color 33 123 255 1)
 		)
 		(uuid "7b6a4ac4-9a48-4ccc-95aa-27a6c9424bf2")
-	)
-	(wire
-		(pts
-			(xy 763.27 100.33) (xy 758.19 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c3db666-77c6-4f13-af47-ca5949ba6f1f")
 	)
 	(wire
 		(pts
@@ -6518,16 +5808,6 @@
 	)
 	(wire
 		(pts
-			(xy 727.71 95.25) (xy 732.79 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80b2b7ad-f82d-47a7-b129-4fd296eb3e66")
-	)
-	(wire
-		(pts
 			(xy 107.95 156.21) (xy 121.92 156.21)
 		)
 		(stroke
@@ -6535,36 +5815,6 @@
 			(type default)
 		)
 		(uuid "8109096e-234d-43ad-abc8-7bcd08190c78")
-	)
-	(wire
-		(pts
-			(xy 763.27 95.25) (xy 758.19 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "811929f7-23c9-4986-ac4a-ab1139e0ad60")
-	)
-	(wire
-		(pts
-			(xy 612.14 107.95) (xy 600.71 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81a26cfd-18e5-4216-b080-510a5e81b083")
-	)
-	(wire
-		(pts
-			(xy 727.71 107.95) (xy 732.79 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81cd63f7-7232-495d-8088-a67b547cb7dd")
 	)
 	(bus
 		(pts
@@ -6575,28 +5825,6 @@
 			(type default)
 		)
 		(uuid "827dbbf5-2cc2-42e4-9bd9-0dda9d8d73fc")
-	)
-	(bus
-		(pts
-			(xy 646.43 115.57) (xy 646.43 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 86 81 255 1)
-		)
-		(uuid "8538f465-84c3-47f2-9723-58965cd29eb6")
-	)
-	(bus
-		(pts
-			(xy 646.43 118.11) (xy 651.51 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 170 53 1)
-		)
-		(uuid "85a4b089-01ad-4187-88e4-62fc30536f3a")
 	)
 	(wire
 		(pts
@@ -6621,38 +5849,6 @@
 	)
 	(wire
 		(pts
-			(xy 637.54 120.65) (xy 643.89 120.65)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 255 170 53 1)
-		)
-		(uuid "8dcac236-37e9-48ce-bde1-8ec098855e07")
-	)
-	(wire
-		(pts
-			(xy 727.71 100.33) (xy 732.79 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f814820-daa6-4312-ae3e-bdf1fcf03b1d")
-	)
-	(bus
-		(pts
-			(xy 697.23 135.89) (xy 725.17 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 213 0 22 1)
-		)
-		(uuid "8f9fff51-a3a0-476a-9ea0-bec9e3e615fa")
-	)
-	(wire
-		(pts
 			(xy 156.21 148.59) (xy 185.42 148.59)
 		)
 		(stroke
@@ -6672,17 +5868,6 @@
 		)
 		(uuid "92f9e7a6-37fe-4cd8-a8c6-05089ac94610")
 	)
-	(bus
-		(pts
-			(xy 765.81 135.89) (xy 816.61 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 213 0 22 1)
-		)
-		(uuid "95558115-65b8-4735-a28a-a78fd1c3ed28")
-	)
 	(wire
 		(pts
 			(xy 227.33 146.05) (xy 232.41 140.97)
@@ -6696,56 +5881,6 @@
 	)
 	(wire
 		(pts
-			(xy 610.87 96.52) (xy 610.87 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9805f84e-9ff1-4057-b32a-03584f6691b7")
-	)
-	(wire
-		(pts
-			(xy 722.63 162.56) (xy 722.63 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9abd4400-551c-428a-846b-007c71677d32")
-	)
-	(wire
-		(pts
-			(xy 763.27 138.43) (xy 758.19 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e7150a3-3f8c-47a7-a81a-b48eeb06cdaa")
-	)
-	(wire
-		(pts
-			(xy 618.49 96.52) (xy 631.19 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0ce3744-ba7b-4e49-ab1b-bda2dcbd8123")
-	)
-	(wire
-		(pts
-			(xy 763.27 125.73) (xy 758.19 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3a5dad1-d859-455e-ae22-2c3b24d36f1c")
-	)
-	(wire
-		(pts
 			(xy 251.46 128.27) (xy 233.68 128.27)
 		)
 		(stroke
@@ -6753,27 +5888,6 @@
 			(type dash)
 		)
 		(uuid "a3ff928b-4c22-42c4-b594-a1d24527afb6")
-	)
-	(bus
-		(pts
-			(xy 765.81 123.19) (xy 816.61 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 86 81 255 1)
-		)
-		(uuid "a601ba23-2b06-4b4b-bc54-0ddbc4c23fcb")
-	)
-	(wire
-		(pts
-			(xy 770.89 146.05) (xy 770.89 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a866620d-d5ea-4dcb-a1bd-23eee78b4bb7")
 	)
 	(wire
 		(pts
@@ -6784,16 +5898,6 @@
 			(type default)
 		)
 		(uuid "ab67ed53-c493-44a8-8a96-50358827a976")
-	)
-	(wire
-		(pts
-			(xy 731.52 105.41) (xy 732.79 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab96dd1f-8cd2-4d16-a056-004a102db1c7")
 	)
 	(wire
 		(pts
@@ -6817,26 +5921,6 @@
 	)
 	(wire
 		(pts
-			(xy 727.71 138.43) (xy 732.79 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad5eb2df-39d6-4a38-ba36-bad58d6d4bf6")
-	)
-	(wire
-		(pts
-			(xy 770.89 92.71) (xy 758.19 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0adc127-8f2c-4066-ac28-3846436e2656")
-	)
-	(wire
-		(pts
 			(xy 222.25 158.75) (xy 234.95 171.45)
 		)
 		(stroke
@@ -6845,37 +5929,6 @@
 			(color 181 77 0 1)
 		)
 		(uuid "b2913243-4477-4539-b165-312cd17c347a")
-	)
-	(bus
-		(pts
-			(xy 646.43 110.49) (xy 651.51 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 170 53 1)
-		)
-		(uuid "b2ebdc8e-4da7-4c7e-878e-6d30a73c7074")
-	)
-	(wire
-		(pts
-			(xy 610.87 123.19) (xy 612.14 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3bfbcd0-1a8b-4211-9ef5-6c60bf98acc9")
-	)
-	(wire
-		(pts
-			(xy 643.89 113.03) (xy 637.54 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3d3364a-4bf4-4de8-a52d-352b17d26c61")
 	)
 	(wire
 		(pts
@@ -6896,16 +5949,6 @@
 			(type default)
 		)
 		(uuid "bb16f9de-427b-4e03-93d9-9e00a616462a")
-	)
-	(wire
-		(pts
-			(xy 610.87 96.52) (xy 618.49 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bbb89aa4-9b92-43ed-ba82-1c1a9b4c19c5")
 	)
 	(wire
 		(pts
@@ -6940,86 +5983,6 @@
 	)
 	(wire
 		(pts
-			(xy 722.63 118.11) (xy 723.9 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c18b6d12-9ffe-4aa0-9930-36a5a55ba09e")
-	)
-	(wire
-		(pts
-			(xy 612.14 110.49) (xy 610.87 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c25149e2-be5a-49a4-b46c-5b7c1f7d1e46")
-	)
-	(wire
-		(pts
-			(xy 727.71 120.65) (xy 732.79 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c27ac776-9003-426c-a7eb-bb5be3e65a7d")
-	)
-	(wire
-		(pts
-			(xy 770.89 118.11) (xy 758.19 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2c77a03-5414-4601-93d1-bafa40c59d2a")
-	)
-	(wire
-		(pts
-			(xy 643.89 115.57) (xy 637.54 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4d1e8cd-1903-43ad-8ce5-df5e55aafe9d")
-	)
-	(wire
-		(pts
-			(xy 727.71 133.35) (xy 732.79 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6dd4bbf-40d6-459a-ad75-05c455f32383")
-	)
-	(wire
-		(pts
-			(xy 242.57 138.43) (xy 242.57 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7994bb3-2509-40b9-9fee-3042f438a42f")
-	)
-	(wire
-		(pts
-			(xy 770.89 140.97) (xy 770.89 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c98a7580-ced3-4a7b-91d8-89d846e0d7b3")
-	)
-	(wire
-		(pts
 			(xy 283.21 163.83) (xy 283.21 151.13)
 		)
 		(stroke
@@ -7027,27 +5990,6 @@
 			(type default)
 		)
 		(uuid "ce19cf09-2add-470e-b1fa-96ca2f60d28b")
-	)
-	(wire
-		(pts
-			(xy 722.63 92.71) (xy 722.63 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce6392fa-1712-4eaa-b8cb-655092be69b2")
-	)
-	(bus
-		(pts
-			(xy 697.23 97.79) (xy 725.17 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 25 155 0 1)
-		)
-		(uuid "cfe2a388-27fe-4c6a-812c-838b7beafc9d")
 	)
 	(wire
 		(pts
@@ -7072,17 +6014,7 @@
 	)
 	(wire
 		(pts
-			(xy 748.03 162.56) (xy 770.89 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3e729e4-35d2-4526-b701-db8fa794594f")
-	)
-	(wire
-		(pts
-			(xy 242.57 163.83) (xy 242.57 173.99)
+			(xy 242.57 125.73) (xy 242.57 138.43)
 		)
 		(stroke
 			(width 0)
@@ -7123,16 +6055,6 @@
 	)
 	(wire
 		(pts
-			(xy 722.63 146.05) (xy 722.63 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d947a928-ed9e-4f1d-b4d3-3bb6d55e5301")
-	)
-	(wire
-		(pts
 			(xy 229.87 151.13) (xy 232.41 153.67)
 		)
 		(stroke
@@ -7141,26 +6063,6 @@
 			(color 33 123 255 1)
 		)
 		(uuid "dc27d1d2-557a-4835-9db1-fc79ae1467d3")
-	)
-	(wire
-		(pts
-			(xy 637.54 107.95) (xy 643.89 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dda5e43c-768d-4ce0-b3a8-6d9aa0bf1de9")
-	)
-	(wire
-		(pts
-			(xy 731.52 118.11) (xy 732.79 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "def2612e-dc64-4bb1-b4d2-639fd1d4b8e3")
 	)
 	(wire
 		(pts
@@ -7226,36 +6128,6 @@
 	)
 	(wire
 		(pts
-			(xy 722.63 92.71) (xy 723.9 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea8022e5-9ec8-4623-b5ec-2b5f3af1b437")
-	)
-	(wire
-		(pts
-			(xy 763.27 133.35) (xy 758.19 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eaa7083a-2095-4001-b192-251e36588139")
-	)
-	(wire
-		(pts
-			(xy 631.19 96.52) (xy 631.19 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb7e9994-51c1-45bb-8c62-7976849434f7")
-	)
-	(wire
-		(pts
 			(xy 283.21 151.13) (xy 276.86 151.13)
 		)
 		(stroke
@@ -7283,16 +6155,6 @@
 			(type default)
 		)
 		(uuid "f041578d-8718-4a49-a3d6-a72b0300d7a8")
-	)
-	(wire
-		(pts
-			(xy 770.89 130.81) (xy 770.89 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f10a1d85-efbb-4070-93f0-56f84db3783a")
 	)
 	(wire
 		(pts
@@ -7326,16 +6188,6 @@
 	)
 	(wire
 		(pts
-			(xy 589.28 123.19) (xy 603.25 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f96dee26-23ee-421d-8cba-9cb56519a373")
-	)
-	(wire
-		(pts
 			(xy 242.57 195.58) (xy 242.57 186.69)
 		)
 		(stroke
@@ -7354,57 +6206,6 @@
 		)
 		(uuid "fb08ffe9-cf49-4b3d-bb5d-d3c6eef959be")
 	)
-	(bus
-		(pts
-			(xy 697.23 105.41) (xy 697.23 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 25 155 0 1)
-		)
-		(uuid "fc3af41e-205b-484c-aac9-c362607be7e9")
-	)
-	(wire
-		(pts
-			(xy 727.71 125.73) (xy 732.79 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcea9530-84e2-430d-8a17-5d05513ab6ce")
-	)
-	(wire
-		(pts
-			(xy 770.89 130.81) (xy 758.19 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe6d6f62-996b-4758-a34a-d34806865787")
-	)
-	(wire
-		(pts
-			(xy 722.63 118.11) (xy 722.63 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fea65f70-8f96-4b48-8274-8071c5b76f62")
-	)
-	(label "A.N"
-		(at 732.79 100.33 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "04017f77-7583-430e-9cdf-78c8b9647bec")
-	)
 	(label "1000BASE-T.E1_N"
 		(at 317.5 146.05 180)
 		(effects
@@ -7415,16 +6216,6 @@
 		)
 		(uuid "13f8e754-c4fe-4003-a103-3ae1aad4a469")
 	)
-	(label "BP.N"
-		(at 758.19 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "15a884f1-af94-447e-830b-42a4f4cfbcba")
-	)
 	(label "1000BASE-T.E3_N"
 		(at 317.5 171.45 180)
 		(effects
@@ -7434,16 +6225,6 @@
 			(justify right bottom)
 		)
 		(uuid "1b236925-7c4a-4520-9b38-f1a0306ed98f")
-	)
-	(label "B.N"
-		(at 732.79 113.03 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1ebe1c4e-ebdf-40ee-83c2-6ce52db627d4")
 	)
 	(label "1000BASE-T.E2_P"
 		(at 317.5 153.67 180)
@@ -7465,26 +6246,6 @@
 		)
 		(uuid "2c9c0596-9a5e-427b-a87a-9bea9852f565")
 	)
-	(label "A.P"
-		(at 637.54 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3214f0ad-8f07-4baa-964d-5550f5254654")
-	)
-	(label "AP.P"
-		(at 758.19 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "327a3c83-45f5-4d4f-b3b6-bcefca7d6850")
-	)
 	(label "C_P"
 		(at 165.1 148.59 180)
 		(effects
@@ -7494,16 +6255,6 @@
 			(justify right bottom)
 		)
 		(uuid "35960b85-fc6f-46a5-be81-04be25aadf94")
-	)
-	(label "A.N"
-		(at 637.54 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3e894b9b-b799-443e-ad2e-4cace4e6dd27")
 	)
 	(label "C_N"
 		(at 165.1 151.13 180)
@@ -7515,16 +6266,6 @@
 		)
 		(uuid "4179055e-5b97-443f-a26f-2c850f68b9c1")
 	)
-	(label "B.N"
-		(at 637.54 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4afc55ab-bcc3-42c4-833c-4c0d7b5bd98d")
-	)
 	(label "A_P"
 		(at 165.1 140.97 180)
 		(effects
@@ -7535,16 +6276,6 @@
 		)
 		(uuid "4b491c66-c434-4e22-ae24-88bb8b76f77c")
 	)
-	(label "C{EDIFF}"
-		(at 664.21 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4d27a955-0ca4-40fa-8b0b-61ae7215035e")
-	)
 	(label "1000BASE-T.E1_P"
 		(at 317.5 140.97 180)
 		(effects
@@ -7554,16 +6285,6 @@
 			(justify right bottom)
 		)
 		(uuid "4e1500c1-93d1-4489-9b58-a2727a2c13f0")
-	)
-	(label "B{EDIFF}"
-		(at 664.21 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4e759e1f-87d1-45de-9b8d-5fd7221de337")
 	)
 	(label "D_P"
 		(at 165.1 156.21 180)
@@ -7584,96 +6305,6 @@
 			(justify right bottom)
 		)
 		(uuid "548e76a9-a00e-4720-9bda-f71ae842ac7c")
-	)
-	(label "D{EDIFF}"
-		(at 664.21 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "582c8e81-3fc8-4faa-b52f-c1d3fb6d3111")
-	)
-	(label "D.P"
-		(at 637.54 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5a5dcdf6-4e57-4bc2-8e9d-ad9f892f6122")
-	)
-	(label "D.N"
-		(at 637.54 125.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "612ad51c-d3b9-4faf-be7a-4764e8a0bfca")
-	)
-	(label "CP.P"
-		(at 758.19 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "653ea88f-a6e6-43a2-b6b3-3d3937c3776c")
-	)
-	(label "B.P"
-		(at 637.54 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "65b79733-3a4b-41e4-b2d6-46df114b02c0")
-	)
-	(label "C.N"
-		(at 637.54 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "66c862d9-313b-4594-a14c-920efac3e8f0")
-	)
-	(label "DP.N"
-		(at 758.19 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "69e730f4-2966-429f-808f-a83b827e6768")
-	)
-	(label "CP.N"
-		(at 758.19 125.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "69ecc410-3ec5-4161-9bba-b574347b23bc")
-	)
-	(label "C.P"
-		(at 637.54 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "71177208-637f-42c5-b90c-cae18efb20da")
 	)
 	(label "D_N"
 		(at 165.1 158.75 180)
@@ -7705,16 +6336,6 @@
 		)
 		(uuid "8b5203f7-1a07-4341-9ee2-793f12dc136a")
 	)
-	(label "AP.N"
-		(at 758.19 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "98f636c8-8910-4707-8aef-52d3ec8902ea")
-	)
 	(label "B_N"
 		(at 165.1 153.67 180)
 		(effects
@@ -7724,76 +6345,6 @@
 			(justify right bottom)
 		)
 		(uuid "a0d7fa7c-f50a-4e0b-b50b-07c95674f813")
-	)
-	(label "A{EDIFF}"
-		(at 664.21 105.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a4f803b5-5a86-4c9e-829a-b1ef769ac328")
-	)
-	(label "BP.P"
-		(at 758.19 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a5145ea2-b0d5-409d-a30a-dcf70520ebbc")
-	)
-	(label "A.P"
-		(at 732.79 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a7340711-312a-467e-8f3e-846da99bc0c7")
-	)
-	(label "DP.P"
-		(at 758.19 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a763417a-335b-439d-bb0f-cbc81c481bfd")
-	)
-	(label "C.P"
-		(at 732.79 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b88923b6-a2eb-4d8c-8656-9fb725d973f0")
-	)
-	(label "D.N"
-		(at 732.79 138.43 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c6199e39-af36-4964-b3b3-12fbf0eda19c")
-	)
-	(label "C.P"
-		(at 637.54 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d726e41f-0f72-4524-9965-1be2fa23a152")
 	)
 	(label "A_N"
 		(at 165.1 143.51 180)
@@ -7815,46 +6366,6 @@
 		)
 		(uuid "dfd72644-954c-4397-ae19-8ad6be2f400c")
 	)
-	(label "C.N"
-		(at 732.79 125.73 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e462a682-0c63-468b-9993-228b6f9cc40a")
-	)
-	(label "B.P"
-		(at 732.79 107.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e5de9c96-a906-4987-81c4-865f88db4950")
-	)
-	(label "D.P"
-		(at 732.79 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f6f2e75e-ea36-4336-9f63-ce08df4eb1ad")
-	)
-	(label "C.N"
-		(at 637.54 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ff458ac9-ed27-44c9-b58a-a4b8cefa6bb8")
-	)
 	(hierarchical_label "1000LED"
 		(shape input)
 		(at 119.38 158.75 180)
@@ -7865,28 +6376,6 @@
 			(justify right)
 		)
 		(uuid "066ffd98-85c4-4640-ac2a-0e7075c3dab4")
-	)
-	(hierarchical_label "BP{EDIFF}"
-		(shape bidirectional)
-		(at 816.61 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0bfb2f4c-c159-4364-b5a4-e61ec893a1a4")
-	)
-	(hierarchical_label "DP{EDIFF}"
-		(shape bidirectional)
-		(at 816.61 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "53e55da9-10f3-4dd4-9156-d4deba29f4f1")
 	)
 	(hierarchical_label "100LED"
 		(shape input)
@@ -7899,28 +6388,6 @@
 		)
 		(uuid "540dc9f5-9d33-4c8c-a619-d201d0f46dc1")
 	)
-	(hierarchical_label "1000LED"
-		(shape input)
-		(at 600.71 125.73 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6876eed0-7c16-4a55-abc0-197117b06f43")
-	)
-	(hierarchical_label "CP{EDIFF}"
-		(shape bidirectional)
-		(at 816.61 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "89b99800-1444-43b0-9a68-416bd0c40c18")
-	)
 	(hierarchical_label "1000BASE-T{MDI}"
 		(shape bidirectional)
 		(at 323.85 125.73 0)
@@ -7931,39 +6398,6 @@
 			(justify left)
 		)
 		(uuid "8f51b480-c03a-4d4c-8a19-5ab8e8f2b4b7")
-	)
-	(hierarchical_label "AP{EDIFF}"
-		(shape bidirectional)
-		(at 816.61 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "afacaf90-829d-4a06-bf70-bedef6f343e1")
-	)
-	(hierarchical_label "100LED"
-		(shape input)
-		(at 600.71 107.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bba118b7-3eb0-43f2-b8b7-1009613eb7ba")
-	)
-	(hierarchical_label "3V3"
-		(shape input)
-		(at 600.71 110.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "be2e5d49-1310-4f42-b406-9bd03cdb3fc8")
 	)
 	(hierarchical_label "3V3"
 		(shape input)
@@ -7983,44 +6417,6 @@
 		(dnp no)
 		(polyline
 			(pts
-				(xy 796.29 93.98) (xy 796.29 139.7) (xy 808.99 139.7) (xy 808.99 93.98)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid "0d5804e9-ce89-479e-bac7-6b5b59286fb9")
-		)
-	)
-	(rule_area
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(polyline
-			(pts
-				(xy 636.27 104.14) (xy 636.27 129.54) (xy 648.97 129.54) (xy 648.97 104.14)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid "6430c811-a322-4afe-8591-72ea6570ed75")
-		)
-	)
-	(rule_area
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(polyline
-			(pts
 				(xy 160.02 137.16) (xy 160.02 162.56) (xy 167.64 162.56) (xy 167.64 137.16)
 			)
 			(stroke
@@ -8031,41 +6427,6 @@
 				(type none)
 			)
 			(uuid "c41096cf-20bd-4673-b60e-324065241d15")
-		)
-	)
-	(netclass_flag ""
-		(length 2.54)
-		(shape round)
-		(at 636.27 104.14 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "11d72d40-fd89-4ff5-9425-094840818aad")
-		(property "Netclass" "MDI"
-			(at 636.9685 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Component Class" ""
-			(at 332.74 -78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
 		)
 	)
 	(netclass_flag ""
@@ -8103,704 +6464,9 @@
 			)
 		)
 	)
-	(netclass_flag ""
-		(length 2.54)
-		(shape round)
-		(at 796.29 93.98 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b8143ff3-bb43-4971-9923-e42b2a73f056")
-		(property "Netclass" "MDI"
-			(at 796.9885 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Component Class" ""
-			(at 492.76 -88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_75R")
-		(at 246.38 138.43 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "043abf84-cf1c-40a5-9e22-e772549d3de7")
-		(property "Reference" "R904"
-			(at 243.84 137.16 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "75R"
-			(at 250.19 137.16 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 246.634 139.446 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
-			(at 246.38 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75R 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 246.38 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 227.33 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC0402FR-0775RL"
-			(at 246.38 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 224.79 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "311-75.0LRCT-ND"
-			(at 222.25 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "DigiKey"
-			(at 219.71 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "311-75.0LRTR-ND"
-			(at 217.17 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 214.63 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C114757"
-			(at 212.09 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000369"
-			(at 182.88 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C114757"
-			(at 200.66 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "21db533c-a91a-4b2a-a13c-c47ed890e27a")
-		)
-		(pin "2"
-			(uuid "d45c6948-a1df-4c83-b7c1-df07c38fe9b8")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R904")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "R904")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Connectors:RJ45_RC01812")
-		(at 134.62 161.29 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2204da71-e0b0-42e8-9f8e-1409490468fc")
-		(property "Reference" "J901"
-			(at 143.51 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RJ45 LoPro"
-			(at 143.51 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BR_Connectors:RJ45-TH_RC01812"
-			(at 134.62 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2007281106_RCH-RC01812_C708645.pdf"
-			(at 134.62 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "RJ45 Receptacle Connector, Low-Profile, with LEDs, No Magnetics SMD+PTH"
-			(at 134.62 232.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" "RCH"
-			(at 134.62 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC01812"
-			(at 134.62 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 1" "Digikey"
-			(at 134.62 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" ""
-			(at 134.62 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 134.62 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" ""
-			(at 134.62 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 134.62 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C708645"
-			(at 134.62 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000071"
-			(at 134.62 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C708645"
-			(at 134.62 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "12"
-			(uuid "7bcc0875-8f39-4f94-8852-5a4e48342535")
-		)
-		(pin "2"
-			(uuid "d8c8cc69-8e1b-4735-8109-d7bff00701cc")
-		)
-		(pin "10"
-			(uuid "9744dede-dd97-4de1-a08d-d17bebfadb44")
-		)
-		(pin "11"
-			(uuid "4efb148d-2dcc-4401-bb1d-f9a7552b7a28")
-		)
-		(pin "1"
-			(uuid "09bcffa4-27df-4e52-8f58-3cdc88871bba")
-		)
-		(pin "6"
-			(uuid "fe8a749b-5a1d-4727-9c4a-f41483138e4d")
-		)
-		(pin "MP2"
-			(uuid "b2e16dc9-9d49-4662-a2b5-500140b83fd7")
-		)
-		(pin "7"
-			(uuid "c98c04f5-47fa-4690-9007-09c050a9bcad")
-		)
-		(pin "3"
-			(uuid "1f2d5abe-f2b0-4e44-a9fd-2cfa6f793631")
-		)
-		(pin "4"
-			(uuid "68cbbc95-2a59-4ceb-9225-fa5e890462c7")
-		)
-		(pin "MP1"
-			(uuid "eac50e39-86bb-425b-b6d9-4b11f7bf1ec6")
-		)
-		(pin "9"
-			(uuid "41fbcaa2-5788-4a10-8662-aeebda363587")
-		)
-		(pin "8"
-			(uuid "e6e2e459-e2d9-4522-b57b-1e52992865f5")
-		)
-		(pin "5"
-			(uuid "1520d88e-0792-447a-ba93-4d68b781137d")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "J901")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "J901")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_1k")
-		(at 125.73 143.51 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2553d35d-2407-4d87-94f2-59306adebecc")
-		(property "Reference" "R901"
-			(at 120.65 146.05 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 129.54 146.05 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 201.93 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/app/datasheet/rchip/pyu-rc_group_51_rohs_l.pdf"
-			(at 199.39 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "1k 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 196.85 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 194.31 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC0402FR-071KL"
-			(at 191.77 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000311"
-			(at 189.23 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 186.69 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "311-1.00KLRCT-ND"
-			(at 184.15 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "DigiKey"
-			(at 181.61 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "311-1.00KLRTR-ND"
-			(at 179.07 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 176.53 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C106235"
-			(at 173.99 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C106235"
-			(at 171.45 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "c11c994c-b86c-4b47-a80f-24f5e30114f4")
-		)
-		(pin "2"
-			(uuid "cfe97a92-967a-4108-98a8-c27553245569")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R901")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "R901")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(symbol
 		(lib_id "BR_Capacitors_0201:C_0201_100nF_25V_X5R_10%")
-		(at 770.89 143.51 0)
+		(at 283.21 176.53 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8810,8 +6476,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "32f105f5-c767-4bea-9ec5-fd9d09a2fda8")
-		(property "Reference" "C?"
-			(at 773.43 142.24 0)
+		(property "Reference" "C906"
+			(at 285.75 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8822,7 +6488,7 @@
 			)
 		)
 		(property "Value" "100nF 25V"
-			(at 775.97 57.15 0)
+			(at 285.75 177.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8833,7 +6499,7 @@
 			)
 		)
 		(property "Footprint" "BR_Passives:C_0201_0603Metric-minimized"
-			(at 770.89 67.31 0)
+			(at 283.21 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8845,7 +6511,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2108070630_Murata-Electronics-GRM033R61E104KE14J_C2649540.pdf"
-			(at 770.89 69.85 0)
+			(at 283.21 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8857,7 +6523,7 @@
 			)
 		)
 		(property "Description" "100nF 25V X5R 10% Ceramic Capacitor 0201"
-			(at 770.89 72.39 0)
+			(at 283.21 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8869,7 +6535,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 770.89 74.93 0)
+			(at 283.21 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8881,7 +6547,7 @@
 			)
 		)
 		(property "Manufacturer Part Num" "GRM033R61E104KE14J"
-			(at 770.89 77.47 0)
+			(at 283.21 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8893,7 +6559,7 @@
 			)
 		)
 		(property "Supplier 1" "DigiKey"
-			(at 770.89 82.55 0)
+			(at 283.21 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8905,7 +6571,7 @@
 			)
 		)
 		(property "Supplier Part Num 1" "490-14571-1-ND"
-			(at 770.89 85.09 0)
+			(at 283.21 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8917,7 +6583,7 @@
 			)
 		)
 		(property "Supplier 2" "Mouser"
-			(at 770.89 87.63 0)
+			(at 283.21 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8929,7 +6595,7 @@
 			)
 		)
 		(property "Supplier Part Num 2" "81-GRM033R61E104KE4J"
-			(at 770.89 90.17 0)
+			(at 283.21 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8941,7 +6607,7 @@
 			)
 		)
 		(property "Supplier 3" "JLCPCB"
-			(at 770.89 92.71 0)
+			(at 283.21 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8953,7 +6619,7 @@
 			)
 		)
 		(property "Supplier Part Num 3" "C2649540"
-			(at 770.89 95.25 0)
+			(at 283.21 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8965,7 +6631,7 @@
 			)
 		)
 		(property "BRE Number" "BRE-000000"
-			(at 770.89 80.01 0)
+			(at 283.21 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8977,7 +6643,7 @@
 			)
 		)
 		(property "JLCPCB Part Num" "C76939"
-			(at 770.89 97.79 0)
+			(at 283.21 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8997,7 +6663,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "C?")
+					(reference "C906")
 					(unit 1)
 				)
 			)
@@ -9005,7 +6671,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 722.63 165.1 0)
+		(at 242.57 198.12 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -9016,7 +6682,7 @@
 		(dnp no)
 		(uuid "38008ef8-60d0-46cb-a829-ff36120c0703")
 		(property "Reference" "#PWR0911"
-			(at 722.63 170.18 0)
+			(at 242.57 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9027,7 +6693,7 @@
 			)
 		)
 		(property "Value" "CHASSISGND"
-			(at 722.757 168.91 0)
+			(at 242.697 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9037,7 +6703,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 722.63 166.37 0)
+			(at 242.57 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9048,7 +6714,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 722.63 166.37 0)
+			(at 242.57 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9059,7 +6725,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 722.63 165.1 0)
+			(at 242.57 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9083,7 +6749,7 @@
 	)
 	(symbol
 		(lib_id "BR_Resistors_0402:R_0402_75R")
-		(at 727.71 118.11 90)
+		(at 246.38 151.13 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9093,8 +6759,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a9cd6c2-96f0-40aa-a587-6623dd0d4af7")
-		(property "Reference" "R?"
-			(at 725.17 116.84 90)
+		(property "Reference" "R912"
+			(at 243.84 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9105,7 +6771,7 @@
 			)
 		)
 		(property "Value" "75R"
-			(at 731.52 116.84 90)
+			(at 250.19 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9115,7 +6781,7 @@
 			)
 		)
 		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 727.964 119.126 90)
+			(at 246.634 152.146 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9126,7 +6792,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
-			(at 727.71 118.11 0)
+			(at 246.38 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9137,7 +6803,7 @@
 			)
 		)
 		(property "Description" "75R 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 727.71 118.11 0)
+			(at 246.38 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9148,7 +6814,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 708.66 120.65 0)
+			(at 227.33 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9160,7 +6826,7 @@
 			)
 		)
 		(property "Manufacturer Part Num" "RC0402FR-0775RL"
-			(at 727.71 118.11 0)
+			(at 246.38 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9171,7 +6837,7 @@
 			)
 		)
 		(property "Supplier 1" "DigiKey"
-			(at 706.12 120.65 0)
+			(at 224.79 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9183,7 +6849,7 @@
 			)
 		)
 		(property "Supplier Part Num 1" "311-75.0LRCT-ND"
-			(at 703.58 120.65 0)
+			(at 222.25 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9195,7 +6861,7 @@
 			)
 		)
 		(property "Supplier 2" "DigiKey"
-			(at 701.04 120.65 0)
+			(at 219.71 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9207,7 +6873,7 @@
 			)
 		)
 		(property "Supplier Part Num 2" "311-75.0LRTR-ND"
-			(at 698.5 120.65 0)
+			(at 217.17 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9219,7 +6885,7 @@
 			)
 		)
 		(property "Supplier 3" "JLCPCB"
-			(at 695.96 120.65 0)
+			(at 214.63 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9231,7 +6897,7 @@
 			)
 		)
 		(property "Supplier Part Num 3" "C114757"
-			(at 693.42 120.65 0)
+			(at 212.09 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9243,7 +6909,7 @@
 			)
 		)
 		(property "BRE Number" "BRE-000369"
-			(at 664.21 118.11 0)
+			(at 182.88 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9255,7 +6921,7 @@
 			)
 		)
 		(property "JLCPCB Part Num" "C114757"
-			(at 681.99 118.11 0)
+			(at 200.66 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9275,2260 +6941,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_1k")
-		(at 607.06 123.19 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3acce6e3-4e9e-4c50-8d35-a9c09996e878")
-		(property "Reference" "R?"
-			(at 601.98 120.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 610.87 120.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 683.26 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/app/datasheet/rchip/pyu-rc_group_51_rohs_l.pdf"
-			(at 680.72 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "1k 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 678.18 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 675.64 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC0402FR-071KL"
-			(at 673.1 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000311"
-			(at 670.56 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 668.02 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "311-1.00KLRCT-ND"
-			(at 665.48 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "DigiKey"
-			(at 662.94 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "311-1.00KLRTR-ND"
-			(at 660.4 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 657.86 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C106235"
-			(at 655.32 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C106235"
-			(at 652.78 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "b5612ce9-1fac-461f-918a-695516647388")
-		)
-		(pin "2"
-			(uuid "f597d256-8412-4d85-868b-748436d74e98")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDPWR")
-		(at 610.87 97.79 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4df94fc9-beb6-45e5-a26e-2249459d3be9")
-		(property "Reference" "#PWR0910"
-			(at 610.87 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CHASSISGND"
-			(at 610.997 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 610.87 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 610.87 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 610.87 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8e6e345b-ce07-4ba4-890b-0fce952c01bc")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "#PWR0910")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_75R")
-		(at 246.38 125.73 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5195953d-1247-426a-83c8-cf7b38402d8a")
-		(property "Reference" "R903"
-			(at 243.84 124.46 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "75R"
-			(at 250.19 124.46 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 246.634 126.746 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
-			(at 246.38 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75R 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 246.38 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 227.33 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC0402FR-0775RL"
-			(at 246.38 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 224.79 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "311-75.0LRCT-ND"
-			(at 222.25 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "DigiKey"
-			(at 219.71 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "311-75.0LRTR-ND"
-			(at 217.17 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 214.63 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C114757"
-			(at 212.09 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000369"
-			(at 182.88 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C114757"
-			(at 200.66 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "e6092334-e05f-4d8f-81da-2b31edc10b0b")
-		)
-		(pin "2"
-			(uuid "334696cf-57e6-4fb5-9045-a173122f03f1")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R903")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "R903")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_75R")
-		(at 246.38 163.83 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "606dfcb5-b4b4-43b7-9821-ada243dc26f0")
-		(property "Reference" "R906"
-			(at 243.84 162.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "75R"
-			(at 250.19 162.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 246.634 164.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
-			(at 246.38 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75R 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 246.38 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 227.33 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC0402FR-0775RL"
-			(at 246.38 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 224.79 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "311-75.0LRCT-ND"
-			(at 222.25 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "DigiKey"
-			(at 219.71 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "311-75.0LRTR-ND"
-			(at 217.17 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 214.63 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C114757"
-			(at 212.09 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000369"
-			(at 182.88 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C114757"
-			(at 200.66 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "f5972d2e-2b0a-4a97-9d21-b6c37ac9bc0b")
-		)
-		(pin "2"
-			(uuid "33116069-a8b7-480e-825c-f1bf212c3200")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R906")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "R906")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_75R")
-		(at 727.71 105.41 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "63ad2f7e-0be9-42d8-8d48-74053c1074db")
-		(property "Reference" "R?"
-			(at 725.17 104.14 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "75R"
-			(at 731.52 104.14 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 727.964 106.426 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
-			(at 727.71 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75R 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 727.71 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 708.66 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC0402FR-0775RL"
-			(at 727.71 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 706.12 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "311-75.0LRCT-ND"
-			(at 703.58 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "DigiKey"
-			(at 701.04 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "311-75.0LRTR-ND"
-			(at 698.5 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 695.96 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C114757"
-			(at 693.42 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000369"
-			(at 664.21 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C114757"
-			(at 681.99 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "d6cd2174-d313-4490-bd88-2395a911d64d")
-		)
-		(pin "2"
-			(uuid "66059e34-5ec0-4a7f-af7b-04c82e3bed92")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_1k")
-		(at 607.06 110.49 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6967a4ff-ce04-4ee9-852b-783c845c300e")
-		(property "Reference" "R?"
-			(at 601.98 113.03 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 610.87 113.03 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 683.26 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/app/datasheet/rchip/pyu-rc_group_51_rohs_l.pdf"
-			(at 680.72 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "1k 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 678.18 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 675.64 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC0402FR-071KL"
-			(at 673.1 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000311"
-			(at 670.56 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 668.02 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "311-1.00KLRCT-ND"
-			(at 665.48 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "DigiKey"
-			(at 662.94 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "311-1.00KLRTR-ND"
-			(at 660.4 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 657.86 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C106235"
-			(at 655.32 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C106235"
-			(at 652.78 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "8c043401-6252-4a06-87f1-958a1b31b35e")
-		)
-		(pin "2"
-			(uuid "857b0569-dbb7-4c7a-8d04-8ca27f8eb972")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_1M")
-		(at 262.89 195.58 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "727419ff-0a3b-405a-babc-d6735b0d553d")
-		(property "Reference" "R907"
-			(at 262.89 198.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 262.89 200.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 263.144 194.564 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-AC_51_RoHS_L_10.pdf"
-			(at 262.89 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1M 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 262.89 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 243.84 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "AC0402FR-071ML"
-			(at 226.06 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 241.3 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "YAG3450CT-ND"
-			(at 238.76 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 236.22 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "603-AC0402FR-071ML"
-			(at 233.68 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 231.14 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C144787"
-			(at 228.6 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000309"
-			(at 196.85 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C144787"
-			(at 217.17 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "8e00fb9d-3cd9-42ef-ac4b-8ccc0811024c")
-		)
-		(pin "2"
-			(uuid "101f86b4-26df-418e-807b-cd0acaa750ef")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R907")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "R907")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Virtual_Parts:GND")
-		(at 770.89 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "78d89460-7c2c-4428-840e-3b54529e2e78")
-		(property "Reference" "#PWR0912"
-			(at 770.89 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 770.89 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 770.89 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 770.89 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 770.89 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0266879f-6484-42a1-8b5f-a4049637171d")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "#PWR0912")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Connectors:RJ45_RC01812")
-		(at 615.95 128.27 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8501a406-3b71-441c-aa6d-d855a7e416c6")
-		(property "Reference" "J?"
-			(at 624.84 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RJ45 LoPro"
-			(at 624.84 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BR_Connectors:RJ45-TH_RC01812"
-			(at 615.95 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2007281106_RCH-RC01812_C708645.pdf"
-			(at 615.95 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "RJ45 Receptacle Connector, Low-Profile, with LEDs, No Magnetics SMD+PTH"
-			(at 615.95 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" "RCH"
-			(at 615.95 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC01812"
-			(at 615.95 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 1" "Digikey"
-			(at 615.95 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" ""
-			(at 615.95 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 615.95 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" ""
-			(at 615.95 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 615.95 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C708645"
-			(at 615.95 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000071"
-			(at 615.95 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C708645"
-			(at 615.95 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "12"
-			(uuid "4e555db6-79e6-46a5-ad0e-57c6ab2d046f")
-		)
-		(pin "2"
-			(uuid "c090770c-a54c-4d19-9356-018990d09e64")
-		)
-		(pin "10"
-			(uuid "01a65b09-7aab-41ea-b083-78bdaaac78ca")
-		)
-		(pin "11"
-			(uuid "613babc2-c88e-4482-b8c3-b84a0b58ed91")
-		)
-		(pin "1"
-			(uuid "87ef3a16-6274-455e-9391-f00e8d9f31f9")
-		)
-		(pin "6"
-			(uuid "9857dc51-5a57-492b-b9cf-4a5c63cad28e")
-		)
-		(pin "MP2"
-			(uuid "fbd2efa0-d322-48fb-82bf-968a2f85c29d")
-		)
-		(pin "7"
-			(uuid "ebcfd75e-5a72-464d-8083-b774cf3bdd96")
-		)
-		(pin "3"
-			(uuid "93a70f2f-5eb4-4db6-9557-46908252eab7")
-		)
-		(pin "4"
-			(uuid "e7c6fd2b-9e17-43e7-b8b5-125fc2ee7912")
-		)
-		(pin "MP1"
-			(uuid "0fe52f0d-bd1d-4275-a224-6d37ab4796be")
-		)
-		(pin "9"
-			(uuid "43987f91-510f-4278-a0fb-a496f2cad3a3")
-		)
-		(pin "8"
-			(uuid "09a622aa-504c-49a3-a21c-e3e162daf3bb")
-		)
-		(pin "5"
-			(uuid "13e0aaec-20d3-4e0c-a477-fb701e478e76")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "J?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Inductors:T_ARRAY_G24P02S")
-		(at 264.16 135.89 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8a985f38-ce90-4143-ab33-1ba73a38a938")
-		(property "Reference" "T901"
-			(at 264.16 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "G24P02S"
-			(at 264.16 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BR_Inductors:G24P02S"
-			(at 264.16 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2827276.pdf?spm=wm.sxq.inf.ggs___wm.fly.bg.0.xh&lcsc_vid=R1dZVAdVT1INAgdRFlJZAQVWRllfA1FTRVhcUVAFQFExVlNeTlRfUFZVTlRcVzsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slQlNYUFNfR1dADxALGw%3D%3D"
-			(at 264.16 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "100/1000M Non-POE SMD RJ45 Transformer Magnetics"
-			(at 264.16 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "G24P02S"
-			(at 264.16 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" "JASN"
-			(at 264.16 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 264.16 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C2827276"
-			(at 264.16 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000236"
-			(at 264.16 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C2827276"
-			(at 264.16 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "15"
-			(uuid "90ed8517-1a53-4ede-8140-698adef01b67")
-		)
-		(pin "19"
-			(uuid "820debed-06a3-4b87-9d87-e186e36b3d22")
-		)
-		(pin "2"
-			(uuid "5edb8a2b-da63-4166-bc73-f7f5561ff522")
-		)
-		(pin "20"
-			(uuid "61da542b-cc39-4b9c-bf0f-81c1f9490fa3")
-		)
-		(pin "11"
-			(uuid "56267793-ef2d-4c09-b711-b6b8b7154010")
-		)
-		(pin "21"
-			(uuid "021469e9-9138-46a1-8cfd-a7918ceadfdd")
-		)
-		(pin "4"
-			(uuid "5a7cb802-50db-4c9f-af04-fc7f6b70abee")
-		)
-		(pin "9"
-			(uuid "7c829995-bc71-497f-93a9-5a0a4f82fea5")
-		)
-		(pin "24"
-			(uuid "ffa0681d-f7d1-4c9c-b96c-7b8ab6bcc5e5")
-		)
-		(pin "16"
-			(uuid "f9c7a7a9-0327-4802-b4e2-5c12e44e2788")
-		)
-		(pin "12"
-			(uuid "ace6cd0a-1179-4332-855a-c88058ea4ea0")
-		)
-		(pin "18"
-			(uuid "34a2c734-541a-46f1-b68d-c5f378239cd7")
-		)
-		(pin "22"
-			(uuid "5a5082bb-08d3-45aa-8888-4ed22cf9c1ed")
-		)
-		(pin "7"
-			(uuid "082571c6-99f9-4996-9641-c748190b110f")
-		)
-		(pin "8"
-			(uuid "cfbda409-e1cc-4468-8fc5-0d6bde8bcf57")
-		)
-		(pin "14"
-			(uuid "a8faaaf3-1b99-4bc0-8163-7ebadbf9d4b3")
-		)
-		(pin "3"
-			(uuid "6583a6d7-0dd4-49c0-b1c5-90077388b09e")
-		)
-		(pin "5"
-			(uuid "b09a41ce-89f5-4ecb-8130-fc58d4a94a32")
-		)
-		(pin "17"
-			(uuid "e68285ae-e31d-4986-b729-96958c3a05e1")
-		)
-		(pin "6"
-			(uuid "94cf59df-874e-42cc-82bb-8973eb62112f")
-		)
-		(pin "23"
-			(uuid "b5135bc4-0ff1-49f4-a777-85f0fc789759")
-		)
-		(pin "1"
-			(uuid "bea5e07e-a885-4c63-a4b0-24ca6e129884")
-		)
-		(pin "10"
-			(uuid "6f501c5f-b16b-4223-b2b3-78dfb23da35b")
-		)
-		(pin "13"
-			(uuid "45dfd67d-f015-4e35-8154-2ec74256fd64")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "T901")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "T901")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Capacitors_1206:C_1206_1nF_2kV_X7R_10%")
-		(at 242.57 176.53 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8ec73a6f-d1ea-4bf0-96b3-d82df3753011")
-		(property "Reference" "C901"
-			(at 240.03 175.2662 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1nF 2kV"
-			(at 240.03 177.8062 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "BR_Passives:C_1206_3216Metric-minimized"
-			(at 242.57 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC1206KKX7RDBB102_C23631.pdf"
-			(at 242.57 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1nF 2kV X7R 10% Ceramic Capacitor 1206"
-			(at 242.57 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 240.03 157.4863 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "CC1206KKX7RDBB102"
-			(at 240.03 154.9463 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 240.03 152.4063 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "311-1487-1-ND"
-			(at 240.03 149.8663 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 240.03 147.3263 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "603-CC206KKX7RDBB102"
-			(at 240.03 144.7863 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 240.03 142.2463 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C23631"
-			(at 240.03 139.7063 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000060"
-			(at 242.57 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C23631"
-			(at 242.57 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2"
-			(uuid "49ec09ed-9c52-45cc-aef9-a0140d64d8fc")
-		)
-		(pin "1"
-			(uuid "0587f7c7-aa40-4811-af11-089d4bbad608")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "C901")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "C901")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_75R")
-		(at 727.71 130.81 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "91320f2f-bee7-44ba-b1cf-758454425717")
-		(property "Reference" "R?"
-			(at 725.17 129.54 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "75R"
-			(at 731.52 129.54 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 727.964 131.826 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
-			(at 727.71 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75R 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 727.71 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 708.66 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC0402FR-0775RL"
-			(at 727.71 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 706.12 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "311-75.0LRCT-ND"
-			(at 703.58 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "DigiKey"
-			(at 701.04 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "311-75.0LRTR-ND"
-			(at 698.5 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 695.96 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C114757"
-			(at 693.42 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000369"
-			(at 664.21 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C114757"
-			(at 681.99 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "1079b018-ebee-4910-98a8-e274b463f12d")
-		)
-		(pin "2"
-			(uuid "b9698214-1c2e-41f8-a944-6df5ffef5584")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R?")
+					(reference "R912")
 					(unit 1)
 				)
 			)
@@ -11544,8 +6957,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "92cbe83e-ae36-4635-b242-ecd4c636e58a")
-		(property "Reference" "R902"
+		(uuid "3acce6e3-4e9e-4c50-8d35-a9c09996e878")
+		(property "Reference" "R909"
 			(at 120.65 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11722,21 +7135,1012 @@
 			)
 		)
 		(pin "1"
-			(uuid "d3215012-9449-433a-9c97-db0a9bfe7524")
+			(uuid "b5612ce9-1fac-461f-918a-695516647388")
 		)
 		(pin "2"
-			(uuid "64109f7a-5342-4544-aade-3b563bca45ed")
+			(uuid "f597d256-8412-4d85-868b-748436d74e98")
 		)
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R902")
+					(reference "R909")
 					(unit 1)
 				)
 			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "R902")
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 130.81 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4df94fc9-beb6-45e5-a26e-2249459d3be9")
+		(property "Reference" "#PWR0910"
+			(at 129.54 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CHASSISGND"
+			(at 129.667 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e6e345b-ce07-4ba4-890b-0fce952c01bc")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
+					(reference "#PWR0910")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BR_Resistors_0402:R_0402_75R")
+		(at 246.38 138.43 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63ad2f7e-0be9-42d8-8d48-74053c1074db")
+		(property "Reference" "R911"
+			(at 243.84 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "75R"
+			(at 250.19 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
+			(at 246.634 139.446 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
+			(at 246.38 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "75R 1% 100ppm 62.5mW Thick Film Resistor 0402"
+			(at 246.38 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 227.33 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer Part Num" "RC0402FR-0775RL"
+			(at 246.38 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "DigiKey"
+			(at 224.79 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 1" "311-75.0LRCT-ND"
+			(at 222.25 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 2" "DigiKey"
+			(at 219.71 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 2" "311-75.0LRTR-ND"
+			(at 217.17 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 3" "JLCPCB"
+			(at 214.63 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 3" "C114757"
+			(at 212.09 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "BRE Number" "BRE-000369"
+			(at 182.88 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "JLCPCB Part Num" "C114757"
+			(at 200.66 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "d6cd2174-d313-4490-bd88-2395a911d64d")
+		)
+		(pin "2"
+			(uuid "66059e34-5ec0-4a7f-af7b-04c82e3bed92")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
+					(reference "R911")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BR_Resistors_0402:R_0402_1k")
+		(at 125.73 143.51 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6967a4ff-ce04-4ee9-852b-783c845c300e")
+		(property "Reference" "R908"
+			(at 120.65 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 129.54 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
+			(at 201.93 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/upload/media/product/app/datasheet/rchip/pyu-rc_group_51_rohs_l.pdf"
+			(at 199.39 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "1k 1% 100ppm 62.5mW Thick Film Resistor 0402"
+			(at 196.85 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 194.31 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer Part Num" "RC0402FR-071KL"
+			(at 191.77 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "BRE Number" "BRE-000311"
+			(at 189.23 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 1" "DigiKey"
+			(at 186.69 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 1" "311-1.00KLRCT-ND"
+			(at 184.15 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 2" "DigiKey"
+			(at 181.61 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 2" "311-1.00KLRTR-ND"
+			(at 179.07 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 3" "JLCPCB"
+			(at 176.53 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 3" "C106235"
+			(at 173.99 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "JLCPCB Part Num" "C106235"
+			(at 171.45 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "8c043401-6252-4a06-87f1-958a1b31b35e")
+		)
+		(pin "2"
+			(uuid "857b0569-dbb7-4c7a-8d04-8ca27f8eb972")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
+					(reference "R908")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BR_Virtual_Parts:GND_LOCAL")
+		(at 283.21 198.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78d89460-7c2c-4428-840e-3b54529e2e78")
+		(property "Reference" "#PWR0912"
+			(at 283.21 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 283.21 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 283.21 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 283.21 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 283.21 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0266879f-6484-42a1-8b5f-a4049637171d")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
+					(reference "#PWR0912")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BR_Connectors:RJ45_RC01812")
+		(at 134.62 161.29 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8501a406-3b71-441c-aa6d-d855a7e416c6")
+		(property "Reference" "J902"
+			(at 143.51 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RJ45 LoPro"
+			(at 143.51 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BR_Connectors:RJ45-TH_RC01812"
+			(at 134.62 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2007281106_RCH-RC01812_C708645.pdf"
+			(at 134.62 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "RJ45 Receptacle Connector, Low-Profile, with LEDs, No Magnetics SMD+PTH"
+			(at 134.62 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "RCH"
+			(at 134.62 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer Part Num" "RC01812"
+			(at 134.62 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 1" "Digikey"
+			(at 134.62 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 1" ""
+			(at 134.62 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 2" "Mouser"
+			(at 134.62 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 2" ""
+			(at 134.62 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 3" "JLCPCB"
+			(at 134.62 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 3" "C708645"
+			(at 134.62 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "BRE Number" "BRE-000071"
+			(at 134.62 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "JLCPCB Part Num" "C708645"
+			(at 134.62 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "12"
+			(uuid "4e555db6-79e6-46a5-ad0e-57c6ab2d046f")
+		)
+		(pin "2"
+			(uuid "c090770c-a54c-4d19-9356-018990d09e64")
+		)
+		(pin "10"
+			(uuid "01a65b09-7aab-41ea-b083-78bdaaac78ca")
+		)
+		(pin "11"
+			(uuid "613babc2-c88e-4482-b8c3-b84a0b58ed91")
+		)
+		(pin "1"
+			(uuid "87ef3a16-6274-455e-9391-f00e8d9f31f9")
+		)
+		(pin "6"
+			(uuid "9857dc51-5a57-492b-b9cf-4a5c63cad28e")
+		)
+		(pin "MP2"
+			(uuid "fbd2efa0-d322-48fb-82bf-968a2f85c29d")
+		)
+		(pin "7"
+			(uuid "ebcfd75e-5a72-464d-8083-b774cf3bdd96")
+		)
+		(pin "3"
+			(uuid "93a70f2f-5eb4-4db6-9557-46908252eab7")
+		)
+		(pin "4"
+			(uuid "e7c6fd2b-9e17-43e7-b8b5-125fc2ee7912")
+		)
+		(pin "MP1"
+			(uuid "0fe52f0d-bd1d-4275-a224-6d37ab4796be")
+		)
+		(pin "9"
+			(uuid "43987f91-510f-4278-a0fb-a496f2cad3a3")
+		)
+		(pin "8"
+			(uuid "09a622aa-504c-49a3-a21c-e3e162daf3bb")
+		)
+		(pin "5"
+			(uuid "13e0aaec-20d3-4e0c-a477-fb701e478e76")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
+					(reference "J902")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BR_Resistors_0402:R_0402_75R")
+		(at 246.38 163.83 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91320f2f-bee7-44ba-b1cf-758454425717")
+		(property "Reference" "R913"
+			(at 243.84 162.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "75R"
+			(at 250.19 162.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
+			(at 246.634 164.846 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
+			(at 246.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "75R 1% 100ppm 62.5mW Thick Film Resistor 0402"
+			(at 246.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 227.33 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer Part Num" "RC0402FR-0775RL"
+			(at 246.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "DigiKey"
+			(at 224.79 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 1" "311-75.0LRCT-ND"
+			(at 222.25 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 2" "DigiKey"
+			(at 219.71 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 2" "311-75.0LRTR-ND"
+			(at 217.17 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier 3" "JLCPCB"
+			(at 214.63 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Num 3" "C114757"
+			(at 212.09 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "BRE Number" "BRE-000369"
+			(at 182.88 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "JLCPCB Part Num" "C114757"
+			(at 200.66 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "1079b018-ebee-4910-98a8-e274b463f12d")
+		)
+		(pin "2"
+			(uuid "b9698214-1c2e-41f8-a944-6df5ffef5584")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
+					(reference "R913")
 					(unit 1)
 				)
 			)
@@ -11752,8 +8156,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "93e29b08-858c-400b-8d59-64418029d19d")
-		(property "Reference" "C902"
+		(uuid "94713f86-af83-463c-8e82-f78ffae87e62")
+		(property "Reference" "C905"
 			(at 262.89 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11927,29 +8331,24 @@
 			)
 		)
 		(pin "2"
-			(uuid "e6ad8072-fcc6-4b1f-9e15-25e3998b1917")
+			(uuid "3f944451-e9c2-4b22-a1e4-123d3b152d92")
 		)
 		(pin "1"
-			(uuid "2f8c2bfd-ccc7-42fb-8338-97f30b811cfb")
+			(uuid "f3bd4a45-3cc5-4fc3-8915-6d9e309ae30c")
 		)
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "C902")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "C902")
+					(reference "C905")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "BR_Capacitors_1206:C_1206_1nF_2kV_X7R_10%")
-		(at 744.22 153.67 90)
+		(lib_id "BR_Resistors_0402:R_0402_75R")
+		(at 246.38 125.73 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11957,29 +8356,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "94713f86-af83-463c-8e82-f78ffae87e62")
-		(property "Reference" "C?"
-			(at 744.22 147.32 90)
+		(uuid "b617f1d1-5a5e-40b1-b487-fad799a40001")
+		(property "Reference" "R910"
+			(at 243.84 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1nF 2kV"
-			(at 744.22 149.86 90)
+		(property "Value" "75R"
+			(at 250.19 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
-		(property "Footprint" "BR_Passives:C_1206_3216Metric-minimized"
-			(at 744.22 153.67 0)
+		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
+			(at 246.634 126.746 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11989,8 +8389,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC1206KKX7RDBB102_C23631.pdf"
-			(at 744.22 153.67 0)
+		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
+			(at 246.38 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12000,8 +8400,8 @@
 				)
 			)
 		)
-		(property "Description" "1nF 2kV X7R 10% Ceramic Capacitor 1206"
-			(at 744.22 153.67 0)
+		(property "Description" "75R 1% 100ppm 62.5mW Thick Film Resistor 0402"
+			(at 246.38 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12012,7 +8412,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 725.1763 151.13 0)
+			(at 227.33 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12023,8 +8423,8 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer Part Num" "CC1206KKX7RDBB102"
-			(at 722.6363 151.13 0)
+		(property "Manufacturer Part Num" "RC0402FR-0775RL"
+			(at 246.38 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12032,11 +8432,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Supplier 1" "DigiKey"
-			(at 720.0963 151.13 0)
+			(at 224.79 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12047,8 +8446,8 @@
 				(justify left)
 			)
 		)
-		(property "Supplier Part Num 1" "311-1487-1-ND"
-			(at 717.5563 151.13 0)
+		(property "Supplier Part Num 1" "311-75.0LRCT-ND"
+			(at 222.25 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12059,8 +8458,8 @@
 				(justify left)
 			)
 		)
-		(property "Supplier 2" "Mouser"
-			(at 715.0163 151.13 0)
+		(property "Supplier 2" "DigiKey"
+			(at 219.71 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12071,8 +8470,8 @@
 				(justify left)
 			)
 		)
-		(property "Supplier Part Num 2" "603-CC206KKX7RDBB102"
-			(at 712.4763 151.13 0)
+		(property "Supplier Part Num 2" "311-75.0LRTR-ND"
+			(at 217.17 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12084,7 +8483,7 @@
 			)
 		)
 		(property "Supplier 3" "JLCPCB"
-			(at 709.9363 151.13 0)
+			(at 214.63 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12095,8 +8494,8 @@
 				(justify left)
 			)
 		)
-		(property "Supplier Part Num 3" "C23631"
-			(at 707.3963 151.13 0)
+		(property "Supplier Part Num 3" "C114757"
+			(at 212.09 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12107,8 +8506,8 @@
 				(justify left)
 			)
 		)
-		(property "BRE Number" "BRE-000060"
-			(at 678.18 153.67 0)
+		(property "BRE Number" "BRE-000369"
+			(at 182.88 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12119,8 +8518,8 @@
 				(justify left)
 			)
 		)
-		(property "JLCPCB Part Num" "C23631"
-			(at 698.5 153.67 0)
+		(property "JLCPCB Part Num" "C114757"
+			(at 200.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12130,24 +8529,24 @@
 				)
 				(justify left)
 			)
-		)
-		(pin "2"
-			(uuid "3f944451-e9c2-4b22-a1e4-123d3b152d92")
 		)
 		(pin "1"
-			(uuid "f3bd4a45-3cc5-4fc3-8915-6d9e309ae30c")
+			(uuid "86d17f8f-f742-465e-87d0-2b3d4f47eaa7")
+		)
+		(pin "2"
+			(uuid "38b07506-2716-48fd-9a55-8822ff445a5d")
 		)
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "C?")
+					(reference "R910")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "BR_Virtual_Parts:GND")
+		(lib_id "BR_Virtual_Parts:GND_LOCAL")
 		(at 107.95 160.02 0)
 		(unit 1)
 		(body_style 1)
@@ -12156,8 +8555,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a4358d15-570f-47eb-8961-6a99fe0879b4")
-		(property "Reference" "#PWR0901"
+		(uuid "b6941a81-ba7e-4cc1-bfcb-2a4b8569a55d")
+		(property "Reference" "#PWR0909"
 			(at 107.95 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -12212,289 +8611,6 @@
 			)
 		)
 		(pin "1"
-			(uuid "60456ca4-f303-4ecf-864c-e0bf28e2a8ca")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "#PWR0901")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "#PWR0901")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_75R")
-		(at 727.71 92.71 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b617f1d1-5a5e-40b1-b487-fad799a40001")
-		(property "Reference" "R?"
-			(at 725.17 91.44 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "75R"
-			(at 731.52 91.44 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 727.964 93.726 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
-			(at 727.71 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75R 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 727.71 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 708.66 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC0402FR-0775RL"
-			(at 727.71 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 706.12 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "311-75.0LRCT-ND"
-			(at 703.58 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "DigiKey"
-			(at 701.04 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "311-75.0LRTR-ND"
-			(at 698.5 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 695.96 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C114757"
-			(at 693.42 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000369"
-			(at 664.21 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C114757"
-			(at 681.99 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "86d17f8f-f742-465e-87d0-2b3d4f47eaa7")
-		)
-		(pin "2"
-			(uuid "38b07506-2716-48fd-9a55-8822ff445a5d")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Virtual_Parts:GND")
-		(at 589.28 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b6941a81-ba7e-4cc1-bfcb-2a4b8569a55d")
-		(property "Reference" "#PWR0909"
-			(at 589.28 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 589.28 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 589.28 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 589.28 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 589.28 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
 			(uuid "e3b27229-68bc-4cb7-8702-a3f0b5a1c25a")
 		)
 		(instances
@@ -12507,175 +8623,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDPWR")
-		(at 242.57 198.12 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c421f21b-11e8-4453-b290-2c7a938959eb")
-		(property "Reference" "#PWR0903"
-			(at 242.57 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CHASSISGND"
-			(at 242.697 201.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 242.57 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 242.57 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c06f2fcc-53b4-43ac-a2b9-3bdc4b8d1173")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "#PWR0903")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "#PWR0903")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Virtual_Parts:GND")
-		(at 283.21 198.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cbfabd5a-ca93-4bae-84db-71102df55ce0")
-		(property "Reference" "#PWR0904"
-			(at 283.21 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 283.21 201.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 283.21 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 283.21 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 283.21 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d6eb2874-a261-46af-9a25-d3f1e9b0ddcd")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "#PWR0904")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "#PWR0904")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "BR_Resistors_0402:R_0402_1M")
-		(at 744.22 162.56 90)
+		(at 262.89 195.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12684,8 +8633,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5e974a5-f32e-4c28-8d28-f2d219add052")
-		(property "Reference" "R?"
-			(at 744.22 165.1 90)
+		(property "Reference" "R914"
+			(at 262.89 198.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12695,7 +8644,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 744.22 167.64 90)
+			(at 262.89 200.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12705,7 +8654,7 @@
 			)
 		)
 		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 744.474 161.544 90)
+			(at 263.144 194.564 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12716,7 +8665,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-AC_51_RoHS_L_10.pdf"
-			(at 744.22 162.56 0)
+			(at 262.89 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12727,7 +8676,7 @@
 			)
 		)
 		(property "Description" "1M 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 744.22 162.56 0)
+			(at 262.89 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12738,7 +8687,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 725.17 160.02 0)
+			(at 243.84 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12750,7 +8699,7 @@
 			)
 		)
 		(property "Manufacturer Part Num" "AC0402FR-071ML"
-			(at 707.39 160.02 0)
+			(at 226.06 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12762,7 +8711,7 @@
 			)
 		)
 		(property "Supplier 1" "DigiKey"
-			(at 722.63 160.02 0)
+			(at 241.3 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12774,7 +8723,7 @@
 			)
 		)
 		(property "Supplier Part Num 1" "YAG3450CT-ND"
-			(at 720.09 160.02 0)
+			(at 238.76 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12786,7 +8735,7 @@
 			)
 		)
 		(property "Supplier 2" "Mouser"
-			(at 717.55 160.02 0)
+			(at 236.22 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12798,7 +8747,7 @@
 			)
 		)
 		(property "Supplier Part Num 2" "603-AC0402FR-071ML"
-			(at 715.01 160.02 0)
+			(at 233.68 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12810,7 +8759,7 @@
 			)
 		)
 		(property "Supplier 3" "JLCPCB"
-			(at 712.47 160.02 0)
+			(at 231.14 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12822,7 +8771,7 @@
 			)
 		)
 		(property "Supplier Part Num 3" "C144787"
-			(at 709.93 160.02 0)
+			(at 228.6 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12834,7 +8783,7 @@
 			)
 		)
 		(property "BRE Number" "BRE-000309"
-			(at 678.18 162.56 0)
+			(at 196.85 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12846,7 +8795,7 @@
 			)
 		)
 		(property "JLCPCB Part Num" "C144787"
-			(at 698.5 162.56 0)
+			(at 217.17 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12866,508 +8815,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDPWR")
-		(at 129.54 130.81 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dc4d3b39-1de7-40fc-b44e-e904690bd532")
-		(property "Reference" "#PWR0902"
-			(at 129.54 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CHASSISGND"
-			(at 129.667 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 129.54 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8c2d9958-ed0b-44f9-bc7a-2af4fcd1f172")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "#PWR0902")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "#PWR0902")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Resistors_0402:R_0402_75R")
-		(at 246.38 151.13 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e2ad5e60-271c-44f0-83e8-a4445be1fc6b")
-		(property "Reference" "R905"
-			(at 243.84 149.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "75R"
-			(at 250.19 149.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 246.634 152.146 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
-			(at 246.38 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75R 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 246.38 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 227.33 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "RC0402FR-0775RL"
-			(at 246.38 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 224.79 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "311-75.0LRCT-ND"
-			(at 222.25 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "DigiKey"
-			(at 219.71 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "311-75.0LRTR-ND"
-			(at 217.17 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 214.63 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C114757"
-			(at 212.09 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000369"
-			(at 182.88 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C114757"
-			(at 200.66 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "398b332b-1080-43aa-ab3d-fe45d3587b83")
-		)
-		(pin "2"
-			(uuid "9304eb30-7946-48ea-81ac-11a3d0d51754")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "R905")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "R905")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Capacitors_0201:C_0201_100nF_25V_X5R_10%")
-		(at 283.21 176.53 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e85f7a0a-9e80-44bb-abba-c758927d2a2b")
-		(property "Reference" "C903"
-			(at 285.75 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100nF 25V"
-			(at 285.75 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "BR_Passives:C_0201_0603Metric-minimized"
-			(at 283.21 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2108070630_Murata-Electronics-GRM033R61E104KE14J_C2649540.pdf"
-			(at 283.21 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "100nF 25V X5R 10% Ceramic Capacitor 0201"
-			(at 283.21 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 283.21 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part Num" "GRM033R61E104KE14J"
-			(at 283.21 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 1" "DigiKey"
-			(at 283.21 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 1" "490-14571-1-ND"
-			(at 283.21 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 283.21 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 2" "81-GRM033R61E104KE4J"
-			(at 283.21 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 283.21 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Supplier Part Num 3" "C2649540"
-			(at 283.21 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "BRE Number" "BRE-000000"
-			(at 283.21 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C76939"
-			(at 283.21 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "5e76f498-f671-4ad7-aa04-c4f724e9b1f3")
-		)
-		(pin "2"
-			(uuid "b75aa946-5c28-4e08-9790-7e14cf56c949")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "C903")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/aba444b8-f80c-4982-a410-d9e5823a4c61"
-					(reference "C903")
+					(reference "R914")
 					(unit 1)
 				)
 			)
@@ -13375,7 +8823,7 @@
 	)
 	(symbol
 		(lib_id "BR_Capacitors_1206:C_1206_1nF_2kV_X7R_10%")
-		(at 722.63 143.51 0)
+		(at 242.57 176.53 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -13386,8 +8834,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7099669-0189-48c9-8c86-cef587a00b87")
-		(property "Reference" "C?"
-			(at 720.09 142.2462 0)
+		(property "Reference" "C904"
+			(at 240.03 175.2662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13398,7 +8846,7 @@
 			)
 		)
 		(property "Value" "1nF 2kV"
-			(at 720.09 144.7862 0)
+			(at 240.03 177.8062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13409,7 +8857,7 @@
 			)
 		)
 		(property "Footprint" "BR_Passives:C_1206_3216Metric-minimized"
-			(at 722.63 143.51 0)
+			(at 242.57 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13420,7 +8868,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC1206KKX7RDBB102_C23631.pdf"
-			(at 722.63 143.51 0)
+			(at 242.57 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13431,7 +8879,7 @@
 			)
 		)
 		(property "Description" "1nF 2kV X7R 10% Ceramic Capacitor 1206"
-			(at 722.63 143.51 0)
+			(at 242.57 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13442,7 +8890,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 720.09 124.4663 0)
+			(at 240.03 157.4863 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13454,7 +8902,7 @@
 			)
 		)
 		(property "Manufacturer Part Num" "CC1206KKX7RDBB102"
-			(at 720.09 121.9263 0)
+			(at 240.03 154.9463 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13466,7 +8914,7 @@
 			)
 		)
 		(property "Supplier 1" "DigiKey"
-			(at 720.09 119.3863 0)
+			(at 240.03 152.4063 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13478,7 +8926,7 @@
 			)
 		)
 		(property "Supplier Part Num 1" "311-1487-1-ND"
-			(at 720.09 116.8463 0)
+			(at 240.03 149.8663 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13490,7 +8938,7 @@
 			)
 		)
 		(property "Supplier 2" "Mouser"
-			(at 720.09 114.3063 0)
+			(at 240.03 147.3263 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13502,7 +8950,7 @@
 			)
 		)
 		(property "Supplier Part Num 2" "603-CC206KKX7RDBB102"
-			(at 720.09 111.7663 0)
+			(at 240.03 144.7863 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13514,7 +8962,7 @@
 			)
 		)
 		(property "Supplier 3" "JLCPCB"
-			(at 720.09 109.2263 0)
+			(at 240.03 142.2463 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13526,7 +8974,7 @@
 			)
 		)
 		(property "Supplier Part Num 3" "C23631"
-			(at 720.09 106.6863 0)
+			(at 240.03 139.7063 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13538,7 +8986,7 @@
 			)
 		)
 		(property "BRE Number" "BRE-000060"
-			(at 722.63 77.47 0)
+			(at 242.57 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13550,7 +8998,7 @@
 			)
 		)
 		(property "JLCPCB Part Num" "C23631"
-			(at 722.63 97.79 0)
+			(at 242.57 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13570,7 +9018,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "C?")
+					(reference "C904")
 					(unit 1)
 				)
 			)
@@ -13578,7 +9026,7 @@
 	)
 	(symbol
 		(lib_id "BR_Inductors:T_ARRAY_G24P02S")
-		(at 745.49 102.87 0)
+		(at 264.16 135.89 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -13589,8 +9037,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8dc40e8-471d-449f-b99b-db5441fc76d3")
-		(property "Reference" "T?"
-			(at 745.49 85.09 0)
+		(property "Reference" "T902"
+			(at 264.16 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13600,7 +9048,7 @@
 			)
 		)
 		(property "Value" "G24P02S"
-			(at 745.49 87.63 0)
+			(at 264.16 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13610,7 +9058,7 @@
 			)
 		)
 		(property "Footprint" "BR_Inductors:G24P02S"
-			(at 745.49 26.67 0)
+			(at 264.16 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13622,7 +9070,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2827276.pdf?spm=wm.sxq.inf.ggs___wm.fly.bg.0.xh&lcsc_vid=R1dZVAdVT1INAgdRFlJZAQVWRllfA1FTRVhcUVAFQFExVlNeTlRfUFZVTlRcVzsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slQlNYUFNfR1dADxALGw%3D%3D"
-			(at 745.49 29.21 0)
+			(at 264.16 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13634,7 +9082,7 @@
 			)
 		)
 		(property "Description" "100/1000M Non-POE SMD RJ45 Transformer Magnetics"
-			(at 745.49 31.75 0)
+			(at 264.16 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13646,7 +9094,7 @@
 			)
 		)
 		(property "Manufacturer Part Num" "G24P02S"
-			(at 745.49 36.83 0)
+			(at 264.16 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13658,7 +9106,7 @@
 			)
 		)
 		(property "Manufacturer" "JASN"
-			(at 745.49 34.29 0)
+			(at 264.16 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13670,7 +9118,7 @@
 			)
 		)
 		(property "Supplier 3" "JLCPCB"
-			(at 745.49 41.91 0)
+			(at 264.16 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13682,7 +9130,7 @@
 			)
 		)
 		(property "Supplier Part Num 3" "C2827276"
-			(at 745.49 44.45 0)
+			(at 264.16 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13694,7 +9142,7 @@
 			)
 		)
 		(property "BRE Number" "BRE-000236"
-			(at 745.49 39.37 0)
+			(at 264.16 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13706,7 +9154,7 @@
 			)
 		)
 		(property "JLCPCB Part Num" "C2827276"
-			(at 745.49 46.99 0)
+			(at 264.16 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13792,7 +9240,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/23763b3a-fd68-485a-9af5-6e456987cc35"
-					(reference "T?")
+					(reference "T902")
 					(unit 1)
 				)
 			)
