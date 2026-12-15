@@ -1098,8 +1098,8 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "BR_Virtual_Parts:GND"
-			(power global)
+		(symbol "BR_Virtual_Parts:GND_LOCAL"
+			(power local)
 			(pin_numbers
 				(hide yes)
 			)
@@ -1107,10 +1107,10 @@
 				(offset 0)
 				(hide yes)
 			)
-			(exclude_from_sim no)
+			(exclude_from_sim yes)
 			(in_bom no)
 			(on_board no)
-			(in_pos_files yes)
+			(in_pos_files no)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR013"
 				(at 0 -6.35 0)
@@ -1155,7 +1155,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1177,7 +1177,7 @@
 					)
 				)
 			)
-			(symbol "GND_0_1"
+			(symbol "GND_LOCAL_0_1"
 				(polyline
 					(pts
 						(xy -0.635 -1.905) (xy 0.635 -1.905)
@@ -1227,7 +1227,7 @@
 					)
 				)
 			)
-			(symbol "GND_1_1"
+			(symbol "GND_LOCAL_1_1"
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
@@ -1390,19 +1390,19 @@
 		(uuid "93f96077-a823-40b7-8e31-09ff77e1fc8b")
 	)
 	(junction
-		(at 180.34 123.19)
+		(at 175.26 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ab2b280a-7f9c-4d91-9a28-1b5b5e7403af")
 	)
 	(junction
-		(at 185.42 123.19)
+		(at 182.88 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d1a43373-894d-44c7-ace3-ffdf86bcedb9")
 	)
 	(junction
-		(at 175.26 123.19)
+		(at 167.64 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d886e206-e4eb-413c-b594-b8f7c916c2af")
@@ -1527,16 +1527,6 @@
 		)
 		(uuid "fa5868bd-fc69-414a-8496-af8897fa35bd")
 	)
-	(wire
-		(pts
-			(xy 193.04 158.75) (xy 195.58 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10a4d52a-751e-44fe-b0ca-e61a39677857")
-	)
 	(bus
 		(pts
 			(xy 245.11 137.16) (xy 245.11 176.53)
@@ -1619,26 +1609,6 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 156.21) (xy 196.85 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "314d1756-e120-4992-9c9a-94e64f9626f5")
-	)
-	(wire
-		(pts
-			(xy 196.85 156.21) (xy 199.39 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "332b45ca-a340-4a4c-8991-9d729c142951")
-	)
-	(wire
-		(pts
 			(xy 214.63 123.19) (xy 218.44 123.19)
 		)
 		(stroke
@@ -1649,33 +1619,13 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 123.19) (xy 185.42 124.46)
+			(xy 182.88 123.19) (xy 182.88 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "46970469-2c24-432d-ac9e-47ca36e82c7a")
-	)
-	(wire
-		(pts
-			(xy 196.85 158.75) (xy 199.39 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4736a6e9-8230-4fb0-8341-e68f0ae26c8d")
-	)
-	(wire
-		(pts
-			(xy 199.39 156.21) (xy 200.66 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50839edb-9694-4044-ace6-0bf0daff8059")
 	)
 	(wire
 		(pts
@@ -1709,7 +1659,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 121.92) (xy 175.26 123.19)
+			(xy 167.64 121.92) (xy 167.64 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1769,7 +1719,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 123.19) (xy 190.5 123.19)
+			(xy 182.88 123.19) (xy 190.5 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1779,7 +1729,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 158.75) (xy 193.04 158.75)
+			(xy 181.61 158.75) (xy 200.66 158.75)
 		)
 		(stroke
 			(width 0)
@@ -1789,7 +1739,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 123.19) (xy 175.26 124.46)
+			(xy 167.64 123.19) (xy 167.64 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1809,7 +1759,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 124.46) (xy 180.34 123.19)
+			(xy 175.26 124.46) (xy 175.26 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1819,7 +1769,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 123.19) (xy 180.34 123.19)
+			(xy 167.64 123.19) (xy 175.26 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1859,7 +1809,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 129.54) (xy 185.42 130.81)
+			(xy 182.88 129.54) (xy 182.88 130.81)
 		)
 		(stroke
 			(width 0)
@@ -1899,7 +1849,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 123.19) (xy 185.42 123.19)
+			(xy 175.26 123.19) (xy 182.88 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1909,7 +1859,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 156.21) (xy 193.04 156.21)
+			(xy 181.61 156.21) (xy 200.66 156.21)
 		)
 		(stroke
 			(width 0)
@@ -1919,7 +1869,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 129.54) (xy 175.26 130.81)
+			(xy 167.64 129.54) (xy 167.64 130.81)
 		)
 		(stroke
 			(width 0)
@@ -1949,43 +1899,13 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 129.54) (xy 180.34 130.81)
+			(xy 175.26 129.54) (xy 175.26 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d8e40f30-4936-498f-bf41-b91702d4b0e7")
-	)
-	(wire
-		(pts
-			(xy 193.04 156.21) (xy 195.58 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1143fa1-6e43-4ed2-986b-f39a10837324")
-	)
-	(wire
-		(pts
-			(xy 195.58 158.75) (xy 196.85 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6e616a9-ccbe-4d8f-a8b0-3c8c78f20b13")
-	)
-	(wire
-		(pts
-			(xy 199.39 158.75) (xy 200.66 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed387e3a-f3bd-4ae9-9349-975264bdb555")
 	)
 	(bus
 		(pts
@@ -2047,7 +1967,7 @@
 		)
 		(uuid "2631e25a-249e-4510-a5de-e74f11751a96")
 	)
-	(label "RAM.DQS0"
+	(label "RAM.DQS"
 		(at 242.57 134.62 180)
 		(effects
 			(font
@@ -2107,7 +2027,7 @@
 		)
 		(uuid "cf75cbf0-dde6-44ac-a5a2-00921c7cc34c")
 	)
-	(label "RAM.~{CS}"
+	(label "RAM.NCS"
 		(at 181.61 146.05 0)
 		(effects
 			(font
@@ -2148,7 +2068,7 @@
 		)
 		(uuid "19cdb71b-aff4-456f-afdc-cd0f706666fc")
 	)
-	(hierarchical_label "~{RESET}"
+	(hierarchical_label "NRST"
 		(shape input)
 		(at 189.23 151.13 180)
 		(effects
@@ -2159,7 +2079,18 @@
 		)
 		(uuid "29321f2c-b8e4-4e1e-991b-4ed37c972080")
 	)
-	(hierarchical_label "RAM{OCTOSPI}"
+	(hierarchical_label "GND"
+		(shape input)
+		(at 153.67 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "86c437f7-267e-4892-948a-942d44e7185e")
+	)
+	(hierarchical_label "RAM{XSPI}"
 		(shape bidirectional)
 		(at 177.8 146.05 180)
 		(effects
@@ -2169,6 +2100,83 @@
 			(justify right)
 		)
 		(uuid "f29b3dbe-9173-48ca-8b38-63f2cd4acc34")
+	)
+	(symbol
+		(lib_id "BR_Virtual_Parts:GND_LOCAL")
+		(at 153.67 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "23bd48b6-dc36-476e-a70b-9552e374d9a2")
+		(property "Reference" "#PWR0428"
+			(at 153.67 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 153.67 115.316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
+			(at 153.67 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6428ccd-5d77-4235-9f0e-d4a92ac2d1fe")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/8d0511b1-9aaa-4832-b218-e2d09cb36832"
+					(reference "#PWR0428")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "BR_IC:S27KL0642DPBHB023")
@@ -2387,14 +2395,14 @@
 		)
 	)
 	(symbol
-		(lib_id "BR_Virtual_Parts:GND")
+		(lib_id "BR_Virtual_Parts:GND_LOCAL")
 		(at 190.5 130.81 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "3374cd67-c858-4cd0-b6db-93c03aacb57d")
 		(property "Reference" "#PWR0405"
@@ -2409,7 +2417,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 190.5 134.62 0)
+			(at 190.5 134.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2440,7 +2448,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 190.5 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -2471,7 +2479,7 @@
 	)
 	(symbol
 		(lib_id "BR_Capacitors_0201:C_0201_1uF_6.3V_X5R_10%")
-		(at 180.34 127 0)
+		(at 175.26 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2481,7 +2489,7 @@
 		(dnp no)
 		(uuid "415ea5e1-196b-47b4-9a1f-cf847b4adf33")
 		(property "Reference" "C402"
-			(at 181.61 124.46 0)
+			(at 175.514 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2492,7 +2500,7 @@
 			)
 		)
 		(property "Value" "1uF 6.3V"
-			(at 193.04 128.27 0)
+			(at 176.022 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2503,7 +2511,7 @@
 			)
 		)
 		(property "Footprint" "BR_Passives:C_0201_0603Metric-minimized"
-			(at 180.34 50.8 0)
+			(at 175.26 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2515,7 +2523,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C76930.pdf"
-			(at 180.34 53.34 0)
+			(at 175.26 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2527,7 +2535,7 @@
 			)
 		)
 		(property "Description" "1uF 6.3V X5R 20% Ceramic Capacitor 0201"
-			(at 180.34 55.88 0)
+			(at 175.26 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2539,7 +2547,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 180.34 58.42 0)
+			(at 175.26 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2551,7 +2559,7 @@
 			)
 		)
 		(property "Manufacturer Part Num" "GRM033R60J105MEA2D"
-			(at 180.34 60.96 0)
+			(at 175.26 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2563,7 +2571,7 @@
 			)
 		)
 		(property "BRE Number" "BRE-001730"
-			(at 180.34 63.5 0)
+			(at 175.26 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2575,7 +2583,7 @@
 			)
 		)
 		(property "Supplier 1" "JLCPCB"
-			(at 180.34 66.04 0)
+			(at 175.26 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2587,7 +2595,7 @@
 			)
 		)
 		(property "Supplier Part Num 1" "C76930"
-			(at 180.34 68.58 0)
+			(at 175.26 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2599,7 +2607,7 @@
 			)
 		)
 		(property "JLCPCB Part Num" "C76930"
-			(at 180.34 76.2 0)
+			(at 175.26 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2643,7 +2651,7 @@
 		(dnp no)
 		(uuid "47a09ed3-b556-4317-abdf-b57914147055")
 		(property "Reference" "C404"
-			(at 191.77 124.46 0)
+			(at 190.754 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2654,7 +2662,7 @@
 			)
 		)
 		(property "Value" "1uF 6.3V"
-			(at 193.04 130.81 0)
+			(at 190.754 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2795,7 +2803,7 @@
 	)
 	(symbol
 		(lib_id "BR_Capacitors_0201:C_0201_1uF_6.3V_X5R_10%")
-		(at 185.42 127 0)
+		(at 182.88 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2805,7 +2813,7 @@
 		(dnp no)
 		(uuid "4fabbfe1-23a9-43b9-b835-aa5741866c92")
 		(property "Reference" "C403"
-			(at 186.69 124.46 0)
+			(at 183.134 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2816,7 +2824,7 @@
 			)
 		)
 		(property "Value" "1uF 6.3V"
-			(at 193.04 129.54 0)
+			(at 183.388 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2827,7 +2835,7 @@
 			)
 		)
 		(property "Footprint" "BR_Passives:C_0201_0603Metric-minimized"
-			(at 185.42 50.8 0)
+			(at 182.88 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2839,7 +2847,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C76930.pdf"
-			(at 185.42 53.34 0)
+			(at 182.88 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2851,7 +2859,7 @@
 			)
 		)
 		(property "Description" "1uF 6.3V X5R 20% Ceramic Capacitor 0201"
-			(at 185.42 55.88 0)
+			(at 182.88 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2863,7 +2871,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 185.42 58.42 0)
+			(at 182.88 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2875,7 +2883,7 @@
 			)
 		)
 		(property "Manufacturer Part Num" "GRM033R60J105MEA2D"
-			(at 185.42 60.96 0)
+			(at 182.88 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2887,7 +2895,7 @@
 			)
 		)
 		(property "BRE Number" "BRE-001730"
-			(at 185.42 63.5 0)
+			(at 182.88 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2899,7 +2907,7 @@
 			)
 		)
 		(property "Supplier 1" "JLCPCB"
-			(at 185.42 66.04 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2911,7 +2919,7 @@
 			)
 		)
 		(property "Supplier Part Num 1" "C76930"
-			(at 185.42 68.58 0)
+			(at 182.88 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2923,7 +2931,7 @@
 			)
 		)
 		(property "JLCPCB Part Num" "C76930"
-			(at 185.42 76.2 0)
+			(at 182.88 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2956,18 +2964,19 @@
 		)
 	)
 	(symbol
-		(lib_id "BR_Virtual_Parts:GND")
-		(at 180.34 130.81 0)
+		(lib_id "BR_Virtual_Parts:VCC_LOCAL")
+		(at 153.67 104.14 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "546b8846-0de0-4b93-8868-eb766189d99c")
-		(property "Reference" "#PWR0403"
-			(at 180.34 137.16 0)
+		(uuid "50d35bec-a628-42ba-a9d3-6902247a336f")
+		(property "Reference" "#PWR0426"
+			(at 153.67 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2977,8 +2986,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 180.34 134.62 0)
+		(property "Value" "3V3"
+			(at 153.67 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2988,7 +2997,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 180.34 130.81 0)
+			(at 153.67 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2999,7 +3008,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 130.81 0)
+			(at 153.67 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3009,8 +3018,85 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 180.34 130.81 0)
+		(property "Description" "Power symbol creates a local label with name \"VCC\" (Only visible for current sheet)"
+			(at 153.67 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c4332e5-14f6-46fe-ae77-792a02964716")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/8d0511b1-9aaa-4832-b218-e2d09cb36832"
+					(reference "#PWR0426")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BR_Virtual_Parts:GND_LOCAL")
+		(at 175.26 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "546b8846-0de0-4b93-8868-eb766189d99c")
+		(property "Reference" "#PWR0403"
+			(at 175.26 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 175.26 134.366 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
+			(at 175.26 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3040,7 +3126,7 @@
 	)
 	(symbol
 		(lib_id "BR_Virtual_Parts:VCC_LOCAL")
-		(at 175.26 121.92 0)
+		(at 167.64 121.92 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3051,7 +3137,7 @@
 		(dnp no)
 		(uuid "828fb057-a9e9-4849-99a2-371464166318")
 		(property "Reference" "#PWR0401"
-			(at 175.26 125.73 0)
+			(at 167.64 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3061,8 +3147,8 @@
 				)
 			)
 		)
-		(property "Value" "DVDD_3V3"
-			(at 175.26 118.11 0)
+		(property "Value" "3V3"
+			(at 167.64 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3072,7 +3158,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 121.92 0)
+			(at 167.64 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3083,7 +3169,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 121.92 0)
+			(at 167.64 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3094,7 +3180,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a local label with name \"VCC\" (Only visible for current sheet)"
-			(at 175.26 121.92 0)
+			(at 167.64 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3123,18 +3209,18 @@
 		)
 	)
 	(symbol
-		(lib_id "BR_Virtual_Parts:GND")
-		(at 175.26 130.81 0)
+		(lib_id "BR_Virtual_Parts:GND_LOCAL")
+		(at 167.64 130.81 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "dbf77227-ab91-4430-a0ac-cf0b30b864c5")
 		(property "Reference" "#PWR0402"
-			(at 175.26 137.16 0)
+			(at 167.64 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3145,7 +3231,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 175.26 134.62 0)
+			(at 167.64 134.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3155,7 +3241,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 130.81 0)
+			(at 167.64 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3166,7 +3252,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 130.81 0)
+			(at 167.64 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3176,8 +3262,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 175.26 130.81 0)
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
+			(at 167.64 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3207,7 +3293,7 @@
 	)
 	(symbol
 		(lib_id "BR_Capacitors_0402:C_0402_10uF_10V_X5R_20%")
-		(at 175.26 127 0)
+		(at 167.64 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3217,7 +3303,7 @@
 		(dnp no)
 		(uuid "e757e6e0-ce18-49fc-b256-d02030e02775")
 		(property "Reference" "C401"
-			(at 176.53 124.46 0)
+			(at 167.894 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3228,7 +3314,7 @@
 			)
 		)
 		(property "Value" "10uF 10V"
-			(at 193.04 127 0)
+			(at 168.148 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3239,7 +3325,7 @@
 			)
 		)
 		(property "Footprint" "BR_Passives:C_0402_1005Metric-minimized"
-			(at 175.26 50.8 0)
+			(at 167.64 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3251,7 +3337,7 @@
 			)
 		)
 		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2614/CL05A106MP5NUNC_Spec.pdf"
-			(at 175.26 53.34 0)
+			(at 167.64 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3263,7 +3349,7 @@
 			)
 		)
 		(property "Description" "10uF 10V X5R 20% Ceramic Capacitor 0402"
-			(at 175.26 63.5 0)
+			(at 167.64 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3275,7 +3361,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 175.26 55.88 0)
+			(at 167.64 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3287,7 +3373,7 @@
 			)
 		)
 		(property "Manufacturer Part Num" "CL05A106MP5NUNC"
-			(at 175.26 58.42 0)
+			(at 167.64 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3299,7 +3385,7 @@
 			)
 		)
 		(property "BRE Number" "BRE-000015"
-			(at 175.26 60.96 0)
+			(at 167.64 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3311,7 +3397,7 @@
 			)
 		)
 		(property "Supplier 1" "DigiKey"
-			(at 175.26 66.04 0)
+			(at 167.64 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3323,7 +3409,7 @@
 			)
 		)
 		(property "Supplier 2" "Mouser"
-			(at 175.26 68.58 0)
+			(at 167.64 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3335,7 +3421,7 @@
 			)
 		)
 		(property "Supplier 3" "JLCPCB"
-			(at 175.26 71.12 0)
+			(at 167.64 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3347,7 +3433,7 @@
 			)
 		)
 		(property "Supplier Part Num 1" "1276-1450-6-ND"
-			(at 175.26 73.66 0)
+			(at 167.64 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3359,7 +3445,7 @@
 			)
 		)
 		(property "Supplier Part Num 2" "187-CL05A106MP5NUNC"
-			(at 175.26 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3371,7 +3457,7 @@
 			)
 		)
 		(property "Supplier Part Num 3" "C315248"
-			(at 175.26 78.74 0)
+			(at 167.64 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3383,7 +3469,7 @@
 			)
 		)
 		(property "JLCPCB Part Num" "C315248"
-			(at 175.26 81.28 0)
+			(at 167.64 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3416,14 +3502,14 @@
 		)
 	)
 	(symbol
-		(lib_id "BR_Virtual_Parts:GND")
+		(lib_id "BR_Virtual_Parts:GND_LOCAL")
 		(at 214.63 167.64 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "f0b24110-8e7d-43bd-9e0d-d956e463e0a0")
 		(property "Reference" "#PWR0406"
@@ -3438,7 +3524,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 214.63 171.45 0)
+			(at 214.63 171.196 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3469,7 +3555,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 214.63 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -3499,18 +3585,18 @@
 		)
 	)
 	(symbol
-		(lib_id "BR_Virtual_Parts:GND")
-		(at 185.42 130.81 0)
+		(lib_id "BR_Virtual_Parts:GND_LOCAL")
+		(at 182.88 130.81 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "f5f6c63f-d9ca-4915-83d5-c5889a29681b")
 		(property "Reference" "#PWR0404"
-			(at 185.42 137.16 0)
+			(at 182.88 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3521,7 +3607,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 185.42 134.62 0)
+			(at 182.88 134.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3531,7 +3617,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 185.42 130.81 0)
+			(at 182.88 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3542,7 +3628,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 130.81 0)
+			(at 182.88 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3552,8 +3638,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 185.42 130.81 0)
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
+			(at 182.88 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

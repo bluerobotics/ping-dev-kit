@@ -1055,6 +1055,157 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "BR_Virtual_Parts:GND_LOCAL"
+			(power local)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR013"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_LOCAL_0_1"
+				(polyline
+					(pts
+						(xy -0.635 -1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 -2.54) (xy 0.127 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_LOCAL_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "GNDREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "BR_Virtual_Parts:VCC_LOCAL"
 			(power local)
 			(pin_numbers
@@ -1214,8 +1365,8 @@
 		(uuid "9db5d746-3888-4764-87f8-beb5ca17298a")
 	)
 	(bus_entry
-		(at 176.53 144.78)
-		(size 2.54 -2.54)
+		(at 179.07 142.24)
+		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1223,8 +1374,8 @@
 		(uuid "1574cea7-9c3d-42e3-b883-f2dbf693725f")
 	)
 	(bus_entry
-		(at 176.53 152.4)
-		(size 2.54 -2.54)
+		(at 179.07 149.86)
+		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1232,8 +1383,8 @@
 		(uuid "748d383c-0319-466c-ac1d-9222dfdd0d98")
 	)
 	(bus_entry
-		(at 176.53 156.21)
-		(size 2.54 -2.54)
+		(at 179.07 153.67)
+		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1241,8 +1392,8 @@
 		(uuid "85e20558-e23e-4967-89ce-f6e2f9018136")
 	)
 	(bus_entry
-		(at 176.53 148.59)
-		(size 2.54 -2.54)
+		(at 179.07 146.05)
+		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1291,7 +1442,7 @@
 	)
 	(bus
 		(pts
-			(xy 175.26 142.24) (xy 176.53 142.24)
+			(xy 175.26 137.16) (xy 176.53 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1451,7 +1602,7 @@
 	)
 	(bus
 		(pts
-			(xy 176.53 142.24) (xy 176.53 156.21)
+			(xy 176.53 137.16) (xy 176.53 151.13)
 		)
 		(stroke
 			(width 0)
@@ -1529,7 +1680,7 @@
 		)
 		(uuid "3c60e319-3442-4309-a28c-b23bbd8f173a")
 	)
-	(label "FLASH.~{CS}"
+	(label "FLASH.NCS"
 		(at 179.07 153.67 0)
 		(effects
 			(font
@@ -1559,9 +1710,31 @@
 		)
 		(uuid "7f6cde47-72f6-4dfd-b68e-95ed78456771")
 	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 139.7 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9b914002-7161-40ca-b844-c3315fea7f3a")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 139.7 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ba86cd02-d659-45b7-863d-bdd97f993322")
+	)
 	(hierarchical_label "FLASH{XSPI}"
 		(shape bidirectional)
-		(at 175.26 142.24 180)
+		(at 175.26 137.16 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1569,17 +1742,6 @@
 			(justify right)
 		)
 		(uuid "ca2ec73a-289f-47c7-8780-a554406b0dba")
-	)
-	(hierarchical_label "3V3"
-		(shape input)
-		(at 274.32 130.81 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e123a677-fb54-4831-bbf2-2c58f5350adc")
 	)
 	(symbol
 		(lib_id "BR_Virtual_Parts:GND")
@@ -1659,6 +1821,83 @@
 			(project "br-stm32n6-template"
 				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/efa54b0a-9f7a-4d29-91b8-64006681c9e4"
 					(reference "#PWR0504")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BR_Virtual_Parts:GND_LOCAL")
+		(at 139.7 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "28171886-a62e-4750-99c7-49d63a78c5ae")
+		(property "Reference" "#PWR0518"
+			(at 139.7 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 139.7 125.476 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
+			(at 139.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "332690c2-eac2-40d9-8fb8-4b8adede6a4e")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/6a7af7f6-fde9-4389-b4cb-bbace80085ce"
+					(reference "#PWR0518")
 					(unit 1)
 				)
 			)
@@ -2768,6 +3007,84 @@
 	)
 	(symbol
 		(lib_id "BR_Virtual_Parts:VCC_LOCAL")
+		(at 139.7 114.3 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b731371a-35e5-4dff-9ee5-d99e57c7a941")
+		(property "Reference" "#PWR0512"
+			(at 139.7 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 139.7 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a local label with name \"VCC\" (Only visible for current sheet)"
+			(at 139.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5227d9ca-bae2-426c-8341-2099875d8add")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/6a7af7f6-fde9-4389-b4cb-bbace80085ce"
+					(reference "#PWR0512")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BR_Virtual_Parts:VCC_LOCAL")
 		(at 231.14 130.81 0)
 		(mirror y)
 		(unit 1)
@@ -2789,7 +3106,7 @@
 				)
 			)
 		)
-		(property "Value" "DVDD_3V3"
+		(property "Value" "3V3"
 			(at 231.14 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2851,17 +3168,17 @@
 		)
 	)
 	(symbol
-		(lib_id "BR_Virtual_Parts:GND")
+		(lib_id "BR_Virtual_Parts:GND_LOCAL")
 		(at 227.33 156.21 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "e9be4d7a-e30e-431b-a45e-b80ac9504fbc")
-		(property "Reference" "#PWR0501"
+		(uuid "e30eb531-bda4-4d36-b2fe-204af4fa2e8a")
+		(property "Reference" "#PWR0524"
 			(at 227.33 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -2873,7 +3190,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 227.33 160.274 0)
+			(at 227.33 159.766 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2904,7 +3221,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 227.33 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -2916,18 +3233,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8809cde8-9dab-4a28-8794-deeff9a72418")
+			(uuid "e721c0d8-6241-4e42-9261-06fda4c79c0b")
 		)
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/6a7af7f6-fde9-4389-b4cb-bbace80085ce"
-					(reference "#PWR0501")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/efa54b0a-9f7a-4d29-91b8-64006681c9e4"
-					(reference "#PWR0501")
+					(reference "#PWR0524")
 					(unit 1)
 				)
 			)
