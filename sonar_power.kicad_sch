@@ -5157,6 +5157,16 @@
 	)
 	(wire
 		(pts
+			(xy 285.75 281.94) (xy 299.72 281.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05ae9395-793d-4b99-9ddf-3f9cf7bd91b1")
+	)
+	(wire
+		(pts
 			(xy 276.86 166.37) (xy 276.86 168.91)
 		)
 		(stroke
@@ -5204,6 +5214,16 @@
 			(type default)
 		)
 		(uuid "1836e5ce-5a81-4d74-854f-3dd570e9971a")
+	)
+	(wire
+		(pts
+			(xy 340.36 294.64) (xy 325.12 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "196e590b-4d38-4e79-81ab-bb3f677f5638")
 	)
 	(wire
 		(pts
@@ -5357,6 +5377,16 @@
 	)
 	(wire
 		(pts
+			(xy 287.02 287.02) (xy 299.72 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "546308e5-209c-46bc-b876-f1f8c7647bba")
+	)
+	(wire
+		(pts
 			(xy 335.28 167.64) (xy 335.28 168.91)
 		)
 		(stroke
@@ -5414,6 +5444,26 @@
 			(type default)
 		)
 		(uuid "6090ed84-992e-4d83-921c-f727afa3df83")
+	)
+	(wire
+		(pts
+			(xy 340.36 284.48) (xy 325.12 284.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "611712ff-b324-4438-bdef-f9f485aa6fb0")
+	)
+	(wire
+		(pts
+			(xy 340.36 279.4) (xy 325.12 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62d307d1-46ce-4527-a2ad-ded704c12edc")
 	)
 	(wire
 		(pts
@@ -5484,6 +5534,16 @@
 			(type default)
 		)
 		(uuid "8c99eb99-8a13-4c29-b72c-61cb5de26c35")
+	)
+	(wire
+		(pts
+			(xy 340.36 289.56) (xy 325.12 289.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9823fdd0-591c-4399-bc98-15f3ee27a071")
 	)
 	(bus
 		(pts
@@ -5637,6 +5697,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 266.7) (xy 161.29 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0d6b630-5ce5-4969-aa7e-d77b81191feb")
+	)
+	(wire
+		(pts
 			(xy 250.19 149.86) (xy 250.19 148.59)
 		)
 		(stroke
@@ -5677,7 +5747,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 193.04) (xy 148.59 193.04)
+			(xy 152.4 276.86) (xy 146.05 276.86)
 		)
 		(stroke
 			(width 0)
@@ -5875,6 +5945,26 @@
 		)
 		(uuid "2858fd22-d0c0-45c0-b3c2-be15c2e21847")
 	)
+	(label "MCU_PWR_EN"
+		(at 287.02 287.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2bd61ac6-454d-4ff3-9448-3aaba8d17b1d")
+	)
+	(label "MCU_PWR_EN"
+		(at 161.29 266.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "31897a18-d22f-4c81-8269-ede963e13fd9")
+	)
 	(label "I2C{I2C}"
 		(at 288.29 154.94 0)
 		(effects
@@ -5938,7 +6028,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 148.59 193.04 180)
+		(at 146.05 276.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5946,6 +6036,28 @@
 			(justify right)
 		)
 		(uuid "37e0ee2c-01e2-46a0-b5ef-43c5ea3cecee")
+	)
+	(hierarchical_label "MCU_1V8"
+		(shape output)
+		(at 340.36 279.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3aad98b7-0d9c-446f-915a-5d9380ef5be5")
+	)
+	(hierarchical_label "MCU_PWR_EN"
+		(shape input)
+		(at 148.59 266.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "43a38125-3c2f-4d86-b4ab-26a8385d968f")
 	)
 	(hierarchical_label "VIN_SENSE"
 		(shape output)
@@ -5968,6 +6080,17 @@
 			(justify right)
 		)
 		(uuid "7524a509-9566-4153-b27f-4b80486945a9")
+	)
+	(hierarchical_label "MCU_1V8_AON"
+		(shape output)
+		(at 340.36 289.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7886897d-e172-44bf-957a-d31cae55bbea")
 	)
 	(hierarchical_label "RX_10V"
 		(shape output)
@@ -6013,6 +6136,17 @@
 		)
 		(uuid "a87547bb-8180-4be9-a465-36d420b5592f")
 	)
+	(hierarchical_label "MCU_3V3"
+		(shape output)
+		(at 340.36 284.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b2eb89fb-8db7-45a1-8fee-d6c03ae7120d")
+	)
 	(hierarchical_label "RX_5V"
 		(shape output)
 		(at 148.59 212.09 180)
@@ -6034,6 +6168,17 @@
 			(justify right)
 		)
 		(uuid "d6976b95-c357-4c50-a04c-2392a80dd89a")
+	)
+	(hierarchical_label "MCU_AVDD_1V8"
+		(shape output)
+		(at 340.36 294.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e7cd1e43-2ebc-4fa0-9628-db1321f3da9c")
 	)
 	(hierarchical_label "VTX"
 		(shape output)
@@ -6351,7 +6496,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "13e71eb5-8c46-4fc7-982b-5ac5298b50f1")
-		(property "Reference" "#PWR0226"
+		(property "Reference" "#PWR0235"
 			(at 411.48 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -6411,7 +6556,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0226")
+					(reference "#PWR0235")
 					(unit 1)
 				)
 			)
@@ -6429,7 +6574,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "15637b3c-ca18-4149-b6c2-5095da1c4b64")
-		(property "Reference" "#PWR0215"
+		(property "Reference" "#PWR0221"
 			(at 313.69 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -6489,7 +6634,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0215")
+					(reference "#PWR0221")
 					(unit 1)
 				)
 			)
@@ -6701,6 +6846,83 @@
 		)
 	)
 	(symbol
+		(lib_id "BR_Virtual_Parts:VCC_LOCAL")
+		(at 285.75 281.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "16206fde-b96e-455e-822f-22fe902c45b9")
+		(property "Reference" "#PWR0242"
+			(at 285.75 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5V"
+			(at 285.75 278.384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 285.75 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 285.75 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a local label with name \"VCC\" (Only visible for current sheet)"
+			(at 285.75 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1196e03-7667-421e-8247-07357c8f1b1d")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
+					(reference "#PWR0242")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "BR_Capacitors_Electrolytic:C_Alum_220uF_10V_20%_SMD")
 		(at 237.49 152.4 0)
 		(unit 1)
@@ -6868,7 +7090,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "1b34cee2-100b-44c9-98bb-a514f072ada2")
-		(property "Reference" "#PWR0231"
+		(property "Reference" "#PWR0240"
 			(at 424.18 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -6928,7 +7150,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0231")
+					(reference "#PWR0240")
 					(unit 1)
 				)
 			)
@@ -6946,7 +7168,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "20b63358-d556-41c4-ab42-1d0155a48f57")
-		(property "Reference" "#PWR0240"
+		(property "Reference" "#PWR0234"
 			(at 398.78 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -7006,7 +7228,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0240")
+					(reference "#PWR0234")
 					(unit 1)
 				)
 			)
@@ -7024,7 +7246,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "22cd45fc-e78c-4530-a442-2d9b21fdc481")
-		(property "Reference" "#PWR0821"
+		(property "Reference" "#PWR0215"
 			(at 276.86 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -7084,7 +7306,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0821")
+					(reference "#PWR0215")
 					(unit 1)
 				)
 			)
@@ -7101,7 +7323,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28500186-8444-4a96-a495-3cf3324d8ad9")
-		(property "Reference" "#PWR0211"
+		(property "Reference" "#PWR0217"
 			(at 287.02 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -7161,7 +7383,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0211")
+					(reference "#PWR0217")
 					(unit 1)
 				)
 			)
@@ -7678,7 +7900,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "2fa9b31e-d319-4376-afe2-f5a7e173704f")
-		(property "Reference" "#PWR0223"
+		(property "Reference" "#PWR0230"
 			(at 379.73 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -7738,7 +7960,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0223")
+					(reference "#PWR0230")
 					(unit 1)
 				)
 			)
@@ -7756,7 +7978,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "2fffae57-cfc1-434a-9b43-d1dfc7b85892")
-		(property "Reference" "#PWR0216"
+		(property "Reference" "#PWR0222"
 			(at 313.69 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -7816,7 +8038,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0216")
+					(reference "#PWR0222")
 					(unit 1)
 				)
 			)
@@ -7834,7 +8056,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "3e422ff8-713c-49fe-97dc-ab479be89ded")
-		(property "Reference" "#PWR0233"
+		(property "Reference" "#PWR0212"
 			(at 237.49 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -7894,7 +8116,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0233")
+					(reference "#PWR0212")
 					(unit 1)
 				)
 			)
@@ -7989,7 +8211,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "40d4641a-c74b-4cf0-9c40-da41235fd6b0")
-		(property "Reference" "#PWR0230"
+		(property "Reference" "#PWR0239"
 			(at 424.18 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -8049,7 +8271,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0230")
+					(reference "#PWR0239")
 					(unit 1)
 				)
 			)
@@ -8272,7 +8494,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "5120aa21-7747-4fac-b743-edf59a44ab93")
-		(property "Reference" "#PWR0214"
+		(property "Reference" "#PWR0220"
 			(at 313.69 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -8332,7 +8554,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0214")
+					(reference "#PWR0220")
 					(unit 1)
 				)
 			)
@@ -8728,84 +8950,6 @@
 		)
 	)
 	(symbol
-		(lib_id "BR_Virtual_Parts:GND_LOCAL")
-		(at 289.56 67.31 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "57e95f31-b488-4448-b6f1-2d68fff80083")
-		(property "Reference" "#PWR0209"
-			(at 289.56 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 289.56 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 289.56 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 289.56 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
-			(at 289.56 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b5fab77d-e280-4397-b7bd-0aab4751b595")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0209")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "BR_Resistors_0402:R_0402_3k")
 		(at 276.86 152.4 0)
 		(unit 1)
@@ -9022,7 +9166,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "6218902b-6acb-4c82-aa22-2427fd6ef913")
-		(property "Reference" "#PWR0232"
+		(property "Reference" "#PWR0211"
 			(at 224.79 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -9082,7 +9226,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0232")
+					(reference "#PWR0211")
 					(unit 1)
 				)
 			)
@@ -9177,7 +9321,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "65bea8cb-306f-4e91-a1f5-03ec34299fea")
-		(property "Reference" "#PWR01111"
+		(property "Reference" "#PWR0226"
 			(at 335.28 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -9237,7 +9381,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR01111")
+					(reference "#PWR0226")
 					(unit 1)
 				)
 			)
@@ -9255,7 +9399,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "6a0675aa-18fc-4512-b03a-22e46edba4a1")
-		(property "Reference" "#PWR0225"
+		(property "Reference" "#PWR0210"
 			(at 210.82 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -9315,7 +9459,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0225")
+					(reference "#PWR0210")
 					(unit 1)
 				)
 			)
@@ -9538,7 +9682,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "710d8271-5576-430b-a6a6-3576edc34506")
-		(property "Reference" "#PWR0241"
+		(property "Reference" "#PWR0209"
 			(at 193.04 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -9598,7 +9742,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0241")
+					(reference "#PWR0209")
 					(unit 1)
 				)
 			)
@@ -9616,7 +9760,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "72c0869b-829e-4d6f-8aff-c73b61c876cc")
-		(property "Reference" "#PWR0222"
+		(property "Reference" "#PWR0229"
 			(at 379.73 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -9676,7 +9820,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0222")
+					(reference "#PWR0229")
 					(unit 1)
 				)
 			)
@@ -9694,7 +9838,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "74162ccd-cf34-4d2f-aecc-fa5bf2b9ff7d")
-		(property "Reference" "#PWR0227"
+		(property "Reference" "#PWR0236"
 			(at 411.48 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -9754,7 +9898,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0227")
+					(reference "#PWR0236")
 					(unit 1)
 				)
 			)
@@ -9772,7 +9916,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a4b2f99-20ef-4647-8497-1dd055fd9f89")
-		(property "Reference" "#PWR0213"
+		(property "Reference" "#PWR0219"
 			(at 293.37 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -9832,7 +9976,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0213")
+					(reference "#PWR0219")
 					(unit 1)
 				)
 			)
@@ -10210,7 +10354,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ad8ca01-c7c6-46f4-8c8c-ef8549f791f4")
-		(property "Reference" "#PWR0210"
+		(property "Reference" "#PWR0216"
 			(at 287.02 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10270,7 +10414,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0210")
+					(reference "#PWR0216")
 					(unit 1)
 				)
 			)
@@ -10696,7 +10840,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8fc913e0-b570-4ce4-86b4-d5ea0f70a609")
-		(property "Reference" "#PWR0228"
+		(property "Reference" "#PWR0237"
 			(at 424.18 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -10756,7 +10900,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0228")
+					(reference "#PWR0237")
 					(unit 1)
 				)
 			)
@@ -11057,7 +11201,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "963239d7-3dc6-40ed-86e1-1314e4cd80cb")
-		(property "Reference" "#PWR0218"
+		(property "Reference" "#PWR0224"
 			(at 335.28 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11117,7 +11261,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0218")
+					(reference "#PWR0224")
 					(unit 1)
 				)
 			)
@@ -11135,7 +11279,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "988759db-bd3c-4d37-8a99-3a15ddb3371a")
-		(property "Reference" "#PWR0220"
+		(property "Reference" "#PWR0227"
 			(at 345.44 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11195,7 +11339,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0220")
+					(reference "#PWR0227")
 					(unit 1)
 				)
 			)
@@ -11213,7 +11357,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "9a7c0e69-6d3e-4f5a-a3ec-47d5a029959b")
-		(property "Reference" "#PWR0235"
+		(property "Reference" "#PWR0214"
 			(at 262.89 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -11273,7 +11417,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0235")
+					(reference "#PWR0214")
 					(unit 1)
 				)
 			)
@@ -11639,7 +11783,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "a4d49268-bfcd-4ef0-8043-a4047f47c3a6")
-		(property "Reference" "#PWR0221"
+		(property "Reference" "#PWR0228"
 			(at 351.79 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -11699,7 +11843,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0221")
+					(reference "#PWR0228")
 					(unit 1)
 				)
 			)
@@ -11717,7 +11861,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "b0f70b17-96cc-47e8-8216-5ea214bc2880")
-		(property "Reference" "#PWR0239"
+		(property "Reference" "#PWR0232"
 			(at 393.7 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -11777,7 +11921,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0239")
+					(reference "#PWR0232")
 					(unit 1)
 				)
 			)
@@ -11795,7 +11939,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "b13b4979-8f0b-46ab-b50f-9300f1b699e7")
-		(property "Reference" "#PWR0238"
+		(property "Reference" "#PWR0233"
 			(at 398.78 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -11855,7 +11999,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0238")
+					(reference "#PWR0233")
 					(unit 1)
 				)
 			)
@@ -11872,7 +12016,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1fd8800-6ba1-489c-b383-4ed1193611c4")
-		(property "Reference" "#PWR0212"
+		(property "Reference" "#PWR0218"
 			(at 287.02 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -11932,7 +12076,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0212")
+					(reference "#PWR0218")
 					(unit 1)
 				)
 			)
@@ -12298,7 +12442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4cc0953-dd80-49c4-a1f5-7c0b291b55dd")
-		(property "Reference" "#PWR0217"
+		(property "Reference" "#PWR0223"
 			(at 335.28 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -12358,7 +12502,85 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0217")
+					(reference "#PWR0223")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BR_Virtual_Parts:GND_LOCAL")
+		(at 314.96 304.8 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "cb25c5ec-8c15-422f-ba9a-e3d99cc541a8")
+		(property "Reference" "#PWR0243"
+			(at 314.96 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 314.96 308.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 314.96 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
+			(at 314.96 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29fae405-2b56-49b7-b53c-8f7c27a1e650")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
+					(reference "#PWR0243")
 					(unit 1)
 				)
 			)
@@ -12376,7 +12598,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd282658-6ec6-4093-a6e2-e4a75a4a55c3")
-		(property "Reference" "#PWR0219"
+		(property "Reference" "#PWR0225"
 			(at 335.28 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -12436,7 +12658,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0219")
+					(reference "#PWR0225")
 					(unit 1)
 				)
 			)
@@ -13655,7 +13877,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "e9232ef4-90a0-4270-9f7a-d16b81599dc3")
-		(property "Reference" "#PWR0234"
+		(property "Reference" "#PWR0213"
 			(at 250.19 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -13715,7 +13937,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0234")
+					(reference "#PWR0213")
 					(unit 1)
 				)
 			)
@@ -13723,7 +13945,7 @@
 	)
 	(symbol
 		(lib_id "BR_Virtual_Parts:GND_LOCAL")
-		(at 154.94 193.04 0)
+		(at 152.4 276.86 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -13734,7 +13956,7 @@
 		(dnp no)
 		(uuid "f10fe149-eb1a-4b41-a3a5-a2e0cfa1aa8b")
 		(property "Reference" "#PWR0203"
-			(at 154.94 199.39 0)
+			(at 152.4 283.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13745,7 +13967,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 154.94 196.85 0)
+			(at 152.4 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13755,7 +13977,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 193.04 0)
+			(at 152.4 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13766,7 +13988,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 193.04 0)
+			(at 152.4 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13777,7 +13999,7 @@
 			)
 		)
 		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
-			(at 154.94 193.04 0)
+			(at 152.4 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13811,7 +14033,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "f2fbd6f8-081a-4df0-a9cb-5bbf77c78567")
-		(property "Reference" "#PWR0229"
+		(property "Reference" "#PWR0238"
 			(at 424.18 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -13871,7 +14093,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0229")
+					(reference "#PWR0238")
 					(unit 1)
 				)
 			)
@@ -14236,7 +14458,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "fbf41736-1fc2-41dd-8f11-c9a1221b88bb")
-		(property "Reference" "#PWR0237"
+		(property "Reference" "#PWR0231"
 			(at 393.7 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -14296,7 +14518,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(reference "#PWR0237")
+					(reference "#PWR0231")
 					(unit 1)
 				)
 			)
@@ -14583,81 +14805,6 @@
 		)
 	)
 	(sheet
-		(at 276.86 41.91)
-		(size 25.4 25.4)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 255 123 94 1)
-		)
-		(uuid "623c30ef-7a3a-4d24-b1c0-70fa5da5cbd0")
-		(property "Sheetname" "5V Buck"
-			(at 276.86 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "5v_buck.kicad_sch"
-			(at 277.114 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "VIN" input
-			(at 276.86 48.26 180)
-			(uuid "e2ae2152-f38f-4e1b-a00a-f0abb933e1ce")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "5V" output
-			(at 302.26 48.26 0)
-			(uuid "71ef2c67-54eb-4652-a8d9-ed4a18b05ab3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "GND" input
-			(at 289.56 67.31 270)
-			(uuid "775d1287-e4e4-4908-9b29-8e5fc53f6fac")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
-					(page "29")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 187.96 140.97)
 		(size 12.7 27.94)
 		(exclude_from_sim no)
@@ -14803,6 +14950,121 @@
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
 					(page "32")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 299.72 276.86)
+		(size 25.4 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 123 94 1)
+		)
+		(uuid "d3783ab6-c122-4c65-9ab2-a5f827d3ee86")
+		(property "Sheetname" "MCU_Power"
+			(at 299.72 274.574 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_Power.kicad_sch"
+			(at 299.72 275.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V" input
+			(at 299.72 281.94 180)
+			(uuid "beb803a5-300e-4d5f-893f-f3359512e115")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V8" output
+			(at 325.12 279.4 0)
+			(uuid "e6b39b9e-9e89-43e0-b6d5-9f42ed7fda12")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 314.96 304.8 270)
+			(uuid "d81309d4-d724-4d7e-932a-8467f8580003")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWR_EN" input
+			(at 299.72 287.02 180)
+			(uuid "1966e412-756e-4fbd-9144-97fb52486bb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3V3" output
+			(at 325.12 284.48 0)
+			(uuid "7b03b121-6c22-40d8-a367-fca216472e0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "1V8_AON" output
+			(at 325.12 289.56 0)
+			(uuid "251acf9f-b923-4b00-a794-6f0f1f8ae23d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AVDD_1V8" output
+			(at 325.12 294.64 0)
+			(uuid "4c00c336-7240-4272-a312-8c70ffcc6b96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
+					(page "11")
 				)
 			)
 		)

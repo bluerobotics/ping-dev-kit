@@ -5890,6 +5890,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 91.44 69.85)
@@ -10091,7 +10206,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "00311d53-8a98-4882-8ea2-c6da95229d38")
-		(property "Reference" "#PWR0747"
+		(property "Reference" "#PWR0717"
 			(at 168.91 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -10151,7 +10266,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0747")
+					(reference "#PWR0717")
 					(unit 1)
 				)
 			)
@@ -10169,7 +10284,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "007b86bc-0eb9-4af2-8f56-85966135c1a8")
-		(property "Reference" "#PWR0757"
+		(property "Reference" "#PWR0704"
 			(at 80.01 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -10229,7 +10344,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0757")
+					(reference "#PWR0704")
 					(unit 1)
 				)
 			)
@@ -10870,7 +10985,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "076e7716-c555-4f11-b28e-e7ac73b05be7")
-		(property "Reference" "#PWR0743"
+		(property "Reference" "#PWR0711"
 			(at 143.51 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -10930,7 +11045,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0743")
+					(reference "#PWR0711")
 					(unit 1)
 				)
 			)
@@ -11158,7 +11273,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0faf0527-f635-4551-b2d6-ad472a6d7f98")
-		(property "Reference" "#PWR0728"
+		(property "Reference" "#PWR0708"
 			(at 118.11 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11218,7 +11333,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0728")
+					(reference "#PWR0708")
 					(unit 1)
 				)
 			)
@@ -11659,7 +11774,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "18cd4100-4503-4532-a8dd-eb7f361f7a85")
-		(property "Reference" "#PWR0749"
+		(property "Reference" "#PWR0727"
 			(at 246.38 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -11719,7 +11834,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0749")
+					(reference "#PWR0727")
 					(unit 1)
 				)
 			)
@@ -11736,7 +11851,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "1b795e5a-9b7c-486f-a14e-d4b3c80f4629")
-		(property "Reference" "#PWR0752"
+		(property "Reference" "#PWR0732"
 			(at 267.97 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11796,7 +11911,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0752")
+					(reference "#PWR0732")
 					(unit 1)
 				)
 			)
@@ -11813,7 +11928,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "1c51b2c6-0859-451b-8510-65847b356107")
-		(property "Reference" "#PWR0727"
+		(property "Reference" "#PWR0731"
 			(at 262.89 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11873,7 +11988,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0727")
+					(reference "#PWR0731")
 					(unit 1)
 				)
 			)
@@ -12494,7 +12609,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "21de6681-085a-4587-b7c3-717d2db4938f")
-		(property "Reference" "#PWR0731"
+		(property "Reference" "#PWR0734"
 			(at 283.21 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12554,7 +12669,85 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0731")
+					(reference "#PWR0734")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 143.51 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "221b5b45-1072-4129-8392-e18cfd6ff5d9")
+		(property "Reference" "#FLG0701"
+			(at 143.51 75.565 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 143.51 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 143.51 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ad0bb645-fd73-459d-aed5-a6ff8f031a33")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
+					(reference "#FLG0701")
 					(unit 1)
 				)
 			)
@@ -12989,7 +13182,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "2bed10ab-75e5-4ba7-addb-f19c8fe35740")
-		(property "Reference" "#PWR0751"
+		(property "Reference" "#PWR0730"
 			(at 259.08 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -13049,7 +13242,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0751")
+					(reference "#PWR0730")
 					(unit 1)
 				)
 			)
@@ -13250,7 +13443,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f306560-4a00-4fce-871f-16b79ca162c8")
-		(property "Reference" "#PWR0762"
+		(property "Reference" "#PWR0729"
 			(at 259.08 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13310,7 +13503,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0762")
+					(reference "#PWR0729")
 					(unit 1)
 				)
 			)
@@ -13843,7 +14036,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "45b9a8fd-2fbb-456b-a900-5d2614d329c0")
-		(property "Reference" "#PWR0753"
+		(property "Reference" "#PWR0718"
 			(at 168.91 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -13903,7 +14096,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0753")
+					(reference "#PWR0718")
 					(unit 1)
 				)
 			)
@@ -13921,7 +14114,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4871da04-7f5b-480e-99f4-832dbdff92a3")
-		(property "Reference" "#PWR0737"
+		(property "Reference" "#PWR0701"
 			(at 50.8 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13981,7 +14174,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0737")
+					(reference "#PWR0701")
 					(unit 1)
 				)
 			)
@@ -14400,7 +14593,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "576684fe-683c-4efb-8937-337fddb0ed8d")
-		(property "Reference" "#PWR0722"
+		(property "Reference" "#PWR0725"
 			(at 234.95 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -14460,7 +14653,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0722")
+					(reference "#PWR0725")
 					(unit 1)
 				)
 			)
@@ -14896,7 +15089,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d66a2d1-0c60-4138-9002-6303681f2e0b")
-		(property "Reference" "#PWR0735"
+		(property "Reference" "#PWR0716"
 			(at 168.91 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -14956,7 +15149,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0735")
+					(reference "#PWR0716")
 					(unit 1)
 				)
 			)
@@ -15384,7 +15577,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "6008a7ff-2004-44e2-af15-fa001b91ae58")
-		(property "Reference" "#PWR0745"
+		(property "Reference" "#PWR0714"
 			(at 156.21 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -15444,7 +15637,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0745")
+					(reference "#PWR0714")
 					(unit 1)
 				)
 			)
@@ -15461,7 +15654,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "63dda192-8500-4865-8f68-b81806aa16a5")
-		(property "Reference" "#PWR0755"
+		(property "Reference" "#PWR0710"
 			(at 130.81 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -15521,7 +15714,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0755")
+					(reference "#PWR0710")
 					(unit 1)
 				)
 			)
@@ -15538,7 +15731,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "6489091c-04b3-4e7c-93ea-1efb751cb98c")
-		(property "Reference" "#PWR0730"
+		(property "Reference" "#PWR0733"
 			(at 276.86 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -15598,7 +15791,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0730")
+					(reference "#PWR0733")
 					(unit 1)
 				)
 			)
@@ -16233,7 +16426,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "7876acd3-1d42-4cbb-b77f-18c3a12985c8")
-		(property "Reference" "#PWR0756"
+		(property "Reference" "#PWR0720"
 			(at 191.77 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -16293,7 +16486,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0756")
+					(reference "#PWR0720")
 					(unit 1)
 				)
 			)
@@ -16310,7 +16503,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "7aaa2cb7-2245-4309-b859-f5cb4f30b011")
-		(property "Reference" "#PWR0750"
+		(property "Reference" "#PWR0728"
 			(at 252.73 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -16370,7 +16563,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0750")
+					(reference "#PWR0728")
 					(unit 1)
 				)
 			)
@@ -16579,6 +16772,83 @@
 			(project "br-stm32n6-template"
 				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/054a3090-e52e-4528-988b-9ba6af896d98"
 					(reference "R707")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 283.21 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e018860-1808-4a33-b6a8-b824fcb24c5f")
+		(property "Reference" "#FLG0703"
+			(at 283.21 75.565 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 281.432 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 283.21 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 283.21 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 283.21 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4fe5dbc-8b78-47fb-b826-0032fa801a55")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
+					(reference "#FLG0703")
 					(unit 1)
 				)
 			)
@@ -17220,7 +17490,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "83e4110e-c1cc-4dec-889f-45a6980ca300")
-		(property "Reference" "#PWR0736"
+		(property "Reference" "#PWR0737"
 			(at 295.91 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -17280,7 +17550,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0736")
+					(reference "#PWR0737")
 					(unit 1)
 				)
 			)
@@ -17507,7 +17777,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "891df780-bd7e-4300-802d-0d004fdef512")
-		(property "Reference" "#PWR0741"
+		(property "Reference" "#PWR0707"
 			(at 111.76 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -17567,7 +17837,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0741")
+					(reference "#PWR0707")
 					(unit 1)
 				)
 			)
@@ -17584,7 +17854,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "8ad46878-f1ed-4218-94d0-ae2f7c0bb1dd")
-		(property "Reference" "#PWR0732"
+		(property "Reference" "#PWR0738"
 			(at 298.45 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -17644,7 +17914,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0732")
+					(reference "#PWR0738")
 					(unit 1)
 				)
 			)
@@ -18707,7 +18977,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cbee4ef-b7c5-48d9-a25e-1625afd2d7e1")
-		(property "Reference" "#PWR0761"
+		(property "Reference" "#PWR0723"
 			(at 219.71 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -18767,7 +19037,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0761")
+					(reference "#PWR0723")
 					(unit 1)
 				)
 			)
@@ -18790,7 +19060,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "9d6ab11a-3401-4360-8dba-df3731b80100")
-		(property "Reference" "#PWR0746"
+		(property "Reference" "#PWR0715"
 			(at 162.56 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -18850,7 +19120,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0746")
+					(reference "#PWR0715")
 					(unit 1)
 				)
 			)
@@ -18867,7 +19137,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "9d94d5d2-82a6-465c-a135-b09c7c53075e")
-		(property "Reference" "#PWR0734"
+		(property "Reference" "#PWR0739"
 			(at 303.53 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -18927,7 +19197,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0734")
+					(reference "#PWR0739")
 					(unit 1)
 				)
 			)
@@ -18945,7 +19215,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1933a25-a665-49e1-8a06-8a572005f9a0")
-		(property "Reference" "#PWR0758"
+		(property "Reference" "#PWR0713"
 			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -19005,7 +19275,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0758")
+					(reference "#PWR0713")
 					(unit 1)
 				)
 			)
@@ -19236,7 +19506,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "b5c230a5-1a67-4db0-b859-ccb5b15a2d2e")
-		(property "Reference" "#PWR0754"
+		(property "Reference" "#PWR0719"
 			(at 173.99 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -19296,7 +19566,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0754")
+					(reference "#PWR0719")
 					(unit 1)
 				)
 			)
@@ -19313,7 +19583,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b873b044-35c5-4da3-9627-aed19c7063a1")
-		(property "Reference" "#PWR0760"
+		(property "Reference" "#PWR0722"
 			(at 219.71 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -19373,7 +19643,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0760")
+					(reference "#PWR0722")
 					(unit 1)
 				)
 			)
@@ -19396,7 +19666,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "b9b27d99-f7c1-4089-87ab-92f402e2eec0")
-		(property "Reference" "#PWR0748"
+		(property "Reference" "#PWR0726"
 			(at 240.03 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -19456,7 +19726,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0748")
+					(reference "#PWR0726")
 					(unit 1)
 				)
 			)
@@ -19473,7 +19743,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "bec4802f-6a8f-4842-b3da-0ff50cc129d9")
-		(property "Reference" "#PWR0742"
+		(property "Reference" "#PWR0709"
 			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -19533,7 +19803,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0742")
+					(reference "#PWR0709")
 					(unit 1)
 				)
 			)
@@ -19550,7 +19820,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "bec851a5-8c7d-44a4-a8e7-5e90ae908125")
-		(property "Reference" "#PWR0738"
+		(property "Reference" "#PWR0702"
 			(at 50.8 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -19610,7 +19880,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0738")
+					(reference "#PWR0702")
 					(unit 1)
 				)
 			)
@@ -20034,7 +20304,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "c5d952e3-a004-469e-b8c1-7e627bd30ab3")
-		(property "Reference" "#PWR0739"
+		(property "Reference" "#PWR0705"
 			(at 99.06 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -20094,7 +20364,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0739")
+					(reference "#PWR0705")
 					(unit 1)
 				)
 			)
@@ -20529,7 +20799,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "ce783166-4936-4bcf-98f8-fc31590665b0")
-		(property "Reference" "#PWR0740"
+		(property "Reference" "#PWR0706"
 			(at 105.41 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -20589,7 +20859,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0740")
+					(reference "#PWR0706")
 					(unit 1)
 				)
 			)
@@ -20816,7 +21086,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "d297934c-05a7-4815-be68-af693d8c870c")
-		(property "Reference" "#PWR0733"
+		(property "Reference" "#PWR0735"
 			(at 289.56 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -20876,7 +21146,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0733")
+					(reference "#PWR0735")
 					(unit 1)
 				)
 			)
@@ -21294,6 +21564,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 240.03 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dc4ed567-cdad-4183-80d1-b12d27277ec7")
+		(property "Reference" "#FLG0702"
+			(at 240.03 75.565 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 240.03 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 240.03 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 240.03 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "01ff1eda-febf-44f4-88a0-0d7f937422d6")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
+					(reference "#FLG0702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "BR_Virtual_Parts:VCC_LOCAL")
 		(at 219.71 119.38 0)
 		(mirror y)
@@ -21305,7 +21653,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dcad9a2f-497c-412a-86e4-c1926b28a7b6")
-		(property "Reference" "#PWR0759"
+		(property "Reference" "#PWR0721"
 			(at 219.71 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -21365,7 +21713,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0759")
+					(reference "#PWR0721")
 					(unit 1)
 				)
 			)
@@ -21388,7 +21736,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "e2fbad09-5636-406b-a62e-34a96ee574b5")
-		(property "Reference" "#PWR0729"
+		(property "Reference" "#PWR0724"
 			(at 233.68 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -21448,7 +21796,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0729")
+					(reference "#PWR0724")
 					(unit 1)
 				)
 			)
@@ -22205,7 +22553,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "f51295bd-73e0-4d20-aab1-36d8ef5101d7")
-		(property "Reference" "#PWR0744"
+		(property "Reference" "#PWR0712"
 			(at 149.86 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -22265,7 +22613,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0744")
+					(reference "#PWR0712")
 					(unit 1)
 				)
 			)
@@ -22282,7 +22630,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6baf585-13aa-4b5f-b0fe-0af87e1f643d")
-		(property "Reference" "#PWR0712"
+		(property "Reference" "#PWR0703"
 			(at 80.01 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -22342,7 +22690,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0712")
+					(reference "#PWR0703")
 					(unit 1)
 				)
 			)
@@ -22365,7 +22713,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe9a0ba9-0afb-43dc-bdca-d1f151ae228b")
-		(property "Reference" "#PWR0763"
+		(property "Reference" "#PWR0736"
 			(at 295.91 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -22425,7 +22773,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "#PWR0763")
+					(reference "#PWR0736")
 					(unit 1)
 				)
 			)
