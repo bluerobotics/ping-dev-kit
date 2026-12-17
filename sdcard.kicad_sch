@@ -1127,7 +1127,7 @@
 				)
 			)
 			(property "Description" "MicroSD Card Socket"
-				(at 0 71.12 0)
+				(at 0 63.5 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1139,7 +1139,7 @@
 				)
 			)
 			(property "Manufacturer" "LCKELEC"
-				(at 0 68.58 0)
+				(at 0 71.12 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1151,7 +1151,7 @@
 				)
 			)
 			(property "Manufacturer Part Num" "LCK-TF-027H30008-WLG"
-				(at 0 66.04 0)
+				(at 0 68.58 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1163,7 +1163,7 @@
 				)
 			)
 			(property "BRE Number" "BRE-001739"
-				(at 0 63.5 0)
+				(at 0 66.04 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1605,17 +1605,6 @@
 						(size 1.27 1.27)
 					)
 					(justify left)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
 				)
 			)
 			(symbol "D_TVS_TPD4E05U06DQAR_0_1"
@@ -2160,7 +2149,7 @@
 						(type none)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at -11.43 3.81 0)
 					(length 2.54)
 					(name "IO1"
@@ -2178,7 +2167,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at -11.43 1.27 0)
 					(length 2.54)
 					(name "IO2"
@@ -2214,7 +2203,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at -11.43 -1.27 0)
 					(length 2.54)
 					(name "IO3"
@@ -2232,7 +2221,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at -11.43 -3.81 0)
 					(length 2.54)
 					(name "IO4"
@@ -3430,17 +3419,6 @@
 				)
 			)
 			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8731,7 +8709,7 @@
 				)
 			)
 		)
-		(property "Value" "DVDD_3V3"
+		(property "Value" "3V3"
 			(at 107.95 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9178,7 +9156,7 @@
 				)
 			)
 		)
-		(property "Value" "DVDD_3V3"
+		(property "Value" "3V3"
 			(at 144.78 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10232,7 +10210,7 @@
 		(fields_autoplaced yes)
 		(uuid "e9106403-8b3f-42cf-a39f-13922275a66a")
 		(property "Reference" "C602"
-			(at 177.8 54.6162 0)
+			(at 177.8 54.6163 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10243,7 +10221,7 @@
 			)
 		)
 		(property "Value" "10uF 6V3"
-			(at 177.8 57.1562 0)
+			(at 177.8 57.1563 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

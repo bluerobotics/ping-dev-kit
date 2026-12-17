@@ -65,7 +65,7 @@
 				)
 			)
 			(property "Description" "100nF 50V X7R 10% Ceramic Capacitor 0402 AEC-Q200"
-				(at 0 71.12 0)
+				(at 0 63.5 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -77,7 +77,7 @@
 				)
 			)
 			(property "Manufacturer" "Murata Electronics"
-				(at 0 68.58 0)
+				(at 0 71.12 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -89,7 +89,7 @@
 				)
 			)
 			(property "Manufacturer Part Num" "GCM155R71H104KE02D"
-				(at 0 66.04 0)
+				(at 0 68.58 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -101,7 +101,7 @@
 				)
 			)
 			(property "BRE Number" "BRE-000010"
-				(at 0 63.5 0)
+				(at 0 66.04 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -336,43 +336,7 @@
 					(justify left)
 				)
 			)
-			(property "Description" "CAN FD Transceiver SIC +/- 70V DFN3x3-8"
-				(at 0 71.12 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Manufacturer" "SIT"
-				(at 0 68.58 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Manufacturer Part Num" "SIT1042ATK/3"
-				(at 0 66.04 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "BRE Number" "BRE-001606"
+			(property "Description" "CAN FD Transceiver +/- 70V DFN3x3-8"
 				(at 0 63.5 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -384,8 +348,44 @@
 					(justify left)
 				)
 			)
+			(property "Manufacturer" "SIT"
+				(at 0 71.12 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Manufacturer Part Num" "SIT1042ATK/3"
+				(at 0 68.58 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "BRE Number" "BRE-001606"
+				(at 0 66.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
 			(property "JLCPCB Part Num" "C5382546"
-				(at 0 55.88 0)
+				(at 0 60.96 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1390,7 +1390,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "TP_SQUARE_TH_2mm"
+			(property "Value" "${NET_NAME(1)}"
 				(at 2.54 -1.5875 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2839,7 +2839,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CAN FD Transceiver SIC +/- 70V DFN3x3-8"
+		(property "Description" "CAN FD Transceiver +/- 70V DFN3x3-8"
 			(at 274.32 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -2957,7 +2957,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CAN_RX"
+		(property "Value" "${NET_NAME(1)}"
 			(at 227.838 182.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3058,6 +3058,17 @@
 		)
 		(property "Supplier Part Num 2" ""
 			(at 231.14 182.753 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Enable" "0"
+			(at 238.76 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3615,7 +3626,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CAN_TX"
+		(property "Value" "${NET_NAME(1)}"
 			(at 227.838 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3725,6 +3736,17 @@
 				)
 			)
 		)
+		(property "Sim.Enable" "0"
+			(at 238.76 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "87aaf07a-660b-46f8-90b5-61dd31f8b9ef")
 		)
@@ -3759,7 +3781,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CAN_STB"
+		(property "Value" "${NET_NAME(1)}"
 			(at 227.838 185.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3860,6 +3882,17 @@
 		)
 		(property "Supplier Part Num 2" ""
 			(at 231.14 185.293 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Enable" "0"
+			(at 238.76 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

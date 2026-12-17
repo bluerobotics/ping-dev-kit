@@ -6540,17 +6540,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "FB_HCB1005KF-121T20_0_1"
 				(polyline
 					(pts
@@ -7779,17 +7768,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "R_0201_2R_0_1"
 				(polyline
 					(pts
@@ -8846,6 +8824,17 @@
 		)
 		(uuid "3291eea6-2a28-4fdb-851a-3ccc0fa713ee")
 	)
+	(text "MOTOR_DIR"
+		(exclude_from_sim no)
+		(at 226.06 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "35cbb7df-b070-4d0d-803b-1bf972a05932")
+	)
 	(text "AF9"
 		(exclude_from_sim no)
 		(at 335.28 55.88 0)
@@ -8867,6 +8856,17 @@
 			(justify left bottom)
 		)
 		(uuid "3c36ca3f-a4c4-46cc-8152-d5db4b21549d")
+	)
+	(text "MOTOR_MODE1"
+		(exclude_from_sim no)
+		(at 226.06 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ec095ef-45dd-424e-8f67-ac07ad2b6726")
 	)
 	(text "AF9"
 		(exclude_from_sim no)
@@ -8890,6 +8890,17 @@
 		)
 		(uuid "4236cd35-cf6b-4d1b-8ff6-b258c2c0af23")
 	)
+	(text "MOTOR_MODE0"
+		(exclude_from_sim no)
+		(at 226.06 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "44106b73-113e-45cb-9927-6f8b7043401f")
+	)
 	(text "AF9"
 		(exclude_from_sim no)
 		(at 335.28 58.42 0)
@@ -8911,6 +8922,17 @@
 			(justify left bottom)
 		)
 		(uuid "4954ada3-4f07-4b03-8f11-a20786ad9d9e")
+	)
+	(text "TX_I_SENSE"
+		(exclude_from_sim no)
+		(at 175.26 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f253c3d-3aa6-44d3-b4a7-242f36a8fd65")
 	)
 	(text "AF11"
 		(exclude_from_sim no)
@@ -8956,6 +8978,17 @@
 		)
 		(uuid "5ab81b25-51e9-4253-b2fc-bbba28bbe2c8")
 	)
+	(text "MOTOR_STEP"
+		(exclude_from_sim no)
+		(at 226.06 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c5a2ef6-02c8-4d1a-9b2d-22462211c72b")
+	)
 	(text "AF11"
 		(exclude_from_sim no)
 		(at 243.84 110.49 0)
@@ -8988,6 +9021,17 @@
 		)
 		(uuid "62b164ad-ec8e-4bb6-98fc-7e2ed630bab1")
 	)
+	(text "MOTOR_nFAULT"
+		(exclude_from_sim no)
+		(at 226.06 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63a5f45e-fad3-48e3-851f-ae85e149cddf")
+	)
 	(text "AF9"
 		(exclude_from_sim no)
 		(at 255.27 115.57 0)
@@ -9001,7 +9045,7 @@
 	)
 	(text "DEBUG_LED"
 		(exclude_from_sim no)
-		(at 237.49 78.74 0)
+		(at 238.76 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9053,6 +9097,17 @@
 		)
 		(uuid "720173bc-c1d7-4442-b88a-76d1899cc8fe")
 	)
+	(text "TX_V_SENSE"
+		(exclude_from_sim no)
+		(at 175.26 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7309a46c-d107-4828-9f82-6997d8f7299b")
+	)
 	(text "AF11"
 		(exclude_from_sim no)
 		(at 243.84 123.19 0)
@@ -9096,6 +9151,17 @@
 			(justify left bottom)
 		)
 		(uuid "7b5d5606-da2c-46bc-a53d-6082e584c780")
+	)
+	(text "MOTOR_EN"
+		(exclude_from_sim no)
+		(at 226.06 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c1761dc-7df8-4b66-b4c8-333991fe38f0")
 	)
 	(text "AF9 NCS1"
 		(exclude_from_sim no)
@@ -9161,6 +9227,17 @@
 		)
 		(uuid "924bb17d-e581-4412-84cf-6d2334e3531c")
 	)
+	(text "RX_SIG"
+		(exclude_from_sim no)
+		(at 175.514 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "94488c1e-2ade-48ce-bdca-265326bb200f")
+	)
 	(text "AF5"
 		(exclude_from_sim no)
 		(at 243.84 160.02 0)
@@ -9203,6 +9280,17 @@
 			(justify left bottom)
 		)
 		(uuid "a2320321-d28b-42e8-ba54-65acd807c449")
+	)
+	(text "V_THERM"
+		(exclude_from_sim no)
+		(at 175.26 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2ccaff2-69a4-418e-bd20-f15f4835d666")
 	)
 	(text "AF6"
 		(exclude_from_sim no)
@@ -9454,6 +9542,17 @@
 			(justify left bottom)
 		)
 		(uuid "f8650454-bbaf-4dd6-9dd6-683783f1da35")
+	)
+	(text "MOTOR_nSLEEP"
+		(exclude_from_sim no)
+		(at 226.06 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe806264-a24e-4f86-90bb-bbaa75b47b80")
 	)
 	(text_box "Kepp these under STM32N6"
 		(exclude_from_sim no)
@@ -9904,6 +10003,10 @@
 		(uuid "0fce6f69-9b88-434a-ae83-735672df6a04")
 	)
 	(no_connect
+		(at 185.42 100.33)
+		(uuid "10b5e719-8bd6-4bff-bd6f-f4690512d571")
+	)
+	(no_connect
 		(at 228.6 208.28)
 		(uuid "10c70eb5-608a-466d-9e7e-71da5af643e8")
 	)
@@ -9920,10 +10023,6 @@
 		(uuid "15445fd1-0521-48df-a178-711f822ed95f")
 	)
 	(no_connect
-		(at 226.06 48.26)
-		(uuid "15efd5fb-8f13-4218-84e1-b940900042a6")
-	)
-	(no_connect
 		(at 110.49 273.05)
 		(uuid "19853a4c-fecc-4c12-aa74-b6c4726643bc")
 	)
@@ -9936,16 +10035,8 @@
 		(uuid "30dcad70-adf1-4c2d-bbd6-66b64373f2ed")
 	)
 	(no_connect
-		(at 226.06 58.42)
-		(uuid "3307fe16-71df-4c46-b2f8-b6d2b0b780dd")
-	)
-	(no_connect
 		(at 115.57 215.9)
 		(uuid "37483019-2968-4a3c-be77-fe52bba042b5")
-	)
-	(no_connect
-		(at 185.42 43.18)
-		(uuid "37a6b383-5b49-4807-bcb5-b729c7b9bf1d")
 	)
 	(no_connect
 		(at 226.06 142.24)
@@ -9968,28 +10059,12 @@
 		(uuid "474e01e3-825a-4794-b701-611b6ec65535")
 	)
 	(no_connect
-		(at 185.42 45.72)
-		(uuid "4b7f0fd3-0167-49be-8b06-36d65a6c26aa")
-	)
-	(no_connect
-		(at 185.42 63.5)
-		(uuid "4ec19666-829f-44b9-86dd-5632b30eb631")
-	)
-	(no_connect
 		(at 226.06 97.79)
 		(uuid "5033b7fb-5344-4e2d-b313-a0ea77c560e8")
 	)
 	(no_connect
 		(at 226.06 165.1)
 		(uuid "5067e3e6-e58a-4623-8bd0-498b70447e85")
-	)
-	(no_connect
-		(at 226.06 71.12)
-		(uuid "52b08c9f-80f6-4733-a8a5-b5180f7241e9")
-	)
-	(no_connect
-		(at 185.42 48.26)
-		(uuid "538a5c29-d0cf-43c6-8076-01a0578ceeb2")
 	)
 	(no_connect
 		(at 228.6 200.66)
@@ -10010,10 +10085,6 @@
 	(no_connect
 		(at 151.13 259.08)
 		(uuid "5ff9fa3a-3223-4668-adc6-5e285b899c83")
-	)
-	(no_connect
-		(at 185.42 40.64)
-		(uuid "70f17bd9-e8c3-49fc-a232-cd18e54fda37")
 	)
 	(no_connect
 		(at 185.42 92.71)
@@ -10040,10 +10111,6 @@
 		(uuid "7f961bde-c073-43ea-8dd0-0b2d616f8c9c")
 	)
 	(no_connect
-		(at 226.06 66.04)
-		(uuid "80d30fd3-cb4b-4ad9-8931-849f62939442")
-	)
-	(no_connect
 		(at 228.6 205.74)
 		(uuid "81b6302d-2c5d-447b-8f98-a4127659d240")
 	)
@@ -10058,10 +10125,6 @@
 	(no_connect
 		(at 151.13 273.05)
 		(uuid "913feaf3-5bc6-4d92-b95e-1f8007854fca")
-	)
-	(no_connect
-		(at 226.06 63.5)
-		(uuid "93140ce2-870b-4173-9883-f4212b1bc757")
 	)
 	(no_connect
 		(at 185.42 71.12)
@@ -10096,24 +10159,12 @@
 		(uuid "c3b4dcbd-6ee8-4ec7-8047-596af2eec575")
 	)
 	(no_connect
-		(at 226.06 60.96)
-		(uuid "cc3cd971-d4ae-41d0-b2d1-b7cd34fe4b61")
-	)
-	(no_connect
 		(at 185.42 85.09)
 		(uuid "d20cb8ef-2dbc-46c3-ae6b-2e86c609461b")
 	)
 	(no_connect
-		(at 185.42 60.96)
-		(uuid "d3cc7954-07ee-40da-8578-945f3341d79b")
-	)
-	(no_connect
 		(at 185.42 78.74)
 		(uuid "d4382f94-1f37-459a-ab20-11822580b1b4")
-	)
-	(no_connect
-		(at 185.42 66.04)
-		(uuid "e0fe321a-1dd4-44e1-b2b0-131405a0f895")
 	)
 	(no_connect
 		(at 281.94 138.43)
@@ -10122,10 +10173,6 @@
 	(no_connect
 		(at 283.21 212.09)
 		(uuid "e83ae7d4-9692-4475-bf14-551e4e18da1b")
-	)
-	(no_connect
-		(at 226.06 68.58)
-		(uuid "ec11e318-f134-463f-8fd5-b48c161353d9")
 	)
 	(no_connect
 		(at 283.21 176.53)
@@ -11225,6 +11272,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 63.5) (xy 241.3 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dca69ac-3002-4cf4-8816-53640af99255")
+	)
+	(wire
+		(pts
 			(xy 86.36 163.83) (xy 86.36 165.1)
 		)
 		(stroke
@@ -11475,6 +11532,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 58.42) (xy 241.3 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e74a3fd-a620-483e-b7f9-fac6407a837a")
+	)
+	(wire
+		(pts
 			(xy 172.72 129.54) (xy 185.42 129.54)
 		)
 		(stroke
@@ -11492,6 +11559,16 @@
 			(type default)
 		)
 		(uuid "3fa7f5b9-8ba3-4dc6-a69f-9b0c54f77a72")
+	)
+	(wire
+		(pts
+			(xy 226.06 60.96) (xy 241.3 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fcb2d20-1de2-45cf-bf4c-fb23ac73b0b9")
 	)
 	(wire
 		(pts
@@ -11593,6 +11670,26 @@
 		)
 		(uuid "441f5a13-3b80-49be-b9a8-2ee8d25f9c6b")
 	)
+	(wire
+		(pts
+			(xy 172.72 60.96) (xy 185.42 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4424da35-ef05-4008-a6cb-c29b6b5cfde5")
+	)
+	(wire
+		(pts
+			(xy 226.06 68.58) (xy 241.3 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44774cb6-0060-42b8-895e-6106a47bb110")
+	)
 	(bus
 		(pts
 			(xy 363.22 109.22) (xy 363.22 111.76)
@@ -11635,6 +11732,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 45.72) (xy 185.42 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4703f0cf-f660-482b-bbc3-559640fef220")
+	)
+	(wire
+		(pts
 			(xy 279.4 31.75) (xy 281.94 31.75)
 		)
 		(stroke
@@ -11642,6 +11749,16 @@
 			(type default)
 		)
 		(uuid "4711bba5-53d5-461c-b8b7-9e3ae3c2877c")
+	)
+	(wire
+		(pts
+			(xy 172.72 40.64) (xy 185.42 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "486cf940-c2d9-4ef7-952a-dce208581ea5")
 	)
 	(wire
 		(pts
@@ -11792,6 +11909,16 @@
 			(type default)
 		)
 		(uuid "574282c9-fbb7-4d7c-ba27-36d5c0c6963f")
+	)
+	(wire
+		(pts
+			(xy 226.06 66.04) (xy 241.3 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "578fa39f-2909-4ef0-803e-03d2ba66edca")
 	)
 	(wire
 		(pts
@@ -12105,6 +12232,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 43.18) (xy 185.42 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d79211d-c17b-4784-b60a-22593f99badc")
+	)
+	(wire
+		(pts
 			(xy 25.4 191.77) (xy 25.4 193.04)
 		)
 		(stroke
@@ -12112,6 +12249,16 @@
 			(type default)
 		)
 		(uuid "6ed14a92-e0d0-4632-88d5-25f97c1ad8ea")
+	)
+	(wire
+		(pts
+			(xy 172.72 63.5) (xy 185.42 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f4fdc29-27f8-4096-ae6a-92ac3d45f8ec")
 	)
 	(bus
 		(pts
@@ -12745,16 +12892,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 100.33) (xy 185.42 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a04ab474-d978-450d-a9bc-402032305b5a")
-	)
-	(wire
-		(pts
 			(xy 226.06 132.08) (xy 241.3 132.08)
 		)
 		(stroke
@@ -13075,6 +13212,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 66.04) (xy 185.42 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5fa2d76-2699-4416-afc8-429ddccd9f63")
+	)
+	(wire
+		(pts
 			(xy 226.06 55.88) (xy 241.3 55.88)
 		)
 		(stroke
@@ -13285,6 +13432,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 71.12) (xy 241.3 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5f2f8b2-7412-4676-ada9-8e09dd4b8f55")
+	)
+	(wire
+		(pts
 			(xy 322.58 50.8) (xy 325.12 50.8)
 		)
 		(stroke
@@ -13325,7 +13482,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 78.74) (xy 226.06 78.74)
+			(xy 226.06 78.74) (xy 241.3 78.74)
 		)
 		(stroke
 			(width 0)
@@ -13775,6 +13932,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 48.26) (xy 241.3 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3158c3c-7a79-4537-a708-38c92d3acbba")
+	)
+	(wire
+		(pts
 			(xy 280.67 167.64) (xy 283.21 167.64)
 		)
 		(stroke
@@ -13782,6 +13949,16 @@
 			(type default)
 		)
 		(uuid "e3d981cc-86a4-4348-8cbf-a98a8e5164e6")
+	)
+	(wire
+		(pts
+			(xy 172.72 48.26) (xy 185.42 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3f30715-3571-434b-9d56-7943c1678d8b")
 	)
 	(bus
 		(pts
@@ -14923,16 +15100,6 @@
 		)
 		(uuid "98775a4f-786a-44da-bac0-3d37d40dc548")
 	)
-	(label "DAC.CLK"
-		(at 172.72 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "99ef01e7-5c24-413a-a0b4-6d6cab168873")
-	)
 	(label "XSPI2.IO1"
 		(at 349.25 82.55 0)
 		(effects
@@ -15484,6 +15651,17 @@
 		)
 		(uuid "0ab88a03-c412-47c8-8d00-e10e95c58900")
 	)
+	(hierarchical_label "GPIO_E11"
+		(shape output)
+		(at 241.3 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "20fb0878-9e96-44e3-8389-6e5212723a1d")
+	)
 	(hierarchical_label "GPIO_G6"
 		(shape output)
 		(at 240.03 144.78 0)
@@ -15517,6 +15695,39 @@
 		)
 		(uuid "295c673d-f880-41ca-a4c5-74247ef100de")
 	)
+	(hierarchical_label "ADC12_INP1"
+		(shape input)
+		(at 172.72 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3398c32b-73bf-4482-b60b-9515efcf8ee6")
+	)
+	(hierarchical_label "GPIO_E9"
+		(shape output)
+		(at 241.3 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3bd6f624-4123-4df5-be2c-d6aa38a5d0e1")
+	)
+	(hierarchical_label "ADC12_INP14"
+		(shape input)
+		(at 172.72 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3fed336f-b473-47b1-8a48-de486d705ae7")
+	)
 	(hierarchical_label "ETH1{RGMII}"
 		(shape bidirectional)
 		(at 370.84 162.56 0)
@@ -15527,6 +15738,28 @@
 			(justify left)
 		)
 		(uuid "40a4cf79-1798-4625-8460-601b7298097e")
+	)
+	(hierarchical_label "ADC12_INP11"
+		(shape input)
+		(at 172.72 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4582368e-1825-44de-9f5d-7f310d141b67")
+	)
+	(hierarchical_label "GPIO_E8"
+		(shape output)
+		(at 241.3 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c085578-d428-4aa5-9686-0302df0a6e55")
 	)
 	(hierarchical_label "FDCAN2{CAN}"
 		(shape bidirectional)
@@ -15561,6 +15794,17 @@
 		)
 		(uuid "6c8cf42d-ce7d-4bfb-a3bf-d8ad7cb2bda7")
 	)
+	(hierarchical_label "ADC12_INP0"
+		(shape input)
+		(at 172.72 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6de9a727-6a2a-4236-8b12-757590c381d4")
+	)
 	(hierarchical_label "DVDD_3V3"
 		(shape input)
 		(at 27.94 231.14 180)
@@ -15572,7 +15816,7 @@
 		)
 		(uuid "727d5bdf-e04e-4c76-9741-404396eedfe6")
 	)
-	(hierarchical_label "AVDD_1V8_ON"
+	(hierarchical_label "AVDD_1V8_AON"
 		(shape input)
 		(at 27.94 248.92 180)
 		(effects
@@ -15584,8 +15828,8 @@
 		(uuid "7aa90223-61fa-49f5-99a5-63a4629d9c1b")
 	)
 	(hierarchical_label "GPIO_E15"
-		(shape input)
-		(at 238.76 78.74 0)
+		(shape output)
+		(at 241.3 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15638,6 +15882,17 @@
 		)
 		(uuid "94d1890f-3f24-46c2-980f-073b7b8bfd1e")
 	)
+	(hierarchical_label "GPIO_E7"
+		(shape output)
+		(at 241.3 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "99b217f8-6bf0-49b0-b02a-e26fb7b1d5ac")
+	)
 	(hierarchical_label "GPIO_D[0..15]"
 		(shape bidirectional)
 		(at 370.84 147.32 0)
@@ -15648,6 +15903,17 @@
 			(justify left)
 		)
 		(uuid "9ad9207a-9f16-48b4-baf7-3a6b945ca1c8")
+	)
+	(hierarchical_label "GPIO_E3"
+		(shape output)
+		(at 241.3 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a5f0841c-74f9-4143-a8ef-e5d8d919aa60")
 	)
 	(hierarchical_label "DVDD_1V8"
 		(shape input)
@@ -15670,6 +15936,17 @@
 			(justify right)
 		)
 		(uuid "bbf93d58-a533-4a3d-9341-1d5b29a8ba9e")
+	)
+	(hierarchical_label "ADC12_INP5"
+		(shape input)
+		(at 172.72 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bedf5c42-d1bb-4201-9bc6-f7434ec61f44")
 	)
 	(hierarchical_label "I2C4{I2C}"
 		(shape bidirectional)
@@ -15726,6 +16003,17 @@
 		)
 		(uuid "d98b3576-0aeb-4b9b-92c0-7062d2430e60")
 	)
+	(hierarchical_label "ADC12_INP10"
+		(shape input)
+		(at 172.72 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "daaa67aa-cc4c-4822-836f-50e2878025a7")
+	)
 	(hierarchical_label "NRST"
 		(shape input)
 		(at 66.04 195.58 180)
@@ -15736,6 +16024,28 @@
 			(justify right)
 		)
 		(uuid "db753cd2-7706-4a50-96ac-6c6de7203c7a")
+	)
+	(hierarchical_label "GPIO_E10"
+		(shape input)
+		(at 241.3 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dc24ddde-61fe-4cee-a191-2d48e61d6b09")
+	)
+	(hierarchical_label "GPIO_A3"
+		(shape input)
+		(at 172.72 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dcfd678b-7ddb-43cb-b2fb-51137225a2eb")
 	)
 	(hierarchical_label "GPIO_O1"
 		(shape output)
@@ -15758,6 +16068,17 @@
 			(justify left)
 		)
 		(uuid "e8862cf3-2e80-4e69-a95f-ea7bccbcf611")
+	)
+	(hierarchical_label "GPIO_E12"
+		(shape output)
+		(at 241.3 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "efa9eb1f-ab18-47f7-93bd-1e42d02bfc13")
 	)
 	(symbol
 		(lib_id "BR_Resistors_0201:R_0201_2R")
@@ -15935,7 +16256,7 @@
 		(fields_autoplaced yes)
 		(uuid "043d135f-2c01-4a90-ba64-7d41d111005d")
 		(property "Reference" "C328"
-			(at 127 134.6262 0)
+			(at 127 134.6263 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15946,7 +16267,7 @@
 			)
 		)
 		(property "Value" "100nF 10V"
-			(at 127 137.1662 0)
+			(at 127 137.1663 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16301,7 +16622,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 114.3 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -16384,7 +16705,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 124.46 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -16791,7 +17112,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 48.26 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -17195,25 +17516,25 @@
 		(fields_autoplaced yes)
 		(uuid "0b3b51c2-5215-47ee-b493-680ef5f9d7c1")
 		(property "Reference" "C329"
-			(at 121.92 204.4762 0)
+			(at 127 204.4763 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "6pF 50V"
-			(at 121.92 207.0162 0)
+			(at 127 207.0163 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "BR_Passives:C_0201_0603Metric-minimized"
@@ -18365,7 +18686,7 @@
 		(fields_autoplaced yes)
 		(uuid "11a8c0cf-c80e-4999-8fb4-6535f00b8a62")
 		(property "Reference" "C321"
-			(at 114.3 134.6262 0)
+			(at 114.3 134.6263 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18376,7 +18697,7 @@
 			)
 		)
 		(property "Value" "4u7F 6V3"
-			(at 114.3 137.1662 0)
+			(at 114.3 137.1663 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18832,7 +19153,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 111.76 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -18915,7 +19236,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 96.52 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -18998,7 +19319,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 76.2 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -19081,7 +19402,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 25.4 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -19248,7 +19569,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 119.38 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -19452,7 +19773,7 @@
 		(fields_autoplaced yes)
 		(uuid "1b5ceda1-48cb-4d1c-98f4-14ba048e99ca")
 		(property "Reference" "C327"
-			(at 127 111.7662 0)
+			(at 127 111.7663 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19463,7 +19784,7 @@
 			)
 		)
 		(property "Value" "100nF 10V"
-			(at 127 114.3062 0)
+			(at 127 114.3063 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20190,7 +20511,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 114.3 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -21268,7 +21589,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 60.96 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -21731,7 +22052,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 124.46 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -22186,7 +22507,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 106.68 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -22269,7 +22590,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 86.36 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -22352,7 +22673,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 22.86 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -23183,7 +23504,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 133.35 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -24015,7 +24336,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 124.46 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -24098,7 +24419,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 41.91 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -24181,7 +24502,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 31.75 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -24833,7 +25154,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 46.99 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -24916,7 +25237,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 124.46 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -25161,7 +25482,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 91.44 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -25244,7 +25565,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 123.19 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -25327,7 +25648,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 43.18 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -25410,7 +25731,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 109.22 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -27153,7 +27474,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 33.02 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -27236,7 +27557,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 138.43 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -27481,7 +27802,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 139.7 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -28152,7 +28473,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 109.22 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -28235,7 +28556,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 172.72 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -28942,7 +29263,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 44.45 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -28984,7 +29305,7 @@
 		(fields_autoplaced yes)
 		(uuid "85dfc835-001d-47fc-aef5-5166af4d1daa")
 		(property "Reference" "C333"
-			(at 142.24 204.4762 0)
+			(at 142.24 204.4763 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28995,7 +29316,7 @@
 			)
 		)
 		(property "Value" "6pF 50V"
-			(at 142.24 207.0162 0)
+			(at 142.24 207.0163 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29195,7 +29516,7 @@
 		(fields_autoplaced yes)
 		(uuid "871c8969-eef1-4e93-8541-8c27a5f8286a")
 		(property "Reference" "U301"
-			(at 302.26 25.4 0)
+			(at 302.26 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29205,7 +29526,7 @@
 			)
 		)
 		(property "Value" "STM32N647B0H3Q"
-			(at 302.26 27.94 0)
+			(at 302.26 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30765,7 +31086,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 66.04 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -30925,7 +31246,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 71.12 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -31218,7 +31539,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 185.42 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -31422,7 +31743,7 @@
 		(fields_autoplaced yes)
 		(uuid "bdd65c5e-ac49-4632-9c47-badb488b9306")
 		(property "Reference" "U301"
-			(at 205.74 22.86 0)
+			(at 205.74 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31432,7 +31753,7 @@
 			)
 		)
 		(property "Value" "STM32N647B0H3Q"
-			(at 205.74 25.4 0)
+			(at 205.74 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32212,7 +32533,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 130.81 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -32457,7 +32778,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 143.51 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -33373,7 +33694,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 38.1 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -33456,7 +33777,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 106.68 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -34108,7 +34429,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 36.83 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -34485,7 +34806,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 55.88 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -34940,7 +35261,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 81.28 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -34981,7 +35302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef5c2eed-4a6e-4881-908e-79de2914b6a4")
-		(property "Reference" "FB?"
+		(property "Reference" "FB301"
 			(at 44.4119 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35166,7 +35487,7 @@
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/35065073-c481-4720-9c86-c4decf35c356"
-					(reference "FB?")
+					(reference "FB301")
 					(unit 1)
 				)
 			)
@@ -35226,7 +35547,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 58.42 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -35309,7 +35630,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 27.94 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -35392,7 +35713,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 101.6 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -35685,7 +36006,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 33.02 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -35916,7 +36237,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
 			(at 128.27 36.83 0)
 			(hide yes)
 			(show_name no)

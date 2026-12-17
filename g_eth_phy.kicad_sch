@@ -980,17 +980,6 @@
 					(justify left)
 				)
 			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "D_TVS_TPD4E05U06DQAR_0_1"
 				(polyline
 					(pts
@@ -1533,7 +1522,7 @@
 						(type none)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at -11.43 3.81 0)
 					(length 2.54)
 					(name "IO1"
@@ -1551,7 +1540,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at -11.43 1.27 0)
 					(length 2.54)
 					(name "IO2"
@@ -1587,7 +1576,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at -11.43 -1.27 0)
 					(length 2.54)
 					(name "IO3"
@@ -1605,7 +1594,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at -11.43 -3.81 0)
 					(length 2.54)
 					(name "IO4"
@@ -3080,17 +3069,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "FB_HCB1005KF-121T20_0_1"
 				(polyline
 					(pts
@@ -3287,17 +3265,6 @@
 				)
 			)
 			(property "ki_keywords" "2.2uH 20% 2.06A 85mR Shielded Power Inductor SMT 1008"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4869,17 +4836,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "R_0201_22R_0_1"
 				(polyline
 					(pts
@@ -6132,12 +6088,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a99cc9e-3922-46db-babd-a1390ba91ee3")
-	)
-	(junction
-		(at 99.06 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "13ed1d7d-bb55-4333-bdbc-ff9844744f25")
 	)
 	(junction
 		(at 179.07 247.65)
@@ -7497,16 +7447,6 @@
 			(type default)
 		)
 		(uuid "6d91e99a-5102-48ea-8efd-850675529476")
-	)
-	(wire
-		(pts
-			(xy 97.79 77.47) (xy 99.06 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70342667-9156-4a6c-a484-489a7a9fffab")
 	)
 	(wire
 		(pts
@@ -9605,7 +9545,7 @@
 		)
 		(uuid "4ca8d7e0-8278-4806-8dd8-9da6566a7d34")
 	)
-	(label "GMAC.TXD0"
+	(label "GMAC.TXD2"
 		(at 138.43 139.7 0)
 		(effects
 			(font
@@ -9755,7 +9695,7 @@
 		)
 		(uuid "c6def7f1-a978-400e-b5e8-347314cf6983")
 	)
-	(label "GMAC.TXD0"
+	(label "GMAC.TXD3"
 		(at 138.43 142.24 0)
 		(effects
 			(font
@@ -9785,7 +9725,7 @@
 		)
 		(uuid "e56c1f73-d733-4711-bb31-47bfc34653db")
 	)
-	(label "GMAC.TXD0"
+	(label "GMAC.TXD1"
 		(at 138.43 137.16 0)
 		(effects
 			(font
@@ -13538,7 +13478,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "ACT"
+		(property "Value" "LABEL"
 			(at 127 177.8634 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21815,25 +21755,25 @@
 		(fields_autoplaced yes)
 		(uuid "e87786cc-6263-4421-9ad7-93d834e48349")
 		(property "Reference" "R701"
-			(at 128.27 184.1499 0)
+			(at 133.35 184.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "1k"
-			(at 128.27 186.6899 0)
+			(at 133.35 186.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "BR_Passives:R_0201_0603Metric-minimized"

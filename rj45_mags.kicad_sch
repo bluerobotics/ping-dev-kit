@@ -4068,7 +4068,7 @@
 		(uuid "13bfa1b9-b134-4d30-b987-7eeedbedf602")
 	)
 	(junction
-		(at 189.23 196.85)
+		(at 189.23 198.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "155b7fe8-1211-4288-a81e-263087f3ec6b")
@@ -4080,7 +4080,7 @@
 		(uuid "30adad85-52b5-4bf6-a423-ccd44cf3d098")
 	)
 	(junction
-		(at 143.51 196.85)
+		(at 143.51 198.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6dcc5998-f926-446e-9efa-b3ac5ef47581")
@@ -4287,6 +4287,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 198.12) (xy 143.51 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04a679f4-2769-4ae2-8134-fbe547a1bac8")
+	)
+	(wire
+		(pts
 			(xy 189.23 165.1) (xy 189.23 175.26)
 		)
 		(stroke
@@ -4377,6 +4387,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 198.12) (xy 203.2 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f751360-95e3-4baa-b637-720eca01bd47")
+	)
+	(wire
+		(pts
 			(xy 189.23 180.34) (xy 189.23 187.96)
 		)
 		(stroke
@@ -4397,7 +4417,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 196.85) (xy 143.51 199.39)
+			(xy 143.51 198.12) (xy 143.51 200.66)
 		)
 		(stroke
 			(width 0)
@@ -4417,7 +4437,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 196.85) (xy 143.51 196.85)
+			(xy 162.56 198.12) (xy 143.51 198.12)
 		)
 		(stroke
 			(width 0)
@@ -4577,7 +4597,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 196.85) (xy 170.18 196.85)
+			(xy 189.23 198.12) (xy 170.18 198.12)
 		)
 		(stroke
 			(width 0)
@@ -4597,7 +4617,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 187.96) (xy 143.51 196.85)
+			(xy 143.51 187.96) (xy 143.51 198.12)
 		)
 		(stroke
 			(width 0)
@@ -4727,7 +4747,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 199.39) (xy 189.23 196.85)
+			(xy 189.23 200.66) (xy 189.23 198.12)
 		)
 		(stroke
 			(width 0)
@@ -4737,7 +4757,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 196.85) (xy 189.23 187.96)
+			(xy 189.23 198.12) (xy 189.23 187.96)
 		)
 		(stroke
 			(width 0)
@@ -4924,6 +4944,28 @@
 			(justify right bottom)
 		)
 		(uuid "e3691c60-4336-4d34-bbb9-f682b88f041e")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 127 198.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4fde1d51-afcf-47d6-9263-548999be2e15")
+	)
+	(hierarchical_label "CHASSISGND"
+		(shape input)
+		(at 203.2 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6a102484-04c2-47b7-b238-4ae5283e11f1")
 	)
 	(hierarchical_label "IN{MDI}"
 		(shape bidirectional)
@@ -5207,7 +5249,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 189.23 199.39 0)
+		(at 189.23 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5217,7 +5259,7 @@
 		(dnp no)
 		(uuid "38008ef8-60d0-46cb-a829-ff36120c0703")
 		(property "Reference" "#PWR0902"
-			(at 189.23 204.47 0)
+			(at 189.23 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5228,7 +5270,7 @@
 			)
 		)
 		(property "Value" "CHASSISGND"
-			(at 189.103 203.2 0)
+			(at 189.103 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5238,7 +5280,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 200.66 0)
+			(at 189.23 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5249,7 +5291,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 200.66 0)
+			(at 189.23 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5260,7 +5302,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 189.23 199.39 0)
+			(at 189.23 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5682,7 +5724,7 @@
 	)
 	(symbol
 		(lib_id "BR_Virtual_Parts:GND_LOCAL")
-		(at 143.51 199.39 0)
+		(at 143.51 200.66 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5693,7 +5735,7 @@
 		(dnp no)
 		(uuid "78d89460-7c2c-4428-840e-3b54529e2e78")
 		(property "Reference" "#PWR0901"
-			(at 143.51 205.74 0)
+			(at 143.51 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5704,7 +5746,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 143.51 203.2 0)
+			(at 143.51 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5714,7 +5756,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 143.51 199.39 0)
+			(at 143.51 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5725,7 +5767,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 199.39 0)
+			(at 143.51 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5735,8 +5777,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 143.51 199.39 0)
+		(property "Description" "A local ground symbol. This will only connect within a sheet, not globally."
+			(at 143.51 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6358,7 +6400,7 @@
 	)
 	(symbol
 		(lib_id "BR_Resistors_0402:R_0402_1M")
-		(at 166.37 196.85 270)
+		(at 166.37 198.12 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6369,7 +6411,7 @@
 		(dnp no)
 		(uuid "d5e974a5-f32e-4c28-8d28-f2d219add052")
 		(property "Reference" "R901"
-			(at 166.37 199.39 90)
+			(at 166.37 200.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6379,7 +6421,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 166.37 201.93 90)
+			(at 166.37 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6389,7 +6431,7 @@
 			)
 		)
 		(property "Footprint" "BR_Passives:R_0402_1005Metric-minimized"
-			(at 166.116 195.834 90)
+			(at 166.116 197.104 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6400,7 +6442,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-AC_51_RoHS_L_10.pdf"
-			(at 166.37 196.85 0)
+			(at 166.37 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6411,7 +6453,7 @@
 			)
 		)
 		(property "Description" "1M 1% 100ppm 62.5mW Thick Film Resistor 0402"
-			(at 166.37 196.85 0)
+			(at 166.37 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6422,7 +6464,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 185.42 194.31 0)
+			(at 185.42 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6434,7 +6476,7 @@
 			)
 		)
 		(property "Manufacturer Part Num" "AC0402FR-071ML"
-			(at 203.2 194.31 0)
+			(at 203.2 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6446,7 +6488,7 @@
 			)
 		)
 		(property "Supplier 1" "DigiKey"
-			(at 187.96 194.31 0)
+			(at 187.96 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6458,7 +6500,7 @@
 			)
 		)
 		(property "Supplier Part Num 1" "YAG3450CT-ND"
-			(at 190.5 194.31 0)
+			(at 190.5 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6470,7 +6512,7 @@
 			)
 		)
 		(property "Supplier 2" "Mouser"
-			(at 193.04 194.31 0)
+			(at 193.04 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6482,7 +6524,7 @@
 			)
 		)
 		(property "Supplier Part Num 2" "603-AC0402FR-071ML"
-			(at 195.58 194.31 0)
+			(at 195.58 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6494,7 +6536,7 @@
 			)
 		)
 		(property "Supplier 3" "JLCPCB"
-			(at 198.12 194.31 0)
+			(at 198.12 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6506,7 +6548,7 @@
 			)
 		)
 		(property "Supplier Part Num 3" "C144787"
-			(at 200.66 194.31 0)
+			(at 200.66 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6518,7 +6560,7 @@
 			)
 		)
 		(property "BRE Number" "BRE-000309"
-			(at 232.41 196.85 0)
+			(at 232.41 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6530,7 +6572,7 @@
 			)
 		)
 		(property "JLCPCB Part Num" "C144787"
-			(at 212.09 196.85 0)
+			(at 212.09 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
