@@ -6207,7 +6207,7 @@
 		)
 		(uuid "644a42ca-929f-47d0-a373-e32c6fa30d1e")
 	)
-	(text_box "R2R Resistor Ladder\nLooks like a 1k resistor connected to a DAC that outputs a voltage of:\nD0/256 + D1/128 + D2/64 + D3/32 + D4/16 + D5/8 + D6/4 + D7/2\nSo spans 0V to 3.29V when D[0..7] spans from all 0V to all 3.3V\nU1001A amplifies this so 0xff gives 5V out and 0x00 gives 0V out\nU1001B Inverts this to 0V and 5V respectively\n0x80 gives 2.52V, 0x7f gives 2.50V\n"
+	(text_box "R2R Resistor Ladder\nLooks like a 1k resistor connected to a DAC that outputs a voltage of:\nD0/256 + D1/128 + D2/64 + D3/32 + D4/16 + D5/8 + D6/4 + D7/2\nSo spans 0V to 3.29V when D[0..7] spans from all 0V to all 3.3V\nU1001A amplifies this so 0xff gives 5VL out and 0x00 gives 0V out\nU1001B Inverts this to 0V and 5VL respectively\n0x80 gives 2.52V, 0x7f gives 2.50V\n"
 		(exclude_from_sim no)
 		(at 50.8 177.8 0)
 		(size 76.2 20.32)
@@ -7790,7 +7790,7 @@
 		)
 		(uuid "066472f9-9c80-42be-b24d-f3a79747d93c")
 	)
-	(hierarchical_label "5V"
+	(hierarchical_label "5VL"
 		(shape input)
 		(at 29.21 66.04 180)
 		(effects
@@ -7834,7 +7834,7 @@
 		)
 		(uuid "9bd12fd3-6984-44d0-b8e8-6494bf6de223")
 	)
-	(hierarchical_label "GND"
+	(hierarchical_label "GNDL"
 		(shape input)
 		(at 29.21 76.2 180)
 		(effects
@@ -8690,7 +8690,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 149.86 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8921,7 +8921,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 223.52 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8998,7 +8998,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 237.49 219.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9208,7 +9208,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 160.02 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9699,7 +9699,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 279.4 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10113,7 +10113,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 250.19 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10582,7 +10582,7 @@
 				)
 			)
 		)
-		(property "Value" "5V"
+		(property "Value" "5VL"
 			(at 177.8 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11680,7 +11680,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 233.68 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12165,7 +12165,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 149.86 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12447,7 +12447,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 248.92 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12525,7 +12525,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 284.48 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12602,7 +12602,7 @@
 				)
 			)
 		)
-		(property "Value" "5V"
+		(property "Value" "5VL"
 			(at 149.86 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15402,7 +15402,7 @@
 				)
 			)
 		)
-		(property "Value" "5V"
+		(property "Value" "5VL"
 			(at 38.1 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15884,7 +15884,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 78.74 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15962,7 +15962,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 254 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16039,7 +16039,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 177.8 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16321,7 +16321,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 251.46 219.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18416,7 +18416,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 38.1 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18628,7 +18628,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 247.65 254 0)
 			(show_name no)
 			(do_not_autoplace no)

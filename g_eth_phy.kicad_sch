@@ -2859,7 +2859,7 @@
 							)
 						)
 					)
-					(number "41"
+					(number "EP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9775,7 +9775,7 @@
 		)
 		(uuid "f6515353-ec83-42c8-9abb-e989c88d2aa4")
 	)
-	(hierarchical_label "GND"
+	(hierarchical_label "GNDL"
 		(shape input)
 		(at 50.8 83.82 180)
 		(effects
@@ -9808,7 +9808,7 @@
 		)
 		(uuid "3add5f26-c422-4c2f-8819-903ce3453d35")
 	)
-	(hierarchical_label "3V3"
+	(hierarchical_label "3V3L"
 		(shape input)
 		(at 50.8 76.2 180)
 		(effects
@@ -10157,7 +10157,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 168.91 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10235,7 +10235,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 80.01 183.896 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10936,7 +10936,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 143.51 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11224,7 +11224,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3"
+		(property "Value" "3V3L"
 			(at 118.11 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11725,7 +11725,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 246.38 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11802,7 +11802,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 267.97 172.466 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11879,7 +11879,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 262.89 172.466 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12560,7 +12560,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 283.21 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13133,7 +13133,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 259.08 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13987,7 +13987,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 168.91 208.026 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14065,7 +14065,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3"
+		(property "Value" "3V3L"
 			(at 50.8 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14115,211 +14115,6 @@
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
 					(reference "#PWR0701")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BR_Oscillators:Xtal_NX2016SA-25MHZ")
-		(at 187.96 243.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "48dbb645-371e-46d2-8f63-dcb51f11a2b8")
-		(property "Reference" "X701"
-			(at 190.5 240.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "25MHz 8pF"
-			(at 186.69 242.316 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "BR_Oscillators:Crystal_SMD_2016-4Pin_2.0x1.6mm"
-			(at 242.062 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2010091907_NDK-NX2016SA-25MHZ-STD-CZS-2_C843258.pdf"
-			(at 242.316 215.138 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "25 MHz Crystal 8pF ±25ppm 4-SMD2016 (2x1.6)"
-			(at 226.314 211.582 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "NDK"
-			(at 211.328 217.678 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Num" "NX2016SA-25MHZ-STD-CZS-2"
-			(at 202.692 218.186 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier 1" "Digikey"
-			(at 234.188 209.296 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part Num 1" ""
-			(at 199.898 213.106 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 202.692 216.916 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part Num 2" ""
-			(at 201.422 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier 3" "JLCPCB"
-			(at 212.598 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part Num 3" "C843258"
-			(at 211.582 215.392 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "BRE Number" "BRE-000257"
-			(at 187.96 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB Part Num" "C843258"
-			(at 187.96 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2"
-			(uuid "0cde1987-3d7e-4831-83b4-3c407113947b")
-		)
-		(pin "4"
-			(uuid "d7b6986a-38d3-425a-ad51-ee52a7c41f46")
-		)
-		(pin "1"
-			(uuid "53bfd443-78a7-409f-b4f9-742db7100c42")
-		)
-		(pin "3"
-			(uuid "33375b24-d359-41d7-81f5-078da38f79d6")
-		)
-		(instances
-			(project "PingDevKit"
-				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
-					(reference "X701")
-					(unit 1)
-				)
-			)
-			(project "br-stm32n6-template"
-				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/054a3090-e52e-4528-988b-9ba6af896d98"
-					(reference "X701")
 					(unit 1)
 				)
 			)
@@ -15528,7 +15323,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 156.21 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15605,7 +15400,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 130.81 194.056 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15682,7 +15477,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 276.86 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16377,7 +16172,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 191.77 260.096 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16454,7 +16249,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 252.73 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17441,7 +17236,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 295.91 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17728,7 +17523,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 111.76 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17805,7 +17600,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 298.45 194.056 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19011,7 +18806,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 162.56 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19088,7 +18883,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 303.53 194.056 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19166,7 +18961,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3"
+		(property "Value" "3V3L"
 			(at 152.4 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19457,7 +19252,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 173.99 208.026 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19617,7 +19412,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 240.03 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19694,7 +19489,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 118.11 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19771,7 +19566,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 50.8 87.376 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20255,7 +20050,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 99.06 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20750,7 +20545,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 105.41 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21037,7 +20832,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 289.56 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21604,7 +21399,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3"
+		(property "Value" "3V3L"
 			(at 219.71 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21687,7 +21482,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 233.68 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22458,7 +22253,7 @@
 		(pin "4"
 			(uuid "8bd45755-4292-47d8-b76d-00e81ed209cf")
 		)
-		(pin "41"
+		(pin "EP"
 			(uuid "ffd29492-bae8-4453-bb4c-e48740b58c19")
 		)
 		(pin "22"
@@ -22504,7 +22299,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 149.86 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22581,7 +22376,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3"
+		(property "Value" "3V3L"
 			(at 80.01 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22637,6 +22432,205 @@
 			(project "br-stm32n6-template"
 				(path "/ca29af83-46ed-4ab0-8b67-aae94ae3244d/fdd61e98-c5c1-459f-b176-2fd93a1f4760/054a3090-e52e-4528-988b-9ba6af896d98"
 					(reference "#PWR0716")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BR_Oscillators:Xtal_NX2016SA-25MHZ")
+		(at 187.96 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd4a9075-cbca-4c97-a782-6b2e310df64c")
+		(property "Reference" "X701"
+			(at 190.5 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "25MHz 8pF"
+			(at 186.69 242.316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BR_Oscillators:Crystal_SMD_2016-4Pin_2.0x1.6mm"
+			(at 242.062 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2010091907_NDK-NX2016SA-25MHZ-STD-CZS-2_C843258.pdf"
+			(at 242.316 215.138 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "25 MHz Crystal 8pF ±25ppm 4-SMD2016 (2x1.6)"
+			(at 226.314 211.582 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "NDK"
+			(at 211.328 217.678 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Num" "NX2016SA-25MHZ-STD-CZS-2"
+			(at 202.692 218.186 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Digikey"
+			(at 234.188 209.296 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Num 1" ""
+			(at 199.898 213.106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 2" "Mouser"
+			(at 202.692 216.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Num 2" ""
+			(at 201.422 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 3" "JLCPCB"
+			(at 212.598 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Num 3" "C843258"
+			(at 211.582 215.392 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BRE Number" "BRE-000257"
+			(at 187.96 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "JLCPCB Part Num" "C843258"
+			(at 187.96 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "7932e512-02fb-4af7-86a6-9e2920b8c0f4")
+		)
+		(pin "4"
+			(uuid "f74a72e3-9739-41c4-91b1-b03c45a07324")
+		)
+		(pin "1"
+			(uuid "07a12d35-d8d0-49dd-bcd5-0f33e35f25f6")
+		)
+		(pin "3"
+			(uuid "be39812c-d5c7-48b2-9cb4-b0cfa9d7bda0")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/44e2537d-cbb6-4187-9321-bd6274e5700c"
+					(reference "X701")
 					(unit 1)
 				)
 			)
@@ -22773,7 +22767,7 @@
 				(justify right)
 			)
 		)
-		(pin "GND" input
+		(pin "GNDL" input
 			(at 80.01 180.34 270)
 			(uuid "2e1f834c-7fd2-4974-8523-f40f75128a4c")
 			(effects

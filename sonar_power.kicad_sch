@@ -4819,7 +4819,17 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 281.94) (xy 299.72 281.94)
+			(xy 284.48 287.02) (xy 299.72 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04fe8cb0-d264-4fd3-b3b8-8b072a17d915")
+	)
+	(wire
+		(pts
+			(xy 284.48 281.94) (xy 299.72 281.94)
 		)
 		(stroke
 			(width 0)
@@ -5039,7 +5049,7 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 287.02) (xy 299.72 287.02)
+			(xy 284.48 297.18) (xy 299.72 297.18)
 		)
 		(stroke
 			(width 0)
@@ -5608,7 +5618,7 @@
 		(uuid "2858fd22-d0c0-45c0-b3c2-be15c2e21847")
 	)
 	(label "MCU_PWR_EN"
-		(at 287.02 287.02 0)
+		(at 284.48 297.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5688,7 +5698,7 @@
 		)
 		(uuid "3519707a-9df2-4998-9f95-fb641a2e0657")
 	)
-	(hierarchical_label "GND"
+	(hierarchical_label "GNDL"
 		(shape input)
 		(at 146.05 276.86 180)
 		(effects
@@ -5776,7 +5786,7 @@
 		)
 		(uuid "991f5fc0-51b0-4ed5-a2cb-3c612127a268")
 	)
-	(hierarchical_label "3V3"
+	(hierarchical_label "3V3L"
 		(shape output)
 		(at 148.59 189.23 180)
 		(effects
@@ -5787,7 +5797,7 @@
 		)
 		(uuid "994d4350-5b72-43b0-b3ed-4a401fe5e5a0")
 	)
-	(hierarchical_label "5V"
+	(hierarchical_label "5VL"
 		(shape output)
 		(at 148.59 224.79 180)
 		(effects
@@ -6169,7 +6179,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 411.48 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6247,7 +6257,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 313.69 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6509,7 +6519,7 @@
 	)
 	(symbol
 		(lib_id "BR_Virtual_Parts:VCC_LOCAL")
-		(at 285.75 281.94 0)
+		(at 284.48 281.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6519,7 +6529,7 @@
 		(dnp no)
 		(uuid "16206fde-b96e-455e-822f-22fe902c45b9")
 		(property "Reference" "#PWR0242"
-			(at 285.75 285.75 0)
+			(at 284.48 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6529,8 +6539,8 @@
 				)
 			)
 		)
-		(property "Value" "5V"
-			(at 285.75 278.384 0)
+		(property "Value" "5VL"
+			(at 284.48 278.384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6540,7 +6550,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 285.75 281.94 0)
+			(at 284.48 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6551,7 +6561,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 285.75 281.94 0)
+			(at 284.48 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6562,7 +6572,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a local label with name \"VCC\" (Only visible for current sheet)"
-			(at 285.75 281.94 0)
+			(at 284.48 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6763,7 +6773,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 424.18 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6841,7 +6851,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 398.78 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6919,7 +6929,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 276.86 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6996,7 +7006,7 @@
 				)
 			)
 		)
-		(property "Value" "5V"
+		(property "Value" "5VL"
 			(at 287.02 183.134 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7290,7 +7300,7 @@
 				)
 			)
 		)
-		(property "Value" "5V"
+		(property "Value" "5VL"
 			(at 154.94 221.234 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7573,7 +7583,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 379.73 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7651,7 +7661,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 313.69 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7729,7 +7739,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 237.49 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8167,7 +8177,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 313.69 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8839,7 +8849,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 224.79 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8916,7 +8926,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3"
+		(property "Value" "3V3L"
 			(at 154.94 185.674 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8972,6 +8982,83 @@
 		)
 	)
 	(symbol
+		(lib_id "BR_Virtual_Parts:VCC_LOCAL")
+		(at 284.48 287.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "648f1642-559e-403f-9bec-d34badfe2930")
+		(property "Reference" "#PWR0244"
+			(at 284.48 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3L"
+			(at 284.48 283.464 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 284.48 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a local label with name \"VCC\" (Only visible for current sheet)"
+			(at 284.48 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dcea9545-4c4d-405c-a2ce-8a2d52b22223")
+		)
+		(instances
+			(project "PingDevKit"
+				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
+					(reference "#PWR0244")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "BR_Virtual_Parts:GND_LOCAL")
 		(at 335.28 201.93 0)
 		(mirror y)
@@ -8994,7 +9081,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 335.28 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9072,7 +9159,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 210.82 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9355,7 +9442,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 193.04 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9433,7 +9520,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 379.73 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9511,7 +9598,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 411.48 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9589,7 +9676,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3"
+		(property "Value" "3V3L"
 			(at 293.37 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10027,7 +10114,7 @@
 				)
 			)
 		)
-		(property "Value" "5V"
+		(property "Value" "5VL"
 			(at 287.02 145.034 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10671,7 +10758,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 335.28 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10749,7 +10836,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 345.44 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10827,7 +10914,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 262.89 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11252,7 +11339,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 351.79 237.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11330,7 +11417,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 393.7 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11408,7 +11495,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 398.78 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11485,7 +11572,7 @@
 				)
 			)
 		)
-		(property "Value" "5V"
+		(property "Value" "5VL"
 			(at 287.02 219.964 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12130,7 +12217,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 314.96 308.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12208,7 +12295,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3"
+		(property "Value" "3V3L"
 			(at 335.28 183.134 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12502,7 +12589,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 165.1 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12580,7 +12667,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 154.94 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13487,7 +13574,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 250.19 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13565,7 +13652,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 152.4 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13643,7 +13730,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 424.18 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14068,7 +14155,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDL"
 			(at 393.7 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14343,7 +14430,7 @@
 			(color 255 123 94 1)
 		)
 		(uuid "04bd0704-dffb-4d19-a31b-74299529bdb7")
-		(property "Sheetname" "3V3 Buck"
+		(property "Sheetname" "3V3L Buck"
 			(at 300.99 176.276 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14375,7 +14462,7 @@
 				(justify left)
 			)
 		)
-		(pin "3V3" output
+		(pin "3V3L" output
 			(at 326.39 186.69 0)
 			(uuid "610befd3-ba6d-47d4-a20f-637ecd29b743")
 			(effects
@@ -14385,7 +14472,7 @@
 				(justify right)
 			)
 		)
-		(pin "GND" input
+		(pin "GNDL" input
 			(at 313.69 205.74 270)
 			(uuid "836b5cf9-0966-449b-bdbb-f788cd574dae")
 			(effects
@@ -14460,7 +14547,7 @@
 				(justify right)
 			)
 		)
-		(pin "GND" input
+		(pin "GNDL" input
 			(at 193.04 168.91 270)
 			(uuid "dbbcd966-1249-4a88-b920-85df64b342d1")
 			(effects
@@ -14535,7 +14622,7 @@
 				(justify right)
 			)
 		)
-		(pin "GND" input
+		(pin "GNDL" input
 			(at 313.69 242.57 270)
 			(uuid "4f28b826-8555-4df7-832d-132d70870e47")
 			(effects
@@ -14590,7 +14677,7 @@
 				(justify left top)
 			)
 		)
-		(pin "5V" input
+		(pin "5V_IN" input
 			(at 299.72 281.94 180)
 			(uuid "beb803a5-300e-4d5f-893f-f3359512e115")
 			(effects
@@ -14610,7 +14697,7 @@
 				(justify right)
 			)
 		)
-		(pin "GND" input
+		(pin "GNDL" input
 			(at 314.96 304.8 270)
 			(uuid "d81309d4-d724-4d7e-932a-8467f8580003")
 			(effects
@@ -14621,7 +14708,7 @@
 			)
 		)
 		(pin "PWR_EN" input
-			(at 299.72 287.02 180)
+			(at 299.72 297.18 180)
 			(uuid "1966e412-756e-4fbd-9144-97fb52486bb7")
 			(effects
 				(font
@@ -14630,7 +14717,7 @@
 				(justify left)
 			)
 		)
-		(pin "3V3" output
+		(pin "3V3L" input
 			(at 325.12 284.48 0)
 			(uuid "7b03b121-6c22-40d8-a367-fca216472e0c")
 			(effects
@@ -14660,6 +14747,16 @@
 				(justify right)
 			)
 		)
+		(pin "3V3_IN" input
+			(at 299.72 287.02 180)
+			(uuid "5ccacf8e-d7a5-4997-b714-82f379e1b88e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "PingDevKit"
 				(path "/2a5ce3ef-537a-4122-a1be-ef76186bc0d7/774f2c6c-c15c-4713-acf0-4edb2ec6be20"
@@ -14683,7 +14780,7 @@
 			(color 182 255 188 1)
 		)
 		(uuid "f13a82a4-9a9d-47ef-8f9d-bda69ea323a6")
-		(property "Sheetname" "5V-buck"
+		(property "Sheetname" "5VL-buck"
 			(at 213.868 171.323 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14694,7 +14791,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Compact 5V Buck.kicad_sch"
+		(property "Sheetfile" "Compact 5VL Buck.kicad_sch"
 			(at 213.868 171.958 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14725,7 +14822,7 @@
 				(justify left)
 			)
 		)
-		(pin "GND" input
+		(pin "GNDL" input
 			(at 210.82 168.91 270)
 			(uuid "f555310d-9a85-495a-b4c5-0e4fd874e263")
 			(effects
@@ -14780,7 +14877,7 @@
 				(justify left top)
 			)
 		)
-		(pin "3V3" input
+		(pin "3V3L" input
 			(at 300.99 144.78 180)
 			(uuid "5f816b7c-4f73-431f-b75f-09530f6eb9e0")
 			(effects
@@ -14830,7 +14927,7 @@
 				(justify right)
 			)
 		)
-		(pin "GND" input
+		(pin "GNDL" input
 			(at 313.69 167.64 270)
 			(uuid "d81bf22d-3162-4e1b-8162-bf3f6b6fd05c")
 			(effects
